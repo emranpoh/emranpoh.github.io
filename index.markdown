@@ -1,9 +1,8 @@
 ---
 layout: default
-title: Home
 ---
 
-Hi! I'm Emran, a UX Researcher, Designer, and Coder based in Singapore!
+# Hi! I'm Emran, a UX Researcher, Designer, and Coder based in Singapore!
 
 i'm a ux + interaction researcher at working on human-ai and collaborative interactions with HCI crew at SMU.
 
