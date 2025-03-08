@@ -1,0 +1,106 @@
+<section class="projects-list-section">
+<div class="section-header">
+  <h2 class="section-title">my work</h2>
+  <div class="proj-pagination-indicators">
+    {% if site.data.pubs %}
+      {% assign sorted_projects = site.data.projects | sort: 'year' | reverse %}
+      {% for proj in sorted_projects %}
+        <span class="proj-indicator"></span>
+      {% endfor %}
+    {% endif %}
+  </div>
+</div>
+  
+  <div class="projects-list-scrollable">
+    {% if site.data.projects %}
+      {% assign sorted_projects = site.data.projects | sort: 'year' | reverse %}
+      {% if include.limit %}
+        {% assign projects = sorted_projects | slice: 0, include.limit %}
+      {% else %}
+        {% assign projects = sorted_projects %}
+      {% endif %}
+      
+      {% for proj in projects %}
+      <div class="proj-compact-item">
+        <div class="proj-compact-image">
+          {% if proj.image %}
+            <img src="{{ '/assets/images/projects/' | append: proj.image | relative_url }}" alt="{{ proj.title }}">
+          {% else %}
+            <div class="placeholder-image"></div>
+          {% endif %}
+        </div>
+        <div class="proj-compact-content">
+          <h3 class="proj-compact-title">{{ proj.title }}</h3>
+          <p class="proj-compact-meta tag">
+            {% if proj.type %}{{ proj.type }}{% endif %}
+          </p>
+          <div class="proj-compact-tags">
+            {% for tag in proj.tags %}
+            <a href="{{ tag.url | relative_url }}" class="tag-link">
+              <span class="tag" data-tag="{{ tag.name }}">
+                {% if tag.name == "pdf" %}
+                <svg class="tag-icon" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                {% elsif tag.name == "repo" %}
+                <svg class="tag-icon" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                {% endif %}
+                {{ tag.name }}
+              </span>
+            </a>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    {% else %}
+      <p>No projects available.</p>
+    {% endif %}
+  </div>
+  
+  {% if include.limit and sorted_projects.size > include.limit %}
+  <div class="view-all-link">
+    <a href="{{ '/projects' | relative_url }}" class="compact-link">View all projects</a>
+  </div>
+  {% endif %}
+</section>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+  const projItems = document.querySelectorAll('.proj-compact-item');
+  const projIndicators = document.querySelectorAll('.proj-indicator');
+  const projScrollContainer = document.querySelector('.projects-list-scrollable');
+  
+  if (projItems.length > 0 && projIndicators.length > 0 && projScrollContainer) {
+    // Initialize by checking which projects are visible
+    updateProjVisibleIndicators();
+    
+    // Add scroll event listener to the scrollable container
+    projScrollContainer.addEventListener('scroll', function() {
+      updateProjVisibleIndicators();
+    });
+    
+    function updateProjVisibleIndicators() {
+      // Get the container's visible boundaries
+      const containerRect = projScrollContainer.getBoundingClientRect();
+      
+      // Check each publication's visibility and update indicators
+      projItems.forEach((item, index) => {
+        const rect = item.getBoundingClientRect();
+        
+        // Determine if the item is substantially visible in the viewport
+        // (at least partially visible within the scrollable container)
+        const isVisible = !(
+          rect.bottom < containerRect.top + 50 || // Item is above the visible area (with 50px buffer)
+          rect.top > containerRect.bottom - 50    // Item is below the visible area (with 50px buffer)
+        );
+        
+        // Update the corresponding indicator
+        if (isVisible) {
+          projIndicators[index].classList.add('active');
+        } else {
+          projIndicators[index].classList.remove('active');
+        }
+      });
+    }
+  }
+});
+</script>

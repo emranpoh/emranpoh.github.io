@@ -1,5 +1,15 @@
 <section class="publications-list-section">
-  <h2 class="section-title">{{ include.title | default: "my work" }}</h2>
+<div class="section-header">
+  <h2 class="section-title">papers</h2>
+  <div class="pub-pagination-indicators">
+    {% if site.data.pubs %}
+      {% assign sorted_publications = site.data.pubs | sort: 'year' | reverse %}
+      {% for pub in sorted_publications %}
+        <span class="pub-indicator"></span>
+      {% endfor %}
+    {% endif %}
+  </div>
+</div>
   
   <div class="publications-list-scrollable">
     {% if site.data.pubs %}
@@ -20,11 +30,13 @@
           {% endif %}
         </div>
         <div class="pub-compact-content">
-          <h3 class="pub-compact-title">{{ pub.title }}</h3>
-          <p class="pub-compact-meta">
-            {{ pub.authors | replace: 'Emran Poh', '<strong>Emran Poh</strong>' }} ({{ pub.year }})
-            {% if pub.venue_short %} · {{ pub.venue_short }}{% endif %}
-          </p>
+          <div>
+            <h3 class="pub-compact-title">{{ pub.title }}</h3>
+            <p class="pub-compact-meta">
+              {{ pub.authors | replace: 'Emran Poh', '<strong>Emran Poh</strong>' }} ({{ pub.year }})
+              {% if pub.venue_short %} · {{ pub.venue_short }}{% endif %}
+            </p>
+          </div>
           <div class="pub-compact-tags">
             {% for tag in pub.tags %}
             <a href="{{ tag.url | relative_url }}" class="tag-link">
@@ -53,3 +65,46 @@
   </div>
   {% endif %}
 </section>
+
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+  const pubItems = document.querySelectorAll('.pub-compact-item');
+  const pubIndicators = document.querySelectorAll('.pub-indicator');
+  const pubScrollContainer = document.querySelector('.publications-list-scrollable');
+  
+  if (pubItems.length > 0 && pubIndicators.length > 0 && pubScrollContainer) {
+    // Initialize by checking which publications are visible
+    updatePubVisibleIndicators();
+    
+    // Add scroll event listener to the scrollable container
+    pubScrollContainer.addEventListener('scroll', function() {
+      updatePubVisibleIndicators();
+    });
+    
+    function updatePubVisibleIndicators() {
+      // Get the container's visible boundaries
+      const containerRect = pubScrollContainer.getBoundingClientRect();
+      
+      // Check each publication's visibility and update pubIndicators
+      pubItems.forEach((item, index) => {
+        const rect = item.getBoundingClientRect();
+        
+        // Determine if the item is substantially visible in the viewport
+        // (at least partially visible within the scrollable container)
+        const isVisible = !(
+          rect.bottom < containerRect.top + 50 || // Item is above the visible area (with 50px buffer)
+          rect.top > containerRect.bottom - 50    // Item is below the visible area (with 50px buffer)
+        );
+        
+        // Update the corresponding indicator
+        if (isVisible) {
+          pubIndicators[index].classList.add('active');
+        } else {
+          pubIndicators[index].classList.remove('active');
+        }
+      });
+    }
+  }
+});
+</script>
