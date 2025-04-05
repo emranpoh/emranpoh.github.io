@@ -7,14 +7,7 @@ permalink: /publications/
 <div class="content-block">
 
    <h1>publications</h1>
-
-   <!-- <div class="filter-controls">
-   <button class="filter-btn active" data-filter="all">All</button>
-   <button class="filter-btn" data-filter="2023">2023</button>
-   <button class="filter-btn" data-filter="2022">2022</button>
-   <button class="filter-btn" data-filter="2021">2021</button>
-   </div> -->
-
+   
    <div class="pubs-list">
    {% if site.data.pubs %}
       {% assign sorted_publications = site.data.pubs | sort: 'year' | reverse %}

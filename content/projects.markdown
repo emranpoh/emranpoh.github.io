@@ -8,14 +8,14 @@ permalink: /projects/
   <div class="projects-grid">
     {% for project in site.data.projects %}
     <div class="project-card" data-year="{{ project.year }}" title="{{ project.description }}">
-      <div class="project-image" 
+      <div class="selected-project-card-bg-image" 
         {% if project.image contains 'placeholder' %}
           style="background-image: url('https://via.placeholder.com/400x300?text=Project+Image'); background-size: cover; background-position: center;"
         {% else %}
           style="background-image: url('{{ '/assets/images/projects/' | append: project.image | relative_url }}'); background-size: cover; background-position: center;"
         {% endif %}
       >
-        <span class="projtype-tag tag-overlay">
+        <span class="project-type-tag tag-overlay">
           {% if project.projtype == 'pub'%}
             pdf
           {% elsif project.projtype == 'presentation'%}

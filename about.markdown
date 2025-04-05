@@ -4,15 +4,29 @@ title: About
 permalink: /about/
 ---
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+# About Me
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
+I'm Emran Poh, a UX Researcher, Designer, and Developer based in Singapore. My work focuses on human-agent and collaborative interactions, working under [Li Jiannan](https://jchrisli.github.io/) at Singapore Management University.
 
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
+## Education & Experience
 
+- **Singapore Management University**  
+  Working on human-agent interactions and HCI research
+- **National University of Singapore**  
+  Master's degree in Human-Computer Interaction  
+  Research at [NUS-HCI Lab](https://synteraction.org/)
+- **Center for Immersification**  
+  Research and development in immersive technologies
 
-[jekyll-organization]: https://github.com/jekyll
+## Interests
+
+Beyond my professional work, I'm passionate about:
+- Space exploration and rocket science 🚀
+- Complex strategy games
+- Building and breaking things (in a good way!)
+
+## Get in Touch
+
+Feel free to reach out if you'd like to collaborate or just chat about any of these topics. You can find me on:
+- [GitHub](https://github.com/emranpoh)
+- Email: emranpoh@gmail.com
