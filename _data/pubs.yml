@@ -2,6 +2,11 @@
   gallery_order: 5
   title_short: "Not Too Early, Not All at Once"
   authors: "Pei-Hua Tsai, Tianyi Zhang, Emran Poh, Anthony Tang, and Yung-Ju Chang"
+  # CV fields, read by ~/work/projects/cv/make-pubs.py
+  cv:
+    id: "C.3"
+    tag: "DIS '26"
+    venue: '\textit{Proceedings of the 2026 ACM Designing Interactive Systems Conference (DIS ''26)}'
   type: "Full Paper"
   venue: "2026 ACM Conference on Designing Interactive Systems (DIS '26)"
   venue_short: "DIS 26 Papers"
@@ -41,6 +46,11 @@
   gallery_order: 6
   title_short: "Grandpa, Can You Speak Nicer?"
   authors: "Tianyi Zhang, Emran Poh, Yueyue Hou, Yi-Chieh Lee, Renwen Zhang, Jiannan Li, and Anthony Tang"
+  # CV fields, read by ~/work/projects/cv/make-pubs.py
+  cv:
+    id: "C.4"
+    tag: "DIS '26"
+    venue: '\textit{Proceedings of the 2026 ACM Designing Interactive Systems Conference (DIS ''26)}'
   type: "Full Paper"
   venue: "2026 ACM Conference on Designing Interactive Systems (DIS '26)"
   venue_short: "DIS 26 Papers"
@@ -77,6 +87,11 @@
   gallery_order: 1
   title_short: "Show It, Don't Just Say It"
   authors: "Emran Poh, Yueyue Hou, Tianyi Zhang, and Jiannan Li"
+  # CV fields, read by ~/work/projects/cv/make-pubs.py
+  cv:
+    id: "C.2"
+    tag: "CHI '26"
+    venue: '\textit{Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems (CHI ''26)}'
   type: "Full Paper"
   venue: "2026 ACM Conference on Human Factors in Computing Systems (CHI '26)"
   venue_short: "CHI 26 Papers"
@@ -130,6 +145,11 @@
   gallery_order: 3
   title_short: "When Not to Help"
   authors: "Emran Poh"
+  # CV fields, read by ~/work/projects/cv/make-pubs.py
+  cv:
+    id: "W.3"
+    tag: "CHI '26 W"
+    venue: '\textit{CHI 2026 Workshop: Understanding and Engaging Critical Resistance to AI in Education}, Barcelona, Spain'
   type: "Workshop Paper"
   venue: "CHI 2026 Workshop: Understanding and Engaging Critical Resistance to AI in Education"
   venue_short: "CHI 26 Workshops"
@@ -174,6 +194,11 @@
   gallery_order: 4
   title_short: "Desire Paths in AI-Guided Software Learning"
   authors: "Emran Poh"
+  # CV fields, read by ~/work/projects/cv/make-pubs.py
+  cv:
+    id: "W.2"
+    tag: "CHI '26 W"
+    venue: '\textit{CHI 2026 Workshop: Human-AI-UI Interactions Across Modalities}, Barcelona, Spain'
   type: "Position Paper"
   venue: "CHI 2026 Workshop: Human-AI-UI Interactions Across Modalities"
   venue_short: "CHI 26 Workshops"
@@ -215,7 +240,12 @@
 - title: "Supporting Artefact Awareness in Partially-Replicated Workspaces"
   gallery_order: 2
   title_short: "Supporting Artefact Awareness"
-  authors: "Emran Poh, Anthony Tang, Jeannie Lee, and Shengdong Zhao"
+  authors: "Emran Poh, Anthony Tang, Jeannie S. Lee, and Shengdong Zhao"
+  # CV fields, read by ~/work/projects/cv/make-pubs.py
+  cv:
+    id: "W.1"
+    tag: "ISMAR '23 W"
+    venue: '\textit{2023 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)}, 1st Joint Workshop on Cross Reality, Sydney, Australia'
   type: "Position Paper"
   venue: "2023 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)"
   venue_short: "ISMAR-Adjunct 23"
@@ -262,7 +292,12 @@
 - title: "IntVRsection: Virtual Reality Environment for Evaluating Signalized and Unsignalized Intersection Scenarios"
   gallery_order: 8
   title_short: "IntVRsection"
-  authors: "Jeannie Lee, Adriel Yeo, B. Kwok, Z. F. Wong, Emran Poh, and R. Chan"
+  authors: "Jeannie Lee, Adriel Yeo, Benjamin Kwok, Zi Feng Wong, Emran Poh, and Raymond Chan"
+  # CV fields, read by ~/work/projects/cv/make-pubs.py
+  cv:
+    id: "D.4"
+    tag: "AutoUI '23"
+    venue: 'Demo. \textit{Adjunct Proceedings of the 15th International Conference on Automotive User Interfaces and Interactive Vehicular Applications (AutomotiveUI ''23 Adjunct)}, Ingolstadt, Germany'
   type: "Demonstration"
   venue: "AutomotiveUI '23 Adjunct: Adjunct Proceedings of the 15th International Conference on Automotive User Interfaces and Interactive Vehicular Applications"
   venue_short: "AutoUI 23"
@@ -308,6 +343,11 @@
   gallery_order: 7
   title_short: "Mixed Reality for Design Review"
   authors: "Emran Poh, Kyrin Liong, and Jeannie Lee"
+  # CV fields, read by ~/work/projects/cv/make-pubs.py
+  cv:
+    id: "D.3"
+    tag: "ISMAR '22"
+    venue: 'Poster. \textit{2022 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)}, Singapore'
   type: "Poster"
   venue: "2022 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)"
   venue_short: "ISMAR-Adjunct 22"
@@ -352,6 +392,11 @@
 - title: "Mixed Reality for Mechanical Design and Assembly Planning"
   title_short: "MR4Assembly"
   authors: "Emran Poh, Kyrin Liong, and Jeannie Lee"
+  # CV fields, read by ~/work/projects/cv/make-pubs.py
+  cv:
+    id: "D.2"
+    tag: "HCII '22"
+    venue: 'Late-breaking poster. \textit{HCI International 2022 -- Late Breaking Posters}, CCIS'
   type: "Late-Breaking Poster"
   venue: "24th International Conference on Human-Computer Interaction, HCII 2022"
   venue_short: "HCII"
@@ -398,6 +443,11 @@
 - title: "Mixed Reality Interface for Load Application in Finite Element Analysis"
   title_short: "MR4FEA-Load"
   authors: "Emran Poh, Kyrin Liong, and Jeannie Lee"
+  # CV fields, read by ~/work/projects/cv/make-pubs.py
+  cv:
+    id: "C.1"
+    tag: "HCII '21"
+    venue: '\textit{Social Computing and Social Media: Experience Design and Social Network Analysis (HCII 2021)}, LNCS'
   type: "Full Paper"
   venue: "Social Computing and Social Media: Experience Design and Social Network Analysis, International Conference on Human-Computer Interaction 2021"
   venue_short: "HCII"
@@ -436,7 +486,13 @@
 
 - title: "Designing with Holograms – A Preliminary Study on Improving Design Visualisation Through Holographic Display"
   title_short: "Designing with Holograms"
-  authors: "Emran Poh, A. Tan, V. Balachandran, Jeannie Lee, and Kyrin Liong"
+  authors: "Emran Poh, Alfred Tan, Vivek Balachandran, Jeannie Lee, and Kyrin Liong"
+  # CV fields, read by ~/work/projects/cv/make-pubs.py
+  cv:
+    id: "D.1"
+    tag: "NewRIIS '21"
+    venue: '\textit{NewRIIS Research Conference (NewRIIS 2021)}'
+    date: "August 2021"
   venue: "NewRIIS Research Conference (NewRIIS 2021)"
   venue_short: "NewRIIS"
   location: "Singapore"
