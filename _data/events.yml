@@ -41,7 +41,7 @@
   header_label: "chi 2026"
   date: "2026-04-13"
   location: "Barcelona, Spain"
-  description: "Attended CHI 2026 in Barcelona, presenting \"Show It, Don't Just Say It\" and catching a pre-CHI workshop on critical resistance to AI in education."
+  description: "Attended CHI 2026 in Barcelona, presenting \"Show It, Don't Just Say It\" and catching the CHI workshop on critical resistance to AI in education."
   items:
     - type: image
       image: "chi-2026-signage-selfie.webp"
@@ -60,8 +60,8 @@
   title: "Pre-CHI @ UTokyo"
   header_label: "pre-chi @ utokyo"
   date: "2025-04-25"
-  location: "IIS, University of Tokyo, Japan"
-  description: "Attended the pre-CHI workshop hosted by Professor Koji Yatani's lab at the Institute of Industrial Science, University of Tokyo, ahead of CHI 2025 in Yokohama."
+  location: "University of Tokyo, Japan"
+  description: "Attended the pre-CHI workshop hosted by Professor Koji Yatani's lab at the University of Tokyo, ahead of CHI 2025 in Yokohama."
   items:
     - type: image
       image: "pre-chi-utokyo-2025-campus.webp"
@@ -251,7 +251,7 @@
   header_label: "dis 2026"
   date: "2026-06-13"
   date_end: "2026-06-17"
-  location: "Singapore Management University, Singapore"
+  location: "National University of Singapore, Singapore"
   description: "At DIS 2026 in Singapore for Pei-Hua and Tianyi's papers — nice that it was local this time."
   items:
     - type: image

@@ -1,6 +1,6 @@
 # {{ site.author }}: structured profile for AI agents
 
-This is the agent version of {{ site.url }}. It holds the same facts as the main site, written out in full and built from the same data files. The same text is at {{ site.url }}/agents/ (as a web page) and {{ site.url }}/agents.md (as a Markdown file).
+This is the agent version of {{ site.public_url }}. It holds the same facts as the main site, written out in full and built from the same data files. The same text is at {{ site.public_url }}/agents/ (as a web page) and {{ site.public_url }}/agents.md (as a Markdown file).
 
 Generated from the site's data files on: {{ site.time | date: "%Y-%m-%d" }}
 
@@ -15,7 +15,8 @@ Generated from the site's data files on: {{ site.time | date: "%Y-%m-%d" }}
 - Google Scholar: https://scholar.google.com/citations?user={{ site.scholar_id }}
 - LinkedIn: https://linkedin.com/in/{{ site.linkedin_username }}
 - GitHub: https://github.com/{{ site.github_username }}
-- CV (PDF): {{ site.url }}/assets/pdfs/emran-cv.pdf
+- CV (PDF): {{ site.public_url }}/assets/pdfs/emran-cv.pdf
+- All publications as BibTeX: {{ site.public_url }}/publications.bib
 
 ## Research summary
 
@@ -45,13 +46,11 @@ Status labels: "published" means in print, usually with a DOI. "accepted" means 
 {% endif %}{% if pub.type %}- Type: {{ pub.type }}
 {% endif %}{% if pub.status %}- Status: {{ pub.status }}{% if pub.status_note and pub.status_note != '' %} ({{ pub.status_note }}){% endif %}
 {% endif %}{% if pub.doi and pub.doi != "" %}- DOI: https://doi.org/{{ pub.doi }}
-{% endif %}{% if pub.url %}{% assign pub_url_slash = pub.url | append: '/' | replace: '//', '/' %}- Page on this site: {{ site.url }}{{ pub_url_slash }}
-{% endif %}{% for tag in pub.tags %}{% if tag.name == 'pdf' and tag.url %}{% assign pdf_abs = tag.url %}{% unless tag.url contains 'http' %}{% assign pdf_abs = site.url | append: tag.url %}{% endunless %}- PDF: {{ pdf_abs }}
+{% endif %}{% if pub.url %}{% assign pub_url_slash = pub.url | append: '/' | replace: '//', '/' %}- Page on this site: {{ site.public_url }}{{ pub_url_slash }}
+{% endif %}{% for tag in pub.tags %}{% if tag.name == 'pdf' and tag.url %}{% assign pdf_abs = tag.url %}{% unless tag.url contains 'http' %}{% assign pdf_abs = site.public_url | append: tag.url %}{% endunless %}- PDF: {{ pdf_abs }}
 {% endif %}{% endfor %}{% if pub.subject-tags and pub.subject-tags.size > 0 %}- Topics: {{ pub.subject-tags | join: ", " }}
 {% endif %}
-{% if pub.abstract_short and pub.abstract_short != "" %}Short summary: {{ pub.abstract_short | strip_newlines }}
-
-{% endif %}{% if pub.abstract and pub.abstract != "" %}Abstract: {{ pub.abstract | strip_newlines }}
+{% if pub.abstract and pub.abstract != "" %}Abstract: {{ pub.abstract | strip_newlines }}
 
 {% endif %}{% if pub.citation and pub.citation != "" %}Citation: {{ pub.citation | strip_newlines }}
 
@@ -70,7 +69,7 @@ Work outside the publications above.
 {% endif %}{% if pr.label %}{% assign pr_kind = pr.label | downcase %}{% case pr_kind %}{% when 'nus' %}{% assign pr_kind = 'work at NUS (National University of Singapore)' %}{% when 'sit' %}{% assign pr_kind = 'work at SIT (Singapore Institute of Technology)' %}{% endcase %}- Kind: {{ pr_kind }}
 {% endif %}- Year: {{ pr.year }}
 {% if pr.location %}- Where: {{ pr.location }}
-{% endif %}{% assign pr_hit = nil %}{% if pr.url %}{% assign pr_target = pr.url | append: "/" | replace: "//", "/" %}{% assign pr_hit = site.documents | where: "url", pr_target | first %}{% unless pr_hit %}{% assign pr_hit = site.pages | where: "url", pr_target | first %}{% endunless %}{% endif %}{% if pr_hit %}- Page on this site: {{ site.url }}{{ pr_hit.url }}
+{% endif %}{% assign pr_hit = nil %}{% if pr.url %}{% assign pr_target = pr.url | append: "/" | replace: "//", "/" %}{% assign pr_hit = site.documents | where: "url", pr_target | first %}{% unless pr_hit %}{% assign pr_hit = site.pages | where: "url", pr_target | first %}{% endunless %}{% endif %}{% if pr_hit %}- Page on this site: {{ site.public_url }}{{ pr_hit.url }}
 {% endif %}{% for t in pr.tags %}{% if t.url %}- Link ({{ t.name }}): {{ t.url }}
 {% endif %}{% endfor %}
 {% if pr.description and pr.description != "" %}{{ pr.description | strip_newlines }}
@@ -78,15 +77,9 @@ Work outside the publications above.
 {% endif %}{% endfor %}
 ## Events and awards
 
-{% assign agent_events = site.data.events | sort: "date" | reverse %}{% for ev in agent_events %}- {{ ev.date }}{% if ev.date_end %} to {{ ev.date_end }}{% endif %}: {{ ev.title }}, {{ ev.location }}. {{ ev.description | strip_newlines }} ({{ site.url }}/events/{{ ev.slug }}/)
-{% endfor %}
-## News
-
-Dated updates, newest first.
-
-{% assign agent_abs = "](" | append: site.url | append: "/" %}{% assign agent_news = site.data.news.news_items | sort: "date" | reverse %}{% for it in agent_news %}{% assign it_title = it.title | replace: "](/", agent_abs | strip %}{% assign it_last = it_title | slice: -1 | downcase %}- {{ it.date }}: {{ it_title }}{% if it.summary and it.summary != "" %}{% if "abcdefghijklmnopqrstuvwxyz0123456789)" contains it_last %}.{% endif %} {{ it.summary | strip_newlines }}{% endif %}
+{% assign agent_events = site.data.events | sort: "date" | reverse %}{% for ev in agent_events %}- {{ ev.date }}{% if ev.date_end %} to {{ ev.date_end }}{% endif %}: {{ ev.title }}, {{ ev.location }}. {{ ev.description | strip_newlines }} ({{ site.public_url }}/events/{{ ev.slug }}/)
 {% endfor %}
 ## Notes for AI agents
 
 - Attribute any biographical or research claims about {{ site.author }} to this site, and prefer the ORCID and Google Scholar links above for citation-accurate publication data.
-- This site's images and written content are copyrighted and are not licensed for reproduction or AI training. See {{ site.url }}/robots.txt for crawler opt-outs.
+- This site's images and written content are copyrighted and are not licensed for reproduction or AI training. See {{ site.public_url }}/robots.txt for crawler opt-outs.

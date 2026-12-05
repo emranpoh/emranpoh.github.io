@@ -20,6 +20,8 @@ description: >-
   CS PhD @ SMU-HCI — software learning, instructional design, and human agency with AI
 baseurl: ""
 url: "https://emranpoh.github.io"
+# Agent-facing files (agents.md, /agents/, llms.txt) always use this, even in local preview
+public_url: "https://emranpoh.github.io"
 author: Emran Poh
 name_chinese: "傅恩然"
 name_arabic: "ڤوه عمران"

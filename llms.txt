@@ -6,15 +6,16 @@ permalink: /llms.txt
 
 > {{ site.description | strip_newlines }}
 
-A structured version of this site for AI agents is at {{ site.url }}{{ '/agents.md' | relative_url }} (Markdown) and {{ site.url }}{{ '/agents/' | relative_url }} (readable page). It lists every publication with authors, venue, status, DOI, abstract and citation.
+A structured version of this site for AI agents is at {{ site.public_url }}{{ '/agents.md' | relative_url }} (Markdown) and {{ site.public_url }}{{ '/agents/' | relative_url }} (readable page). It lists every publication with authors, venue, status, DOI, abstract and citation.
 
 {{ site.author }} is a CS PhD candidate at Singapore Management University (SMU-HCI), working on human-computer interaction: software learning, instructional design, and human agency with AI.
 
 ## Key pages
 
-- [Homepage]({{ site.url }}{{ '/' | relative_url }}) — profile, selected papers, and recent updates
-- [All work]({{ site.url }}{{ '/work/' | relative_url }}) — every paper, event, project, talk and course
-- [Agent version]({{ site.url }}{{ '/agents/' | relative_url }}) — full profile and publications list, with abstracts, status and citations
+- [Homepage]({{ site.public_url }}{{ '/' | relative_url }}) — profile, selected papers, and recent updates
+- [All work]({{ site.public_url }}{{ '/work/' | relative_url }}) — every paper, event, project, talk and course
+- [Agent version]({{ site.public_url }}{{ '/agents/' | relative_url }}) — full profile and publications list, with abstracts, status and citations
+- [Publications as BibTeX]({{ site.public_url }}{{ '/publications.bib' | relative_url }}) — every paper, with DOIs where they exist
 - [ORCID](https://orcid.org/{{ site.orcid_id }})
 - [Google Scholar](https://scholar.google.com/citations?user={{ site.scholar_id }})
 - [LinkedIn](https://linkedin.com/in/{{ site.linkedin_username }})

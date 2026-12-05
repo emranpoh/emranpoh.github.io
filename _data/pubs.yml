@@ -449,7 +449,7 @@
   emoji: "🖼️"
   url: "/research/designing-with-holograms"
   bib: ""
-  abstract: "An intuitive ability to realistically visualize and manipulate a 3D model of an engineering assembly prior to physical prototyping is key to an efficient design process. The current project aims to assess the feasibility of using an internally developed mixed reality (MR) application to improve design visualization through holographic representation of engineering components. In this way, design engineers may through the design process more efficiently and effectively."
+  abstract: "An intuitive ability to realistically visualize and manipulate a 3D model of an engineering assembly prior to physical prototyping is key to an efficient design process. The current project aims to assess the feasibility of using an internally developed mixed reality (MR) application to improve design visualization through holographic representation of engineering components. In this way, design engineers may move through the design process more efficiently and effectively."
   abstract_short: "We report a preliminary study on whether holographic displays can improve how designers visualize and communicate spatial concepts. Early observations motivate further work on when holograms complement versus complicate established design-review workflows."
   citation: |
     Emran Poh, A. Tan, V. Balachandran, Jeannie Lee, and Kyrin Liong. 2021. Designing with Holograms – A Preliminary Study on Improving Design Visualisation Through Holographic Display. In NewRIIS Research Conference (NewRIIS 2021), Singapore.
