@@ -1,93 +1,8 @@
-/* Horizontal divider between intro and publications list */
-.intro-publications-divider {
-  border: 0;
-  border-top: 1px solid var(--border-color);
-  margin: 2rem 0;
-  width: 100%;
-}
 
-.intro-publications-divider.research-in-progress-divider {
-  margin: 1.5rem 0 2rem;
-}
-
-/* /research/ — tentative threads before the papers list */
-.research-in-progress {
-  margin-top: 0;
-  margin-bottom: 0;
-}
 
 .research-in-progress-heading,
 .publications-subsection-title {
   // Typography in _headings.scss
-}
-
-.research-in-progress-list {
-  margin: 0;
-  padding-left: 1.25rem;
-  list-style: disc;
-}
-
-.research-in-progress-item {
-  @include type-body;
-  margin-bottom: 0.5rem;
-
-  &:last-child {
-    margin-bottom: 0;
-  }
-
-  .research-in-progress-line {
-    display: inline;
-  }
-
-  .research-in-progress-text {
-    display: inline;
-
-    p {
-      display: inline;
-      margin: 0;
-      font-size: inherit !important;
-      line-height: inherit !important;
-    }
-
-    a {
-      color: var(--text-secondary);
-      text-decoration: underline;
-      transition: color 0.2s ease;
-
-      &:hover {
-        color: var(--text-primary);
-      }
-    }
-  }
-
-  .research-in-progress-cites {
-    display: inline;
-    margin-left: 0.35em;
-    color: var(--text-secondary);
-  }
-}
-
-.research-in-progress-cites a,
-.research-in-progress-paper-link {
-  font-size: inherit;
-  color: var(--text-secondary);
-  font-variant-numeric: tabular-nums;
-  letter-spacing: 0.02em;
-  text-decoration: none !important;
-
-  &:link,
-  &:visited {
-    color: var(--text-secondary);
-    text-decoration: none !important;
-  }
-
-  &:hover,
-  &:focus,
-  &:focus-visible,
-  &:active {
-    color: var(--text-primary);
-    text-decoration: none !important;
-  }
 }
 
 // Intro bio (education + research paragraphs): body copy size, normal weight
@@ -127,21 +42,6 @@
       text-align: left;
     }
 
-    .hello-text {
-      @include type-body;
-      user-select: none;
-      -webkit-user-select: none;
-      -moz-user-select: none;
-      -ms-user-select: none;
-
-      a {
-        user-select: text;
-        -webkit-user-select: text;
-        -moz-user-select: text;
-        -ms-user-select: text;
-        cursor: crosshair;
-      }
-    }
   }
 
   // Photo on top, name and details below (all layouts)
@@ -160,110 +60,6 @@
     flex-direction: column;
   }
 
-  .intro-content .introduction {
-    height: auto !important;
-    display: flex;
-    flex-direction: column;
-    min-height: 0;
-  }
-
-  .intro-meta-bottom {
-    margin-top: 0.25rem;
-  }
-
-  .intro-image {
-    flex: 0 0 auto;
-    display: flex;
-    align-items: flex-start;
-    justify-content: flex-start;
-    padding-top: 0;
-    overflow: hidden;
-  }
-
-  .intro-placeholder-image {
-    width: 240px !important;
-    height: 240px !important;
-    max-width: 240px !important;
-    object-fit: cover !important;
-    object-position: center !important;
-    opacity: 1 !important;
-    border-radius: 0.5rem !important;
-  }
-
-  // Intro block styles
-  .intro-block {
-    margin-bottom: 0;
-    text-align: left;
-
-    p {
-      margin-bottom: 0.5rem;
-      font-size: 1rem;
-      text-align: left;
-    }
-  }
-
-  .intro-university {
-    @include type-body-sm;
-    color: var(--text-secondary);
-    margin-top: 0.15rem;
-  }
-}
-
-.intro-name-pronouns {
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-  margin-bottom: 0.25rem;
-}
-
-@include mobile {
-  .intro-name-pronouns {
-    flex-direction: row;
-    align-items: baseline;
-    gap: 0.5rem;
-    margin-bottom: 0.5rem;
-  }
-
-  .intro-name {
-    // Typography in _headings.scss
-  }
-
-  .intro-meta {
-    font-size: 0.875rem;
-    color: var(--text-secondary);
-  }
-
-  .intro-location-inline {
-    display: none;
-  }
-
-  .intro-location-bottom {
-    display: none;
-  }
-}
-
-@include tablet-up {
-  .intro-location-inline {
-    display: none;
-  }
-
-  .intro-location-bottom {
-    display: block;
-  }
-}
-
-.intro-name {
-  // Typography in _headings.scss
-  margin-bottom: 0;
-}
-
-// Name at top of intro section (above image + "I'm currently")
-.intro-name-above {
-  margin-bottom: 0.25rem;
-
-  .intro-name {
-    margin-bottom: 0;
-  }
 }
 
 .intro-header {
@@ -353,32 +149,6 @@
       color: var(--text-tertiary);
       text-transform: uppercase;
       letter-spacing: 0.04em;
-    }
-  }
-
-  .intro-header-nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.375rem 1.25rem;
-    margin-top: 1.25rem;
-    @include type-body-sm;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-
-    a {
-      color: var(--text-secondary);
-      text-decoration: none;
-      cursor: crosshair;
-      transition: color 0.2s;
-    }
-
-    a:hover {
-      color: var(--text-primary);
-    }
-
-    a.active {
-      color: var(--text-primary);
-      font-weight: 600;
     }
   }
 
@@ -480,10 +250,6 @@
   margin: 1.5rem 0 1.5rem;
   max-width: 48rem;
 
-  .highlights-title {
-    // Typography in _headings.scss
-  }
-
   .highlights-list {
     list-style: none;
     padding: 0;
@@ -525,119 +291,6 @@
 
 }
 
-.intro-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem 1rem;
-  margin: 0.25rem 0 0.875rem;
-  font-size: 0.9375rem;
-  line-height: 1.4;
-
-  a {
-    color: var(--text-secondary);
-    text-decoration: none;
-    text-transform: lowercase;
-    cursor: crosshair;
-    transition: color 0.2s;
-  }
-
-  a:hover {
-    color: var(--text-primary);
-  }
-
-  a.active {
-    color: var(--text-primary);
-    font-weight: 600;
-  }
-}
-
-.intro-location {
-  font-size: 1rem;
-  color: var(--text-secondary);
-  margin-bottom: 0.5rem;
-  line-height: 1.3;
-}
-
-.intro-names-alt {
-  font-size: 1.1rem;
-  color: var(--text-secondary);
-  margin-bottom: 0.25rem;
-  line-height: 1.3;
-}
-
-.intro-names-divider {
-  margin: 0 0.35rem;
-  color: var(--text-tertiary);
-  user-select: none;
-}
-
-.intro-name-pronouns .intro-meta {
-  margin-bottom: 0;
-}
-
-.intro-meta {
-  font-size: 1rem;
-  color: var(--text-secondary);
-  margin-bottom: 0.25rem;
-  line-height: 1.3;
-}
-
-.intro-pronouns {
-  font-weight: 500;
-}
-
-.intro-email-line {
-  @include type-body-sm;
-  color: var(--text-secondary);
-  margin-bottom: 0.5rem;
-}
-
-.intro-email {
-  color: var(--text-secondary);
-}
-
-// Indent paragraphs in intro-blocks that follow another intro-block
-.intro-block + .intro-block p {
-  text-indent: 0.75em;
-  
-  // Small indent for icon elements
-  .fas, .fab, i {
-    text-indent: 0.25rem;
-  }
-}
-
-// Non-research: image and name side by side, above intro text
-.intro-image-name-row {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  align-items: flex-start;
-  margin-bottom: 0.25rem;
-}
-
-@include tablet-up {
-  .intro-image-name-row {
-    flex-direction: row;
-    align-items: flex-start;
-    gap: 1.5rem;
-  }
-}
-
-// Research page: image + research text side by side
-.intro-image-research-row {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  width: 100%;
-  margin-top: 0.5rem;
-}
-
-// No left column (photo + affiliation hidden): main intro uses full width
-.intro-image-research-row.intro-research-row-no-side .intro-image-research-content {
-  width: 100%;
-  max-width: 100%;
-}
-
 .intro-image-research-content {
   display: flex;
   flex-direction: column;
@@ -648,110 +301,9 @@
   }
 }
 
-.intro-image-column {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  align-items: flex-start;
-  flex: 0 0 auto;
-
-  .intro-name-pronouns {
-    margin-top: 0.75rem;
-  }
-
-  .intro-meta-bottom {
-    margin-top: 0.75rem;
-
-    .intro-university {
-      margin-bottom: 0.25rem;
-      margin-top: 0;
-    }
-  }
-}
-
-@include tablet-up {
-  .intro-image-research-row {
-    flex-direction: row;
-    align-items: flex-start;
-    gap: 1.5rem;
-    margin-top: 1rem;
-  }
-
-  .intro-image-research-row .intro-image-column {
-    flex: 0 0 auto;
-  }
-
-  .intro-image-research-row .intro-image-research-content {
-    flex: 1;
-    min-width: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-  }
-
-  .intro-image-research-row .intro-research-lead {
-    margin-top: 0;
-  }
-}
-
-@include mobile {
-  .intro-image-research-row {
-    flex-direction: column;
-  }
-
-  .intro-image-research-row .intro-image-column {
-    max-width: 100%;
-  }
-}
-
 // Intro content below image + first block (e.g. "I'm currently pursuing")
 .intro-content-below {
   margin-top: 1.5rem;
-}
-
-.intro-content-rest {
-  margin-top: 0;
-}
-
-// Education subsection styles
-.intro-education-subsection {
-  margin-top: 0;
-  margin-bottom: 0;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  gap: 0.25rem 0.5rem;
-}
-
-.intro-education-label {
-  font-size: 1.1rem;
-  font-weight: 600;
-  text-transform: lowercase;
-  color: var(--text-secondary);
-  flex-shrink: 0;
-}
-
-.intro-education-items {
-  flex: 1;
-  min-width: 0;
-}
-
-.intro-education-items .intro-education-item {
-  display: inline;
-
-  p {
-    display: inline;
-  }
-}
-
-.intro-education-item {
-  font-size: 1rem;
-  line-height: 1.6;
-
-  p {
-    margin: 0;
-    font-size: 1rem;
-  }
 }
 
 // Current / past / future subsection styles
@@ -762,14 +314,6 @@
 
 .intro-subsection:first-child {
   margin-top: 0;
-}
-
-.intro-subsection-label {
-  font-size: 1rem;
-  font-weight: 600;
-  text-transform: lowercase;
-  color: var(--text-secondary);
-  margin-bottom: 0.35rem;
 }
 
 .intro-subsection-item {
@@ -787,305 +331,6 @@
   margin-bottom: 0;
 }
 
-// Research subsection styles
-.intro-research-subsection {
-  margin-top: 1.5rem;
-  margin-bottom: 0;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  gap: 0.25rem 0.5rem;
-}
-
-.intro-research-label {
-  font-size: 1.1rem;
-  font-weight: 600;
-  text-transform: lowercase;
-  color: var(--text-secondary);
-  flex-shrink: 0;
-}
-
-.intro-research-items {
-  flex: 1;
-  min-width: 0;
-}
-
-.intro-research-items .intro-research-item {
-  display: inline;
-
-  p {
-    display: inline;
-  }
-}
-
-.intro-research-item {
-  font-size: 1rem;
-  line-height: 1.6;
-
-  p {
-    margin: 0;
-    font-size: 1rem;
-  }
-}
-
-// Teaching subsection styles (same as research)
-.intro-teaching-subsection {
-  margin-top: 1.5rem;
-  margin-bottom: 0;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  gap: 0.25rem 0.5rem;
-}
-
-.intro-teaching-label {
-  font-size: 1.1rem;
-  font-weight: 600;
-  text-transform: lowercase;
-  color: var(--text-secondary);
-  flex-shrink: 0;
-}
-
-.intro-teaching-items {
-  flex: 1;
-  min-width: 0;
-}
-
-.intro-teaching-items .intro-teaching-item {
-  display: inline;
-
-  p {
-    display: inline;
-  }
-}
-
-.intro-teaching-item {
-  font-size: 1rem;
-  line-height: 1.6;
-
-  p {
-    margin: 0;
-    font-size: 1rem;
-  }
-}
-
-// Others subsection styles (same as research)
-.intro-others-subsection {
-  margin-top: 1.5rem;
-  margin-bottom: 0;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  gap: 0.25rem 0.5rem;
-}
-
-.intro-others-label {
-  font-size: 1.1rem;
-  font-weight: 600;
-  text-transform: lowercase;
-  color: var(--text-secondary);
-  flex-shrink: 0;
-}
-
-.intro-others-items {
-  flex: 1;
-  min-width: 0;
-}
-
-.intro-others-items .intro-others-item {
-  display: inline;
-
-  p {
-    display: inline;
-  }
-}
-
-.intro-others-item {
-  font-size: 1rem;
-  line-height: 1.6;
-
-  p {
-    margin: 0;
-    font-size: 1rem;
-  }
-}
-
-// Base intro block styles (global)
-.intro-block {
-
-  mark {
-    padding: 0 0.25rem;
-    border-radius: 0.25rem;
-    background-color: #fef08a;
-  }
-
-  code {
-    padding: 0.125rem 0.375rem;
-    border-radius: 0.375rem;
-    background-color: #fee2e2;
-    color: #dc2626;
-    font-family: 'Courier New', monospace;
-    font-size: 0.95em;
-  }
-
-  // Tiny indent for second paragraph onwards
-  p + p {
-    text-indent: 0.75em;
-  }
-
-  // Small indent for icon elements
-  .fas, .fab, i {
-    text-indent: 0.25rem;
-  }
-
-  // Links: grey by default, black on hover
-  a {
-    color: var(--text-secondary);
-    text-decoration: underline;
-    transition: color 0.2s ease;
-
-    &:hover {
-      color: var(--text-primary);
-      text-decoration: underline;
-    }
-  }
-}
-
-.intro-label {
-  font-size: 0.875rem;
-  font-weight: 600;
-  margin-bottom: 0.25rem;
-  text-transform: lowercase;
-}
-
-// Desktop styles for intro-text
-@include tablet-up {
-  // Keep .intro-text for backward compatibility if used elsewhere
-  .intro-text {
-    font-size: 1.25rem;
-  }
-}
-
-// Base intro-text styles (global)
-.intro-text {
-
-  mark {
-    padding: 0 0.25rem;
-    border-radius: 0.25rem;
-    background-color: #fef08a;
-  }
-
-  code {
-    padding: 0.125rem 0.375rem;
-    border-radius: 0.375rem;
-    background-color: #fee2e2;
-    color: #dc2626;
-    font-family: 'Courier New', monospace;
-    font-size: 0.95em;
-  }
-}
-
-.citation-shape {
-  width: 0.5rem;
-  height: 0.5rem;
-  margin-left: 0.125rem;
-  margin-right: 0.0625rem;
-  vertical-align: super;
-  font-size: 0.6em;
-  line-height: 0;
-  position: relative;
-  top: -0.5em;
-}
-
-// All intro citation shapes use the same grey color
-#citation-1,
-#citation-2,
-#citation-3,
-#citation-4,
-#citation-5 {
-  filter: brightness(0) saturate(100%) invert(50%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(100%) contrast(100%);
-}
-
-.intro-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0.0125rem 0.5rem;
-  background-color: var(--border-color);
-  border-radius: 0.375rem;
-  color: var(--text-secondary) !important;
-  text-decoration: none;
-  font-weight: 500;
-  transition: all 0.2s ease;
-  width: 1.75rem;
-  height: 1.75rem;
-
-  i {
-    font-size: 1rem;
-  }
-
-  &:hover {
-    background-color: var(--border-color-strong);
-  }
-}
-
-.arrow-icon {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
-  margin: 0 0.25rem;
-}
-
-.intro-list {
-  margin: 0;
-  margin-bottom: 1rem;
-  padding-left: 1.5rem;
-  line-height: 1.5;
-  list-style: none;
-  text-align: left;
-  display: inline-block;
-}
-
-.intro-list li::before {
-  content: "↳ ";
-  margin-right: 0.35em;
-  color: var(--text-secondary);
-}
-
-.intro-list-item {
-  margin-bottom: 0.5rem;
-  font-size: 1rem;
-}
-
-.intro-table {
-  margin: 0 auto;
-  border-collapse: collapse;
-  text-align: left;
-}
-
-.intro-table-number {
-  padding-right: 1rem;
-  font-weight: 600;
-  color: var(--text-secondary);
-  vertical-align: top;
-  font-size: 0.875rem;
-  min-width: 3.25rem;
-}
-
-.intro-table-content {
-  font-size: 1rem;
-  line-height: 1.5;
-}
-
-.links-section {
-  margin-top: 1rem;
-}
-
-.links-grid {
-  display: flex;
-  gap: 0.5rem;
-  flex-wrap: wrap;
-}
-
 // Mobile styles
 @include mobile {
   .intro-section {
@@ -1096,70 +341,13 @@
     margin-top: 0;
     max-width: 100%;
 
-    .hello-text {
-      @include type-body;
-    }
-
     p {
       text-align: left;
     }
   }
 
-  .intro-image {
-    display: block;
-    width: 100vw;
-    max-width: 100vw;
-    margin-left: calc(-50vw + 50%);
-    margin-bottom: 1rem;
-    overflow: hidden;
-    border-radius: 0.75rem;
-  }
-
-  .intro-placeholder-image {
-    width: 100%;
-    height: auto;
-    aspect-ratio: 1;
-    object-fit: cover;
-    display: block;
-    border-radius: 0.75rem;
-  }
-
   .intro-container {
     display: block;
-  }
-
-  .introduction {
-    width: 100%;
-    overflow: hidden;
-    margin-bottom: 0;
-    padding-top: 0;
-    padding-bottom: 0;
-    height: auto;
-    min-height: 0;
-  }
-
-  .intro-buttons {
-    display: flex !important;
-  }
-
-  .intro-block {
-    text-align: left;
-    margin-bottom: 0.5rem;
-
-    p {
-      font-size: 0.9375rem;
-      margin-bottom: 0.5rem;
-    }
-  }
-
-  .intro-university,
-  .intro-email-line {
-    font-size: 0.875rem;
-    color: var(--text-secondary);
-  }
-
-  .intro-subsection-label {
-    font-size: 0.875rem;
   }
 
   .intro-subsection-item,
@@ -1167,27 +355,6 @@
     font-size: 0.9375rem;
   }
 
-  .intro-university {
-    margin-top: 0.25rem;
-    margin-bottom: 0.5rem;
-  }
-
-  .intro-meta-bottom {
-    margin-top: 0.5rem;
-  }
-
-  .intro-email-line {
-    margin-bottom: 0;
-  }
-
-  .intro-list {
-    display: block;
-  }
-
-  .intro-table {
-    display: block;
-    width: 100%;
-  }
 }
 
 // Desktop styles
@@ -1202,20 +369,7 @@
     padding-bottom: 0;
   }
 
-  .introduction {
-    height: auto;
-    min-height: 0;
-    margin-top: 0;
-    margin-bottom: 0;
-    padding-top: 0 !important;
-    padding-bottom: 0;
-  }
-
-  .intro-buttons {
-    display: none !important;
-  }
 }
-
 
 // Main page body text at 13px, matching the agents page.
 // Only body copy: bio, research paragraphs, name, role, affiliation, contact.
