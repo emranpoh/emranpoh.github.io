@@ -7,6 +7,8 @@
   (takes priority over image/pdf); pass `thumbnail` too for the grid tile's static preview image.
 {% endcomment %}
 {% assign tile_thumbnail = include.thumbnail | default: include.image %}
+{% comment %} Use the small copy from assets/images/thumbs/ when one exists (scripts/make-thumbs.sh). {% endcomment %}
+{% if tile_thumbnail contains '/assets/images/projects/' %}{% assign thumb_name = tile_thumbnail | split: '/' | last | split: '.' | first | append: '.webp' %}{% assign thumb_path = '/assets/images/thumbs/' | append: thumb_name %}{% assign thumb_hit = site.static_files | where: 'path', thumb_path | first %}{% if thumb_hit %}{% assign tile_thumbnail = tile_thumbnail | split: '/assets/images/projects/' | first | append: thumb_path %}{% endif %}{% endif %}
 {% assign tile_venue = include.venue %}
 {% if tile_venue contains 'Papers' %}
   {% assign tile_venue = tile_venue | remove: ' Papers' %}
