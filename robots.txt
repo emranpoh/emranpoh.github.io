@@ -1,58 +1,31 @@
 User-agent: *
 Allow: /
 
-# Opt out of AI training crawlers (voluntary compliance only).
-# Each may still read /agents.md, the agent version of this site.
-User-agent: GPTBot
-Allow: /agents.md
-Disallow: /
-
+# AI assistants fetching pages to answer a person's question: allowed everywhere.
 User-agent: ChatGPT-User
-Allow: /agents.md
-Disallow: /
-
-User-agent: CCBot
-Allow: /agents.md
-Disallow: /
-
-User-agent: Google-Extended
-Allow: /agents.md
-Disallow: /
-
-User-agent: Applebot-Extended
-Allow: /agents.md
-Disallow: /
-
-User-agent: ClaudeBot
-Allow: /agents.md
-Disallow: /
-
-User-agent: Claude-Web
-Allow: /agents.md
-Disallow: /
-
-User-agent: anthropic-ai
-Allow: /agents.md
-Disallow: /
-
-User-agent: Bytespider
-Allow: /agents.md
-Disallow: /
-
-User-agent: Amazonbot
-Allow: /agents.md
-Disallow: /
-
-User-agent: Meta-ExternalAgent
-Allow: /agents.md
-Disallow: /
-
-User-agent: cohere-ai
-Allow: /agents.md
-Disallow: /
-
+User-agent: OAI-SearchBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: Perplexity-User
 User-agent: PerplexityBot
-Allow: /agents.md
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+# AI training crawlers: opted out of everything (voluntary compliance only).
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Claude-Web
+User-agent: anthropic-ai
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: Amazonbot
+User-agent: Meta-ExternalAgent
+User-agent: cohere-ai
+User-agent: cohere-training-data-crawler
+User-agent: Diffbot
+User-agent: Omgilibot
 Disallow: /
 
 Sitemap: https://emranpoh.github.io/sitemap.xml
