@@ -38,6 +38,8 @@ Generated from the site's data files on: {{ site.time | date: "%Y-%m-%d" }}
 
 Status labels: "published" means in print, usually with a DOI. "accepted" means accepted but not yet in print.
 
+Methods and related-work areas are taken from each paper's own text. Anything a paper does not state is left out.
+
 {% assign agent_pubs = site.data.pubs | sort: "sort_key" | reverse %}{% for pub in agent_pubs %}### {{ pub.title }}
 
 - Authors: {{ pub.authors }}
@@ -49,7 +51,22 @@ Status labels: "published" means in print, usually with a DOI. "accepted" means 
 {% endif %}{% if pub.url %}{% assign pub_url_slash = pub.url | append: '/' | replace: '//', '/' %}- Page on this site: {{ site.public_url }}{{ pub_url_slash }}
 {% endif %}{% for tag in pub.tags %}{% if tag.name == 'pdf' and tag.url %}{% assign pdf_abs = tag.url %}{% unless tag.url contains 'http' %}{% assign pdf_abs = site.public_url | append: tag.url %}{% endunless %}- PDF: {{ pdf_abs }}
 {% endif %}{% endfor %}{% if pub.subject-tags and pub.subject-tags.size > 0 %}- Topics: {{ pub.subject-tags | join: ", " }}
-{% endif %}
+{% endif %}{% assign pub_slug = pub.url | split: "/" | last %}{% assign pm = site.data.paper_methods | where: "paper", pub_slug | first %}{% if pm %}{% if pm.paper_kind %}- Paper kind: {{ pm.paper_kind }}
+{% endif %}{% if pm.related_work_areas.size > 0 %}- Related work areas: {{ pm.related_work_areas | join: "; " }}
+{% endif %}- Method details taken from: {{ pm.methods_source }}
+{% for m in pm.methods %}- Study {{ forloop.index }}: {{ m.study }}{% if m.design %}
+  - Design: {{ m.design }}{% endif %}{% if m.participants %}
+  - Participants: {% if m.participants.n %}N={{ m.participants.n }}{% if m.participants.who %}, {% endif %}{% endif %}{{ m.participants.who }}{% if m.participants.recruitment %}
+  - Recruitment: {{ m.participants.recruitment }}{% endif %}{% endif %}{% if m.setting %}
+  - Setting: {{ m.setting }}{% endif %}{% if m.system_or_apparatus %}
+  - System: {{ m.system_or_apparatus }}{% endif %}{% if m.tasks_or_conditions %}
+  - Tasks or conditions: {{ m.tasks_or_conditions | join: "; " }}{% endif %}{% if m.data_collected %}
+  - Data collected: {{ m.data_collected | join: "; " }}{% endif %}{% if m.measures %}
+  - Measures: {{ m.measures | join: "; " }}{% endif %}{% if m.analysis %}
+  - Analysis: {{ m.analysis }}{% endif %}{% if m.session_length_and_compensation %}
+  - Sessions: {{ m.session_length_and_compensation }}{% endif %}{% if m.builds_on %}
+  - Builds on: {{ m.builds_on }}{% endif %}
+{% endfor %}{% endif %}
 {% if pub.abstract and pub.abstract != "" %}Abstract: {{ pub.abstract | strip_newlines }}
 
 {% endif %}{% if pub.citation and pub.citation != "" %}Citation: {{ pub.citation | strip_newlines }}

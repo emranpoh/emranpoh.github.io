@@ -1,0 +1,168 @@
+# Verbatim quotes supporting _data/paper_methods.yml (checked against the source texts on 2026-12-05).
+- paper: show-it-software-guidance
+  source_used: /Users/emranpoh/Library/CloudStorage/Dropbox/backups/manuscripts/chi26-showit.pdf (camera-ready PDF with ACM rights block, ISBN and DOI. Not checked byte-for-byte against the ACM DL version)
+  evidence:
+    doi: https://doi.org/10.1145/3772318.3791200
+    paper_kind: This observational study employed a qualitative, exploratory approach to examine modality choice patterns during software skill instruction.
+    methods[0].study: we conducted an observational study of ten teacher–student pairs (N=10 pairs)
+    methods[0].design: This observational study employed a qualitative, exploratory approach to examine modality choice patterns during software skill instruction.
+    methods[0].participants.n: Ten teacher-student pairs participated in the study (N=10 pairs).
+    methods[0].participants.who: The study involved experienced Figma users with six months or more experience, and they taught novices with minimal or no prior experience via videoconferencing.
+    methods[0].participants.who (10 teachers, 10 students): 'Participant demographics (N=10 pairs: 10 teachers, 10 students; ages 20-35+; 12F, 7M, 1O).'
+    methods[0].participants.recruitment: Recruitment occurred through targeted outreach on social media and university networks.
+    methods[0].setting: Sessions were conducted in a controlled lab setting where teacher and student used separate laptops connected to the same Zoom call, enabling screen sharing, annotation, and remote control.
+    methods[0].tasks_or_conditions[0]: This was followed by Task 1 (Weather Icons) with 15-30 minutes of teaching, 10 minutes of post-task testing, and a 10-minute discussion.
+    methods[0].tasks_or_conditions[1]: Task 2 (Weather Cards) commenced with 15-30 minutes of teaching, 10 minutes of post-task testing, and a final 10-minute discussion.
+    methods[0].tasks_or_conditions[2]: Following each main lesson, students completed independent tests where they applied learned skills to new but similar tasks
+    methods[0].tasks_or_conditions[3]: Teachers could use any communication modality, including speech, visual annotation, or remote screen control, based on their preferences and student needs.
+    methods[0].data_collected: We collected synchronized screen and audio recordings from all sessions, capturing the student’s Figma interface, teacher annotations, remote-control actions, and all verbal interactions.
+    methods[0].data_collected (extraction): we extracted (1) visual annotations drawn through Zoom’s annotation tools, (2) remote-control segments where teachers directly manipulated the student’s interface, and (3) speech transcripts
+    methods[0].data_collected (interviews): Following each task and at the end of each session, semi-structured interviews were conducted to capture both teacher and student perspectives
+    methods[0].data_collected (tests): These post-lesson tests were video-recorded to assess skill transfer and retention.
+    methods[0].measures[0]: The team discussed again to resolve discrepancies and generate the final modality usage frequency counts.
+    methods[0].measures[1]: All students (10/10) completed Test 1 successfully, and nine students (9/10) completed Test 2.
+    methods[0].measures[2]: they independently coded the rest of the data and achieved an inter-rater reliability (Cohen’s Kappa) of 0.82.
+    methods[0].analysis: For the modality usage patterns, we performed content analysis over the data collected.
+    methods[0].analysis (thematic): For higher-level teacher-student dynamics, we followed a similar workflow but took the inductive thematic analysis approach
+    methods[0].analysis (affinity, 0.77): used affinity diagramming to group them into initial themes. ... Our final behavior analysis reached an inter-rater reliability of 0.77.
+    methods[0].session_length_and_compensation: Each teaching session followed a standardized procedure lasting approximately 1.5 hours per teacher-student pair.
+    methods[0].session_length_and_compensation (pay): Participants received $30 in compensation.
+    related_work_sections: 2 Related Work ... 2.1 Foundational Learning Theories ... 2.2 Software Task Assistance and Learning ... 2.3 Multimodality in Education ... 2.4 Adaptiveness of Guidance Tools
+  notes: n counts pairs (20 individuals). Setting is a lab with both people on Zoom, but the intro also says teaching was via videoconferencing, and Appendix 8.1 adds they sat facing each other behind a divider. Measured session durations were 61-92 minutes (M=71.5), against the planned approximately 1.5 hours. Pilot studies with no-Figma-experience participants were used to calibrate task difficulty, details not reported. Ethics approval stated. The paper itself says it analysed teaching behaviour rather than learning outcomes (Limitations). Author order on the title page (Poh, Zhang, Hou, Li) differs from the ACM Reference Format line (Poh, Hou, Zhang, Li). The ACM reference line says 18 pages. The PDF title uses curly quotes.
+- paper: when-not-to-help
+  source_used: '/Users/emranpoh/work/emranpoh.github.io/assets/pdfs/when-not-to-help.pdf (author PDF in ACM template with unfilled placeholders: 2018, Conference acronym ’XX, Woodstock NY, DOI XXXXXXX.XXXXXXX)'
+  evidence:
+    paper_kind: This position emerges from an observational study [1] of human teachers coordinating speech, visual annotations, and remote screen control while teaching software skills to novices.
+    methods[0].study: This position emerges from an observational study [1] of human teachers
+    methods[0].design: We conducted an observational study of ten teacher-student pairs (N=10) where experienced Figma users taught novices two progressive design tasks through videoconferencing.
+    methods[0].participants.n: We conducted an observational study of ten teacher-student pairs (N=10)
+    methods[0].participants.who: Teachers were experienced Figma users (6+ months to 2+ years), and most had prior teaching experience. Students ranged from complete novices to those with 1-6 months of basic experience.
+    methods[0].setting: we induced genuine learning pressure within a controlled lab environment.
+    methods[0].setting (divider): Despite physical separation by a divider (to prevent face-to-face nonverbal cues), the teacher-student relationships remained authentic
+    methods[0].tasks_or_conditions[0-1]: 'The two Figma design tasks: Weather Icons Creation (left) and Weather Cards Design (right)'
+    methods[0].tasks_or_conditions[2]: students knew they would complete independent transfer tests immediately after each lesson
+    methods[0].tasks_or_conditions[3]: The study was deliberately constrained to three communication modalities (speech, visual annotations via Zoom’s drawing tools, and remote screen control)
+    methods[0].measures[0]: All students performed well on transfer tests (10/10 completed Test 1, 9/10 completed Test 2)
+    methods[0].builds_on: This position emerges from an observational study [1]
+  notes: 'No study of its own. Section 2 is titled with the CHI ’26 paper’s title and summarises that study [1], so the methods entry records only what this PDF states about it. Recruitment, data collected, analysis, session length and compensation are not stated here and are left null or empty. N is given as N=10 without saying pairs, though the sentence says ten teacher-student pairs. No Related Work section (sections are 1 Introduction, 2 the CHI-titled study summary, 3 Implications for GenAI Design, 4 Personal Interests and Background). The workshop is not named in the PDF, the venue block is an unfilled template, and the running header says Poh and Li while only Emran Poh is listed as author. For fact-checkers: Section 3.1 states outcome patterns (students with too much direct control struggled with transfer) that the CHI paper’s Limitations say were not analysed (it analysed teaching behaviour, not learning outcomes).'
+- paper: desire-paths-in-learning
+  source_used: /Users/emranpoh/work/emranpoh.github.io/assets/pdfs/desire-paths.pdf (author PDF, no ACM rights block, venue or DOI)
+  evidence:
+    paper_kind: This position paper takes up that thread.
+    methods[0].study: We conducted an observational study of ten teacher–student pairs in which experienced Figma users taught novices two graphic design features through multi-step procedures [1].
+    methods[0].design: We conducted an observational study of ten teacher–student pairs
+    methods[0].participants.n: We conducted an observational study of ten teacher–student pairs
+    methods[0].participants.who: experienced Figma users taught novices two graphic design features through multi-step procedures [1].
+    methods[0].setting: Sessions were conducted via videoconferencing with screen sharing, annotation, and remote control
+    methods[0].tasks_or_conditions[0]: experienced Figma users taught novices two graphic design features through multi-step procedures [1].
+    methods[0].tasks_or_conditions[1]: 'The setup mimicked possible AI tutor modalities by limiting communication to three channels: speech, visual annotations, and remote screen control.'
+    methods[0].data_collected[0]: all interactions were recorded and analyzed for modality use, switching, and adaptation.
+    methods[0].analysis: all interactions were recorded and analyzed for modality use, switching, and adaptation.
+    methods[0].builds_on: We conducted an observational study of ten teacher–student pairs in which experienced Figma users taught novices two graphic design features through multi-step procedures [1].
+  notes: No study of its own. Section 2 is titled with the CHI ’26 paper’s title and summarises it [1]. The preliminary taxonomy of four deviation types (anticipatory skipping, answer-seeking, exploratory wandering, productive stalling) is described as drawn from patterns observed across our ten tutoring sessions [1], with no separate method stated, so it is not recorded as a study. No Related Work section (sections are 1 Introduction, 2 the CHI-titled study summary, 3 Desire Paths in Software Learning, 4 Design Implications and Research Agenda, 5 Future Work, 6 Conclusion). The PDF names no workshop or venue. The setting is given only as videoconferencing, while the CHI paper says a controlled lab with both on Zoom. pdftotext output is out of reading order in places (two-column layout).
+- paper: not-too-early-ai-mediated-self-disclosure
+  source_used: https://dl.acm.org/doi/10.1145/3800645.3812961 (published full text)
+  evidence:
+    paper_kind: Second, we build on prior work on self-disclosure in relationship development by contributing an empirical account of how users envision AI agents scaffolding
+    methods[0].study: We conducted an interview-based study to examine how users reason about both the potential benefits and the risks of AI agents mediating self-disclosure in online dating.
+    methods[0].design: First, we relied on semi-structured interviews with illustrative provocations.
+    methods[0].participants.n: We recruited 29 individuals who had used dating apps within the past year.
+    methods[0].participants.who: We recruited 29 individuals who had used dating apps within the past year.
+    methods[0].participants.recruitment: Participants were recruited via online sign-up forms circulated through social media and community channels.
+    methods[0].tasks_or_conditions[0-1]: 'Phase 1: AI Mediation Provocations. ... Phase 2: Recalling Awkward Past Exchanges & Speculating on Design.'
+    methods[0].tasks_or_conditions[2-3]: (1) pacing, or the timing and appropriateness of disclosures relative to the stage of the relationship ... and (2) reciprocity, or the balance of sharing between participants
+    methods[0].tasks_or_conditions[4-5]: organized along a 2×2 structure defined by delivery mode (private messages visible only to the participant vs. public messages visible to both partners) and perspective
+    methods[0].data_collected[0-1]: All interviews were video-recorded, transcribed verbatim, and anonymized.
+    methods[0].data_collected[2]: As part of the form, we collected demographic information (age, gender, highest completed education, number of serious romantic relationships
+    methods[0].analysis: The analysis was informed by an inductive thematic analysis approach [7], in which the codebook was developed iteratively. We used MAXQDA
+    methods[0].session_length_and_compensation: Sessions lasted 90–120 minutes, and participants were compensated for their time.
+    related_work_sections: 2 Related Work 2.1 Self-Disclosure in Romantic Relationships ... 2.2 AI Mediation for Dyadic Interaction
+  notes: 'Source is the ACM DL landing page full text (HTML render plus PDF text layer, fetched via web_fetch_exa); the fullHtml URL returned only metadata. The HTML render omitted the top-level ''2 Related Work'' heading, which was confirmed in the PDF text layer. Setting (remote / in person) is not stated, so null. No named measures or instruments, so []. The abstract also says ''29 semi-structured interviews''. Sample per paper: 14 men, 14 women, one non-binary, aged 21 to 46. Protocol approved by institutional IRB. Compared with the Overleaf draft (folder chi26-dating-disclosure): the participants subsection is titled ''Interviewees'' in the draft vs ''3.3 Participants'' in the published version. The draft has a commented-out compensation amount (NT$400) that does not appear in the published text, so it is not used. N=29, session length and analysis wording match.'
+- paper: grandpa-speak-nicer-chatbot
+  source_used: https://dl.acm.org/doi/10.1145/3800645.3813010 (published full text)
+  evidence:
+    methods[0].study: 3 Scenario-based Design Interview
+    methods[0].design: We conducted approximately 90-minute semi-structured design interviews with each participant pair.
+    methods[0].participants.n: Participant demographics and communication frequency (N=20; 10 parent–child dyads).
+    methods[0].participants.who: We recruited 10 pairs of participants via social media postings in Singapore, with each pair consisting of two family members from different generations.
+    methods[0].participants.recruitment: We recruited 10 pairs of participants via social media postings in Singapore
+    methods[0].tasks_or_conditions[0-3]: 'Specifically, the scenarios included: S1 Elder → Young Divergence, S2 Young → Elder Divergence, S3 Elder → Young Underaccommodation, and S4 Young → Elder Underaccommodation.'
+    methods[0].tasks_or_conditions[4-7]: Crossing intervention target and timing resulted in four chatbot conditions, as shown in Figure 1.
+    methods[0].data_collected[0-2]: the dataset comprised 160 chatbot designs ... as well as approximately 11 hours of audio-recorded discussions and interviews. All audio recordings were transcribed using Otter.ai and manually proofread
+    methods[0].data_collected[3]: We then collected basic demographic and contextual information, including participants’ age, upbringing, and the frequency of communication between the two family members.
+    methods[0].analysis: We analyzed the data using an inductive reflexive thematic analysis approach [11].
+    methods[0].session_length_and_compensation: We conducted approximately 90-minute semi-structured design interviews with each participant pair.
+    related_work_sections: 2.1 Expanding the Palette of Intergenerational Interaction ... 2.2 Communication Accommodation Theory ... 2.3 Mediating Text-based Communciation
+  notes: 'Source is the ACM DL landing page full text (HTML render, fetched via web_fetch_exa). The HTML render omitted the top-level section 2 heading. ''Related Work'' is taken from the Overleaf source (\section{Related Work}) and was not confirmed in the published text, so its number and wording are unverified. ''Communciation'' is a typo in the published heading, kept verbatim. paper_kind left null because the paper frames itself as ''primarily conceptual and exploratory, rather than evaluative or prescriptive'' while reporting an interview study. n=20 comes from the Table 2 caption. The text says ''10 pairs''. The caption calls them ''parent–child dyads'', and Limitations says ''the final sample consisted entirely of parent-child pairs''. Ages: elder 48 to 68, younger 18 to 35. Setting is null: participants were recruited in Singapore and ''seated separately'', but in person or remote is not stated. Compensation and ethics approval are not stated. No named measures. Each pair did two
+    of the four scenarios (one younger sender, one elder sender), with an individual design phase of about 15–20 min and joint discussion of about 10–15 min per scenario. Comparison with the Overleaf draft: methods headings, ''10 pairs'', recruitment, durations and the 160 designs / 11 hours match. The draft marks the recruitment phrase with \rev{}, a revision added for camera-ready. No differences spotted.'
+- paper: artefact-awareness-workspaces
+  source_used: /Users/emranpoh/Library/CloudStorage/Dropbox/backups/manuscripts/ismar23-workshop-artefact-awareness.pdf (author PDF)
+  evidence:
+    methods: Finally, we outline a study design that aims to understand the differential impact of artefact awareness on remote collaboration activity.
+    related_work_sections: We briefly outline three areas of related work that set the stage for our work.
+  notes: 'No study was carried out. Section 4 ''Pilot Study Design'' describes a planned study in the future tense (e.g. ''users will complete tasks'', hypotheses H1 and H2), so methods is []. paper_kind left null: the paper introduces a framework, design sketches and a planned study but does not label itself (e.g. as a position paper). Author PDF from the manuscript archive; may differ from the IEEE published version. Headings in the PDF are set in small caps (text extraction shows ''R ELATED W ORK''), written here in normal case.'
+- paper: mr-assembly-planning
+  source_used: https://arxiv.org/pdf/2209.01252 (preprint, arXiv v1, 2 Sep 2022)
+  evidence:
+    methods[0].study: A list of assembly planning features were obtained through a requirement gathering session with professional design engineers.
+    methods[0].participants.who: a requirement gathering session with professional design engineers
+    methods[0].data_collected: A list of assembly planning features were obtained through a requirement gathering session
+    methods[1].study: 5.1 Pilot Quantitative Study and Results
+    methods[1].design: the relative usability and sense of flow of the application was assessed by a group of users with little to no existing expertise through a pilot quantitative study.
+    methods[1].participants.n: 'participants (n=7, Age: 20-45) who have no prior experience in mixed reality and engineering'
+    methods[1].participants.who: 'participants (n=7, Age: 20-45) who have no prior experience in mixed reality and engineering'
+    methods[1].tasks_or_conditions: are required to assemble the vehicular lifter through the use of all available assembly guidance.
+    methods[1].data_collected: At the end of the assembly session, the relative usability [1] and perceived flow [3] of the application were recorded.
+    methods[1].measures: 'Table 2: System Usability Scale Scores (n=7)'
+    methods[1].system_or_apparatus: The application was developed using Unity Engine and deployed and tested on Microsoft Hololens 2.
+    methods[2].study: 5.2 Pilot Qualitative Study and Results
+    methods[2].design: 'A pilot think-aloud was conducted on senior design engineers (n=3, Age: 35-50)'
+    methods[2].participants.n: 'A pilot think-aloud was conducted on senior design engineers (n=3, Age: 35-50)'
+    methods[2].participants.who: The participants had 8 to 10 years of experience in coordinating assembly planning and conducting design reviews.
+    methods[2].tasks_or_conditions: The participants were required to assemble the heavy vehicular loader.
+    methods[2].data_collected: A thematic analysis was conducted upon the think-aloud and semi-structured feedback by the participants.
+    methods[2].analysis: A thematic analysis was conducted upon the think-aloud and semi-structured feedback by the participants.
+    methods[2].system_or_apparatus: All assembly planning features and interactions were built using gestures and interaction components within Microsoft's Mixed Reality Toolkit (MRTK).
+    related_work_sections: 2 Related Work
+  notes: 'Source is the arXiv preprint, not the Springer published chapter; content may differ. The paper calls the evaluations ''two preliminary studies'' / ''Two pilot evaluations''. The requirement gathering session is mentioned in one sentence only (no n, procedure or participants details). paper_kind left null (no self-label). No setting, recruitment, session length or compensation stated for any study. Analysis for the quantitative pilot not stated (only means and SDs reported). Inconsistencies in the source itself: abstract gives usability M=56.1 while Table 2 gives 56.07; abstract reports ''a sense of involvement in the activity (M=13.1, SD=3.3)'', while in the body and Table 3 M=13.1/13.14, SD=3.3/3.34 is the Challenge Skill Balance subscale and is described as feeling ''somewhat competent''. The assembly is variously called ''vehicular heavy lifter'', ''vehicular lifter'' and ''heavy vehicular loader''. Table 1 lists features obtained from the requirement session (Component Manipulation,
+    Spatial Awareness, Assembly Guidance).'
+- paper: mr-load-application-fea
+  source_used: /private/tmp/claude-501/s/285106257818/scratchpad/papers/lncs21-mr-fea-load/samplepaper.tex (LaTeX draft)
+  evidence:
+    methods[0].study: A pilot within-subjects usability experiment was conducted on a set of ten healthy participants
+    methods[0].design: Different methods of interacting with the FEA results will be compared using a mixed-methods approach to find out more about the usability of the interactions.
+    methods[0].participants.n: A pilot within-subjects usability experiment was conducted on a set of ten healthy participants
+    methods[0].participants.who: All 10 volunteer participants were final year undergraduates with little to no experience in MR or FEA, between the ages of 20-30.
+    methods[0].participants.recruitment: All 10 volunteer participants were final year undergraduates
+    methods[0].tasks_or_conditions: 'Three gesture interfaces were developed to allow application of load parameters on a surface of a model, namely: Point-Apply, Point-Hold, and Point-Drag.'
+    methods[0].data_collected: While undergoing each interface, participants were asked to think-aloud. A semi-structured interview was conducted with participants after completing all three conditions.
+    methods[0].data_collected[2]: A baseline SSQ score was recorded before the experiment and at the end of each interface.
+    methods[0].measures: 'The participant will also be required to complete the following survey instruments:'
+    methods[0].analysis: A post-experiment analysis was conducted to discern any possible effects that would allow us to understand further the learnability and usability of the interfaces.
+    methods[0].system_or_apparatus: Microsoft HoloLens 1 was used as the testing headset for all gestures and interactions that were built using MRTK for the Microsoft Hololens 1 Mixed Reality headset.
+    related_work_sections: Related Work
+  notes: 'Source is the authors'' LaTeX draft, which may differ from the published LNCS chapter. Headings given without numbers because the .tex has no explicit numbering: Related Work is a \section with \subsections ''Computation of FEA in MR'', ''Interaction of FEA in MR'', ''Gesture Taxonomy'', and the last three items are \subsubsection headings under ''Gesture Taxonomy''. Setting, session length and compensation not stated. Analysis is only described as a ''post-experiment analysis'' and ''mixed-methods approach''; results report means and SDs per interface, no named statistical test. The introduction calls it ''a mixed-methods user study''. paper_kind left null (no self-label). The draft names the instrument ''Simulation Sickness Questionnaire (SSQ)'' in the list and ''simulator questionnaire'' in results.'
+- paper: designing-with-holograms
+  source_used: /Users/emranpoh/work/emranpoh.github.io/assets/pdfs/newriis.pdf (author PDF)
+  evidence:
+    paper_kind: Designing with Holograms – A Preliminary Study On Improving Design Visualisation Through Holographic Display
+    methods[0].study: An internal preliminary user study was conducted for our internally developed MR application
+    methods[0].participants.n: Three senior design engineers from an engineering design firm were asked to participate.
+    methods[0].participants.who: Three senior design engineers from an engineering design firm were asked to participate.
+    methods[0].tasks_or_conditions: They were then asked to utilize the application to test its usefulness in design visualization for 15 minutes.
+    methods[0].data_collected: Following the study, participants were then asked for their views on how the application would help their process.
+    methods[0].session_length_and_compensation: asked to utilize the application to test its usefulness in design visualization for 15 minutes.
+    methods[0].system_or_apparatus: deployed on Microsoft HoloLens2 (HL2), that allows design engineers to manipulate, scale and position holographic CAD components onto each other to test assembly feasibility.
+    related_work_sections: I. BACKGROUND
+  notes: One-page extended abstract. paper_kind 'empirical study' rests only on the title's 'A Preliminary Study'. 'I. Background' (set in capitals in the PDF) is a short motivation paragraph rather than a review of related work; there is no Related Work section. Procedure also included 'a brief explanation of the background of the project, and an orientation to HL2 gestures and the MR application'. No DOI found in the PDF. Author PDF from the personal website; may differ from any published proceedings version.
+- paper: intvrsection
+  source_used: https://dl.acm.org/doi/fullHtml/10.1145/3581961.3610373 (published)
+  evidence:
+    paper_kind: This demo presents a virtual reality (VR) environment developed for evaluating signalized and unsignalized intersection scenarios using low cost head-mounted devices (HMD).
+    methods: This simulation can be used for conducting user studies to test AV eHMIs or behavior interventions with participants.
+    related_work_sections: 2 RELATED WORK
+  notes: 'Full text obtained from the ACM DL full-HTML page via web fetch. No user study is reported: section ''4 Method'' (subsection ''4.1 VR Simulation and Study Setup'') describes the simulation framework and intended setup (Meta Quest Two HMD with 2 handheld controllers, tethered to a laptop, 15 x 5 meter clear space, Unity 3D, AutoDesk 3DS Max), not a conducted study, so methods is []. Related Work has no subsections. Headings appear in capitals on the ACM page, written here in normal case. Emran Poh is fifth of six authors.'
+- paper: mr-fea-design-review
+  source_used: https://doi.org/10.1109/ismar-adjunct57072.2022.00136 (abstract only)
+  evidence: {}
+  notes: Full text not found. One web search found only the DOI/abstract record, IEEE Xplore (paywalled), the author's site (abstract), researchr and the ISMAR 2022 poster programme; no arXiv or open copy. Per instructions, methods and related work are not reconstructed from the abstract. The abstract mentions 'A preliminary evaluation study conducted an engineering design review with participants in either MR or on a conventional desktop computer, measuring the usability, sense of flow, and workload' and calls it a 'pilot study', but n, design and instruments are not given there. researchr lists pages 657-662.
