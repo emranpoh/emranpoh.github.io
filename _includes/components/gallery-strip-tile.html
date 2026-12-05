@@ -86,7 +86,7 @@
       {% if include.link and include.link != '' %}
         <span class="gallery-strip-link-badge" aria-hidden="true">{% include icon.html name="external-link-alt" %}</span>
       {% endif %}
-      <img src="{{ tile_thumbnail }}" alt="" class="gallery-strip-thumb{% if include.image_natural %} gallery-strip-thumb-natural{% endif %}" loading="lazy">
+      <img src="{{ tile_thumbnail }}" alt="" width="800" height="800" class="gallery-strip-thumb{% if include.image_natural %} gallery-strip-thumb-natural{% endif %}" loading="lazy">
       {% if include.video and include.video != '' %}
         <span class="gallery-strip-play-badge" aria-hidden="true">▶</span>
       {% endif %}
