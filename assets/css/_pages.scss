@@ -155,16 +155,26 @@ footer,
   }
 }
 
-/* Agents page: show the Markdown source as plain text, the way agents get it */
+/* Agents page: show the Markdown source as raw, machine-facing text.
+   Agents read /agents.md, so this page is styled for the people who click
+   "view as an agent": small, dense, full width, in the secondary text colour. */
 .agent-raw {
   margin: 0;
   padding: 0;
   background: none;
   border: none;
   font-family: 'Fragment Mono', ui-monospace, monospace;
-  font-size: 0.8125rem;
-  line-height: 1.6;
-  color: var(--text-primary);
+  font-size: 0.6875rem;
+  line-height: 1.45;
+  color: var(--text-secondary);
   white-space: pre-wrap;
   overflow-wrap: anywhere;
+}
+
+/* Agents page: no reading column, the text runs the full window width */
+@include tablet-up {
+  .content-agent .content-inner {
+    max-width: none;
+    padding: 0 1.5rem;
+  }
 }
