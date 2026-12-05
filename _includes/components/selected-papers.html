@@ -1,0 +1,42 @@
+{% comment %} Curated paper strip: shows only the papers whose url is listed in include.urls (in that order).
+   Used by the homepage. Tile markup is the same as gallery-strip.html. {% endcomment %}
+{% assign known_pub_urls = site.pages | map: 'url' %}
+<section class="gallery-strip" aria-label="Selected papers" data-header-label="paps-n-pubs">
+  <div class="curated-strip-head">
+    <h2 id="publications-heading" class="publications-subsection-title type-section">selected papers</h2>
+    <span class="curated-strip-links">
+      <a class="curated-strip-more" href="{{ '/work/#publications-heading' | relative_url }}">all papers</a>
+      <span aria-hidden="true">&middot;</span>
+      <a class="curated-strip-more" href="{{ '/work/#events-heading' | relative_url }}">talks, events, projects</a>
+    </span>
+  </div>
+  <div class="gallery-strip-grid">
+    {% for wanted in include.urls %}
+      {% assign pub = site.data.pubs | where: 'url', wanted | first %}
+      {% unless pub %}{% continue %}{% endunless %}
+      {% assign pub_url_with_slash = pub.url | append: '/' %}
+      {% if pub.url and known_pub_urls contains pub_url_with_slash %}
+        {% assign pub_href = pub_url_with_slash | relative_url %}
+      {% else %}
+        {% assign pub_href = '' %}
+      {% endif %}
+      {% if pub.image and pub.image != '' %}
+        {% assign pub_image = '/assets/images/projects/' | append: pub.image | relative_url %}
+      {% else %}
+        {% assign pub_image = '' %}
+      {% endif %}
+      {% if pub.thumbnail and pub.thumbnail != '' %}
+        {% assign pub_thumbnail = '/assets/images/projects/' | append: pub.thumbnail | relative_url %}
+      {% else %}
+        {% assign pub_thumbnail = '' %}
+      {% endif %}
+      {% assign pub_venue = pub.venue_short | default: pub.venue %}
+      {% assign pub_count = 0 %}
+      {% if pub.extra_images and pub.extra_images.size > 0 %}
+        {% assign pub_count = pub.extra_images.size | plus: 1 %}
+      {% endif %}
+      {% include components/gallery-strip-tile.html image=pub_image thumbnail=pub_thumbnail image_natural=pub.image_natural image_caption=pub.image_caption caption_human=pub.caption_human title=pub.title title_short=pub.title_short venue=pub_venue venue_detail=pub.workshop_name abstract=pub.abstract_short citation=pub.citation authors=pub.authors links=pub.tags url=pub_href count=pub_count open_page=true source="publication" %}
+    {% endfor %}
+  </div>
+</section>
+

@@ -37,6 +37,18 @@
   var seriesNextBtn = document.getElementById('gallery-overlay-series-next');
   if (!overlay) return;
 
+  // Keep the dialog a direct child of <body> so the rest of the page can be
+  // made inert while it is open (keyboard and screen-reader users stay inside).
+  if (overlay.parentNode !== document.body) document.body.appendChild(overlay);
+  var lastOpener = null;
+  function setPageInert(on) {
+    Array.prototype.forEach.call(document.body.children, function (el) {
+      if (el === overlay || el.tagName === 'SCRIPT') return;
+      if (on) el.setAttribute('inert', '');
+      else el.removeAttribute('inert');
+    });
+  }
+
   var seriesTiles = [];
   var seriesIndex = -1;
 
@@ -200,10 +212,14 @@
   });
 
   function closeOverlay() {
+    if (!overlay.classList.contains('is-open')) return;
     overlay.classList.remove('is-open');
     overlay.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
     video.pause();
+    setPageInert(false);
+    if (lastOpener && document.contains(lastOpener)) lastOpener.focus();
+    lastOpener = null;
   }
 
   function openOverlay(tile) {
@@ -254,7 +270,8 @@
         dimsValue.textContent = image.naturalWidth + ' × ' + image.naturalHeight;
       };
       image.src = imgSrc;
-      image.alt = tileTitleForAlt;
+      // Describe the picture itself when a caption exists, else fall back to the title
+      image.alt = tile.getAttribute('data-gallery-image-caption') || tileTitleForAlt;
     } else if (pdfLink) {
       image.src = '';
       typeValue.textContent = 'document';
@@ -342,12 +359,21 @@
     citationEl.textContent = citationText;
     citationWrap.style.display = citationText ? '' : 'none';
 
+    var wasOpen = overlay.classList.contains('is-open');
     overlay.classList.add('is-open');
     overlay.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
+    if (!wasOpen) {
+      lastOpener = tile;
+      setPageInert(true);
+      closeBtn.focus();
+    }
   }
 
   document.querySelectorAll('.gallery-strip-tile').forEach(function (tile) {
+    // Tiles that go to a page are real <a href> links: let the browser handle them
+    // (so Cmd-click and open-in-new-tab work).
+    if (tile.tagName === 'A') return;
     tile.addEventListener('click', function () {
       var tileLink = tile.getAttribute('data-gallery-link');
       if (tileLink) {

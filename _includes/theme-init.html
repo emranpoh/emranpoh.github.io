@@ -1,8 +1,11 @@
 <script>
-  // Apply any saved theme choice before first paint to avoid a flash.
+  // The site follows the visitor's system/browser light or dark setting.
+  // The header toggle is a temporary override for this tab only (sessionStorage),
+  // so a new visit goes back to following the system.
   (function () {
     try {
-      var saved = localStorage.getItem('colorTheme');
+      localStorage.removeItem('colorTheme'); // drop the old permanent choice
+      var saved = sessionStorage.getItem('colorTheme');
       if (saved === 'light' || saved === 'dark') {
         document.documentElement.setAttribute('data-theme', saved);
       }

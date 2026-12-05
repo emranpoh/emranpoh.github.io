@@ -10,13 +10,13 @@
 :root {
   color-scheme: light dark;
 
-  --bg-page: #f1efe9;
+  --bg-page: #fcfbfa;
   --bg-surface: #ffffff;
   --bg-surface-alt: #f7f7f7;
   --bg-hover: #e6e3dc;
   --text-primary: #000000;
   --text-secondary: rgba(0, 0, 0, 0.6);
-  --text-tertiary: #999999;
+  --text-tertiary: #6e6e6e; /* 5:1 on the page background (WCAG AA) */
   --border-color: #dcd9d1;
   --border-color-strong: #c9c5bb;
   --link-color: #3d46c2;

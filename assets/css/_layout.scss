@@ -13,8 +13,9 @@ body.layout-sidebar .main-content {
 
 /* Full-width desktop canvas: let the page use the full viewport width.
    Sections that need a readable text column (e.g. .content-inner, intro bio)
-   set their own max-width, so this only removes the outer page-level cap. */
-@media (min-width: 1281px) {
+   set their own max-width, so this only removes the outer page-level cap.
+   Starts at the tablet breakpoint so 769-1280px is centred like wider screens. */
+@media (min-width: 769px) {
   body.layout-sidebar .main-content,
   body.layout-masonry .main-column main.content {
     width: 100%;

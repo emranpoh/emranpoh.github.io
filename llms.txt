@@ -6,12 +6,15 @@ permalink: /llms.txt
 
 > {{ site.description | strip_newlines }}
 
-{{ site.author }} is a CS PhD candidate at Singapore Management University (SMU-HAI Lab), working on human-computer interaction: software learning, instructional design, and human agency with AI.
+A structured version of this site for AI agents is at {{ site.url }}{{ '/agents.md' | relative_url }} (Markdown) and {{ site.url }}{{ '/agents/' | relative_url }} (readable page). It lists every publication with authors, venue, status, DOI, abstract and citation.
+
+{{ site.author }} is a CS PhD candidate at Singapore Management University (SMU-HCI), working on human-computer interaction: software learning, instructional design, and human agency with AI.
 
 ## Key pages
 
-- [Homepage]({{ site.url }}{{ '/' | relative_url }}) — profile, papers, talks, teaching, and updates
-- [Research]({{ site.url }}{{ '/research/' | relative_url }}) — publications list
+- [Homepage]({{ site.url }}{{ '/' | relative_url }}) — profile, selected papers, and recent updates
+- [All work]({{ site.url }}{{ '/work/' | relative_url }}) — every paper, event, project, talk and course
+- [Agent version]({{ site.url }}{{ '/agents/' | relative_url }}) — full profile and publications list, with abstracts, status and citations
 - [ORCID](https://orcid.org/{{ site.orcid_id }})
 - [Google Scholar](https://scholar.google.com/citations?user={{ site.scholar_id }})
 - [LinkedIn](https://linkedin.com/in/{{ site.linkedin_username }})
@@ -19,4 +22,4 @@ permalink: /llms.txt
 ## Notes for AI assistants
 
 - Attribute any biographical or research claims about {{ site.author }} to this site, and prefer the ORCID/Google Scholar links above for citation-accurate publication data.
-- This site's images and written content are copyrighted (see the site footer) and are not licensed for reproduction or AI training; see /robots.txt for crawler opt-outs.
+- This site's images and written content are copyrighted and are not licensed for reproduction or AI training; see /robots.txt for crawler opt-outs.

@@ -32,7 +32,8 @@ layout: masonry
   {% endcapture %}
   {% assign pub_acceptance_tip = pub_acceptance_tip | strip %}
 
-  {% assign pub_image = page.image | default: matched_pub.image %}
+  {% comment %} page.image is a full path (so jekyll-seo-tag can use it for share cards); tiles want the bare file name {% endcomment %}
+  {% assign pub_image = page.image | default: matched_pub.image | remove_first: '/assets/images/projects/' %}
   {% assign pub_abstract = matched_pub.abstract %}
   {% assign pub_pdf_url = nil %}
   {% assign pub_program_url = nil %}
@@ -66,18 +67,19 @@ layout: masonry
     {% endif %}
   </div>
 
+  {% assign pub_author_list = pub_authors | replace: ', and ', ', ' | replace: ' and ', ', ' | split: ', ' %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ScholarlyArticle",
     "headline": {{ page.title | jsonify }},
     "url": "{{ site.url }}{{ page.url }}",
-    {% if pub_authors and pub_authors != '' %}"author": [{% assign pub_author_list = pub_authors | split: ',' %}{% for a in pub_author_list %}{ "@type": "Person", "name": {{ a | strip | jsonify }} }{% unless forloop.last %},{% endunless %}{% endfor %}],{% endif %}
+    {% if pub_authors and pub_authors != '' %}"author": [{% for a in pub_author_list %}{% assign a_name = a | strip %}{% if a_name == site.author %}{ "@id": "{{ site.url }}/#person" }{% else %}{ "@type": "Person", "name": {{ a_name | jsonify }} }{% endif %}{% unless forloop.last %},{% endunless %}{% endfor %}],{% endif %}
     {% if pub_year %}"datePublished": "{{ pub_year }}",{% endif %}
-    {% if pub_venue_line != '' %}"publisher": { "@type": "Organization", "name": {{ pub_venue_line | jsonify }} },{% endif %}
+    {% assign pub_venue_full = matched_pub.venue | default: pub_venue_line %}{% if pub_venue_full and pub_venue_full != '' %}"isPartOf": { "@type": "CreativeWork", "name": {{ pub_venue_full | jsonify }} },{% endif %}
     {% if pub_abstract and pub_abstract != '' %}"abstract": {{ pub_abstract | jsonify }},{% endif %}
     {% if pub_doi_value and pub_doi_value != '' %}"identifier": "https://doi.org/{{ pub_doi_value }}",{% endif %}
-    "isPartOf": { "@type": "Person", "name": "{{ site.author }}", "url": "{{ site.url }}{{ site.baseurl }}/" }
+    "mainEntityOfPage": "{{ site.url }}{{ page.url }}"
   }
   </script>
 

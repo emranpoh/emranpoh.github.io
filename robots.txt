@@ -2,43 +2,57 @@ User-agent: *
 Allow: /
 
 # Opt out of AI training crawlers (voluntary compliance only).
+# Each may still read /agents.md, the agent version of this site.
 User-agent: GPTBot
+Allow: /agents.md
 Disallow: /
 
 User-agent: ChatGPT-User
+Allow: /agents.md
 Disallow: /
 
 User-agent: CCBot
+Allow: /agents.md
 Disallow: /
 
 User-agent: Google-Extended
+Allow: /agents.md
 Disallow: /
 
 User-agent: Applebot-Extended
+Allow: /agents.md
 Disallow: /
 
 User-agent: ClaudeBot
+Allow: /agents.md
 Disallow: /
 
 User-agent: Claude-Web
+Allow: /agents.md
 Disallow: /
 
 User-agent: anthropic-ai
+Allow: /agents.md
 Disallow: /
 
 User-agent: Bytespider
+Allow: /agents.md
 Disallow: /
 
 User-agent: Amazonbot
+Allow: /agents.md
 Disallow: /
 
 User-agent: Meta-ExternalAgent
+Allow: /agents.md
 Disallow: /
 
 User-agent: cohere-ai
+Allow: /agents.md
 Disallow: /
 
 User-agent: PerplexityBot
+Allow: /agents.md
 Disallow: /
 
 Sitemap: https://emranpoh.github.io/sitemap.xml

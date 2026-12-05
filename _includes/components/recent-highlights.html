@@ -1,17 +1,22 @@
 {% comment %} Recent Highlights — dated list of recent news items.
-   Optional: limit (default 5)
+   Optional: limit (default 5), compact (date first as "01 aug 26", no time)
 {% endcomment %}
 {% assign max = include.limit | default: 5 %}
 {% assign items = site.data.news.news_items | sort: 'date' | reverse %}
 
-<section class="recent-highlights" aria-label="Updates">
+<section class="recent-highlights{% if include.compact %} recent-highlights-compact{% endif %}" aria-label="Updates">
   <ul class="highlights-list">
     {% for item in items limit: max %}
       {% assign item_datetime = item.date | append: ' ' | append: item.time %}
       {% assign d = item_datetime | date: '%-d %b %Y' %}
       <li class="highlights-item">
+        {% if include.compact %}
+        <span class="highlights-date">{{ item.date | date: '%d %b %y' | downcase }}</span>
+        <span class="highlights-text">{{ item.title | markdownify | remove: '<p>' | remove: '</p>' }}</span>
+        {% else %}
         <span class="highlights-text">{{ item.title | markdownify | remove: '<p>' | remove: '</p>' }}</span>
         <span class="highlights-date">{{ d }} &middot; {{ item.time }}</span>
+        {% endif %}
       </li>
     {% endfor %}
   </ul>

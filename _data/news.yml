@@ -48,7 +48,7 @@ news_items:
     type: "conference"
     conference: "DIS 2026"
     institution: "acm"
-    summary: "At DIS 2026 in Singapore, where Pei-Hua and Tianyi are presenting our two papers. Nice that it's local this time."
+    summary: "At DIS 2026 in Singapore, where Pei-Hua and Tianyi presented our two papers. Nice that it's local this time."
     content: |
       At DIS 2026 in Singapore for Pei-Hua and Tianyi's papers. Nice that it's local this time.
 
@@ -64,10 +64,10 @@ news_items:
     institution: "nus"
     summary: "Pre-DIS meetup hosted by the AI4SG Lab at NUS School of Computing, ahead of DIS 2026."
     content: |
-      Pre-DIS meetup hosted by the AI4SG Lab at NUS School of Computing, hosted by Asst Prof EJ Lee Yi-Chieh, ahead of DIS 2026.
+      Pre-DIS meetup hosted by the AI4SG Lab at NUS School of Computing (Asst Prof EJ Lee Yi-Chieh), ahead of DIS 2026.
 
   - id: news-016
-    title: "gonna be at [CHI 2026](/events/chi-2026/) in Barcelona to present our paper 🇪🇸"
+    title: "was at [CHI 2026](/events/chi-2026/) in Barcelona to present our paper 🇪🇸"
     date: "2026-04-13"
     time: "07:45"
     category: "Conference"
@@ -77,9 +77,9 @@ news_items:
     type: "conference"
     conference: "CHI 2026"
     institution: "acm"
-    summary: "Heading to Barcelona for CHI 2026 to present 'Show it, Don't Just Say It' in person."
+    summary: "Went to Barcelona for CHI 2026 to present 'Show it, Don't Just Say It' in person."
     content: |
-      Off to CHI 2026 in Barcelona, presenting our paper 'Show it, Don't Just Say It' in person. Excited to be back at CHI.
+      At CHI 2026 in Barcelona, presenting our paper 'Show it, Don't Just Say It' in person. Excited to be back at CHI.
 
   - id: news-015
     title: "Two of our papers got into DIS 2026, led by Pei-Hua and Tianyi 🎉"
@@ -110,7 +110,7 @@ news_items:
       Paper accepted to the CHI 2026 workshop on Understanding and Engaging Critical Resistance to AI in Education. We draw on human-teaching literature to think about when AI tutoring systems should hold back from helping — and why that matters for learning.
 
   - id: news-007
-    title: "Helping run [Future CS Education Workshop 2.0](/events/future-cs-education-workshop-2/), on the organising team"
+    title: "Helped run [Future CS Education Workshop 2.0](/events/future-cs-education-workshop-2/), on the organising team"
     date: "2026-01-25"
     time: "09:30"
     category: "Workshop"
@@ -122,7 +122,7 @@ news_items:
     institution: "nus"
     summary: "On the organising team for the student-focused NUS-Google Workshop 2.0 at NUS (Jan 25, 2026)."
     content: |
-      Helping run Future CS Education Workshop 2.0 — a one-day workshop at NUS (with Google and NUS support) where we're centering student voices on how AI is changing CS education.
+      Helped run Future CS Education Workshop 2.0 — a one-day workshop at NUS (with Google and NUS support) where we centered student voices on how AI is changing CS education.
 
   - id: news-005
     title: "Our paper 'Show it, Don't Just Say It' got accepted to CHI 2026 🇪🇸 🎉"
@@ -296,7 +296,7 @@ news_items:
       Graduated from NUS with a Master of Computing in July 2024.
 
   - id: news-010
-    title: "Gave a talk on [Emptiness, Isolation, Death, Hope: parallels from Death Stranding](/projects/death-stranding/) at NUS-HCI Lab"
+    title: "Gave a talk on Emptiness, Isolation, Death, Hope: parallels from Death Stranding at NUS-HCI Lab"
     date: "2024-01-24"
     time: "15:00"
     category: "Talk"
@@ -309,7 +309,7 @@ news_items:
       Gave a talk at NUS-HCI Lab on emptiness, isolation, death, and hope — drawing parallels from Kojima's Death Stranding for human connection.
 
   - id: news-011
-    title: "Gave a talk on [How to Use XR for Physical Assault](/projects/xr-ethics-black-mirror) at NUS-HCI Lab"
+    title: "Gave a talk on How to Use XR for Physical Assault at NUS-HCI Lab"
     date: "2023-06-23"
     time: "15:30"
     category: "Talk"

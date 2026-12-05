@@ -17,7 +17,7 @@ title: Emran Poh
 email: emranpoh@gmail.com
 work_email: emran.poh.2025@smu.edu.sg
 description: >-
-  CS PhD @ SMU-HAI Lab — software learning, instructional design, and human agency with AI
+  CS PhD @ SMU-HCI — software learning, instructional design, and human agency with AI
 baseurl: ""
 url: "https://emranpoh.github.io"
 author: Emran Poh
@@ -105,6 +105,11 @@ defaults:
       type: "publications"
     values:
       layout: "pages/publication"
+  # Keep verification files and stray PDFs out of sitemap.xml
+  - scope:
+      path: "googleb503b410df61b723.html"
+    values:
+      sitemap: false
 
 # Exclude from processing
 exclude:
@@ -120,3 +125,13 @@ exclude:
   - .git/
   - .gitignore
   - README.md
+  # Build tooling and local-only folders: never publish
+  - scripts/
+  - tools/
+  - nightshade-todo/
+  - package.json
+  - package-lock.json
+  - postcss.config.js
+  - docker-compose.yml
+  - _templates/
+  - assets/pdfs/sample.pdf

@@ -6,7 +6,7 @@
   <meta name="google-site-verification" content="_SkyeQz8QnWuiacmJ5NwERPqONMd7w2CJG" />
   <meta name="robots" content="noai, noimageai">
   <link rel="manifest" href="{{ '/manifest.json' | relative_url }}">
-  <meta name="theme-color" content="#f1efe9">
+  <meta name="theme-color" content="#fcfbfa">
   {% include favicon.html %}
   {% seo %}
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
   {% include theme-init.html %}
   {% include schema-person.html %}
+  {% include agent-alternate.html %}
   {% include analytics.html %}
   <script>
     // Check for saved theme preference
@@ -25,7 +26,6 @@
   </script>
 </head>
 <body class="layout-sidebar{% if page.url == '/404.html' %} page-error{% endif %}{% if page.id == 'landing' %} page-landing{% endif %}{% if page.id == 'research' %} page-research{% endif %}">
-  <a href="#main-content" class="skip-link">Skip to main content</a>
   {% unless page.id == 'landing' %}
   <!-- Scroll progress indicator -->
   <div class="scroll-progress" role="progressbar" aria-label="Page scroll progress" aria-valuemin="0" aria-valuemax="100">

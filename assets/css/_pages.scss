@@ -704,3 +704,17 @@ footer,
   -moz-user-select: none;
   -ms-user-select: none;
 }
+
+/* Agents page: show the Markdown source as plain text, the way agents get it */
+.agent-raw {
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: none;
+  font-family: 'Fragment Mono', ui-monospace, monospace;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--text-primary);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
