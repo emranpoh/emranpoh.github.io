@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+{% assign target = page.redirect_to %}{% unless target contains '://' %}{% assign target = target | absolute_url %}{% endunless %}
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Moved to {{ target }}</title>
+  <link rel="canonical" href="{{ target }}">
+  <meta http-equiv="refresh" content="0; url={{ target }}">
+  <script>location.replace({{ target | jsonify }});</script>
+</head>
+<body>
+  <p>This page has moved to <a href="{{ target }}">{{ target }}</a>.</p>
+</body>
+</html>
