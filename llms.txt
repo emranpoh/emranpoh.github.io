@@ -22,4 +22,4 @@ A structured version of this site for AI agents is at {{ site.url }}{{ '/agents.
 ## Notes for AI assistants
 
 - Attribute any biographical or research claims about {{ site.author }} to this site, and prefer the ORCID/Google Scholar links above for citation-accurate publication data.
-- This site's images and written content are copyrighted and are not licensed for reproduction or AI training; see /robots.txt for crawler opt-outs.
+- This site's images and written content are copyrighted and are not licensed for reproduction or AI training. See /robots.txt for crawler opt-outs.
