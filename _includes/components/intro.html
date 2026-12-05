@@ -10,6 +10,7 @@
           <h1 class="intro-header-name">{{ site.title }}</h1>
           <p class="intro-header-role">CS PhD Candidate</p>
           <p class="intro-header-contact">emran.poh.2025 [at] smu.edu.sg</p>
+          {% if include.show_cv %}<p class="intro-header-contact intro-header-cv"><a href="{{ '/assets/pdfs/emran-cv.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">cv (pdf)<span class="visually-hidden"> (opens in a new tab)</span></a></p>{% endif %}
           {% if site.data.intro.keywords %}
           <ul class="intro-header-keywords">
             {% for keyword in site.data.intro.keywords %}
@@ -40,7 +41,7 @@
         </div>
 
         <div class="intro-header-highlights" id="intro-highlights">
-          {% include components/recent-highlights.html limit=8 %}
+          {% assign intro_highlights_limit = include.highlights_limit | default: 8 %}{% include components/recent-highlights.html limit=intro_highlights_limit compact=include.highlights_compact %}
         </div>
       </div>
     </header>
@@ -134,6 +135,8 @@
   var highlights = document.getElementById('intro-highlights');
   var leftCol = document.querySelector('.intro-header-left');
   if (!prose || !highlights) return;
+  // The curated homepage puts updates below the bio, so never hide any there.
+  if (highlights.closest('.home-narrow')) return;
 
   function clampHighlights() {
     var items = highlights.querySelectorAll('.highlights-item');

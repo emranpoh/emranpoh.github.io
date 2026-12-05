@@ -2,10 +2,35 @@
 {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": "{{ site.url }}/#person",
   "name": "{{ site.author }}",
   "url": "{{ site.url }}{{ site.baseurl }}/",
-  "jobTitle": "{{ site.description | split: '—' | first | strip }}",
-  "image": "{{ site.url }}{{ site.profile_image | relative_url }}",
+  "jobTitle": "PhD candidate",{% if site.show_profile_photo %}
+  "image": "{{ site.url }}{{ site.profile_image | relative_url }}",{% endif %}
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": {{ site.data.intro.university | jsonify }}
+  },
+  "memberOf": {
+    "@type": "ResearchOrganization",
+    "name": "SMU-HCI",
+    "url": "https://smuhci.com/"
+  },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "National University of Singapore" },
+    { "@type": "CollegeOrUniversity", "name": "University of Glasgow" }
+  ],
+  "knowsAbout": {{ site.data.intro.keywords | jsonify }},
+  "subjectOf": {
+    "@type": "WebPage",
+    "name": "Agent version of this site",
+    "url": "{{ site.url }}{{ '/agents/' | relative_url }}",
+    "encoding": {
+      "@type": "MediaObject",
+      "contentUrl": "{{ site.url }}{{ '/agents.md' | relative_url }}",
+      "encodingFormat": "text/markdown"
+    }
+  },
   "sameAs": [
     "https://linkedin.com/in/{{ site.linkedin_username }}",
     "https://scholar.google.com/citations?user={{ site.scholar_id }}"{% if site.orcid_id %},

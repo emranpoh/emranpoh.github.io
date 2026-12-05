@@ -1,3 +1,4 @@
+<a href="#main-content" class="skip-link">Skip to main content</a>
 <header class="site-header" id="site-header">
   <div class="site-header-inner">
     <div class="site-header-left">
@@ -12,7 +13,6 @@
           <svg class="site-theme-icon site-theme-icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
           <svg class="site-theme-icon site-theme-icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
         </button>
-        <a href="{{ "/assets/pdfs/emran-cv.pdf" | relative_url }}" target="_blank" rel="noopener noreferrer" class="site-cv-link" aria-label="CV (PDF)">cv</a>
         <a href="https://linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener noreferrer" class="site-icon-link" aria-label="LinkedIn">
           {% include icon.html name="linkedin" %}
         </a>
@@ -25,7 +25,7 @@
         </a>
         {% endif %}
         {% if site.location %}
-        <span class="site-location" aria-label="Location: {{ site.location }}">
+        <span class="site-location"><span class="visually-hidden">Location: </span>
           <svg class="site-location-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M11.54 22.351l.07.04.028.016a.76.76 0 00.723 0l.028-.015.071-.041a16.975 16.975 0 001.144-.742 19.58 19.58 0 002.683-2.282c1.944-1.99 3.963-4.98 3.963-8.827a8.25 8.25 0 00-16.5 0c0 3.846 2.02 6.837 3.963 8.827a19.58 19.58 0 002.682 2.282 16.975 16.975 0 001.145.742zM12 13.5a3 3 0 100-6 3 3 0 000 6z" clip-rule="evenodd"/></svg>
           <span class="site-location-text">{{ site.location }}</span>
         </span>
@@ -207,24 +207,6 @@
   }
 }
 
-.site-cv-link {
-  display: inline-flex;
-  align-items: center;
-  font-family: inherit;
-  font-size: 0.8125rem;
-  font-weight: 600;
-  letter-spacing: 0.01em;
-  color: var(--text-secondary);
-  text-decoration: none;
-  text-transform: lowercase;
-  cursor: crosshair;
-  transition: color 0.2s;
-}
-
-.site-cv-link:hover {
-  color: var(--text-primary);
-}
-
 .site-icon-link .icon {
   display: inline-flex;
   font-size: 1.0625rem;
@@ -289,18 +271,36 @@
 
   var themeToggle = document.getElementById('site-theme-toggle');
   if (themeToggle) {
-    var systemPrefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var root = document.documentElement;
+    var media = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+    var systemTheme = function () { return media && media.matches ? 'dark' : 'light'; };
     var isDark = function () {
-      var explicit = document.documentElement.getAttribute('data-theme');
-      return explicit ? explicit === 'dark' : systemPrefersDark;
+      var explicit = root.getAttribute('data-theme');
+      return (explicit || systemTheme()) === 'dark';
+    };
+    // Follow the system: no override when the choice matches it.
+    var setOverride = function (theme) {
+      try {
+        if (!theme || theme === systemTheme()) {
+          root.removeAttribute('data-theme');
+          sessionStorage.removeItem('colorTheme');
+        } else {
+          root.setAttribute('data-theme', theme);
+          sessionStorage.setItem('colorTheme', theme);
+        }
+      } catch (e) {}
+      themeToggle.setAttribute('aria-pressed', String(isDark()));
     };
     themeToggle.setAttribute('aria-pressed', String(isDark()));
     themeToggle.addEventListener('click', function () {
-      var next = isDark() ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', next);
-      try { localStorage.setItem('colorTheme', next); } catch (e) {}
-      themeToggle.setAttribute('aria-pressed', String(next === 'dark'));
+      setOverride(isDark() ? 'light' : 'dark');
     });
+    // When the system theme changes, drop any override and follow it.
+    if (media) {
+      var onSystemChange = function () { setOverride(null); };
+      if (media.addEventListener) media.addEventListener('change', onSystemChange);
+      else if (media.addListener) media.addListener(onSystemChange);
+    }
   }
 
   var searchInput = document.getElementById('site-search-input');

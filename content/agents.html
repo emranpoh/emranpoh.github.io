@@ -1,0 +1,10 @@
+---
+layout: pages/default
+title: "Emran Poh: agent version"
+id: agents
+permalink: /agents/
+description: "The agent version of Emran Poh's site: the same facts written out in full for AI agents, built from the same data as the main site."
+---
+{% capture agent_md %}{% include agent-view.md %}{% endcapture %}
+<h1 class="visually-hidden">{{ site.author }}: agent version of this site</h1>
+<pre class="agent-raw">{{ agent_md | strip | escape }}</pre>

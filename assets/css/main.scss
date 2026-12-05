@@ -165,3 +165,6 @@ body.page-research .research-column-pubs .work-title-text,
 .publications-section-container .work-title-text {
   font-weight: 400;
 }
+
+// Curated homepage overrides: keep last so they win over intro/gallery styles
+@import "home-curated";

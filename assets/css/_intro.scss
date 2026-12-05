@@ -505,13 +505,13 @@
 
   .highlights-date {
     color: var(--text-tertiary);
-    opacity: 0.55;
     font-variant-numeric: tabular-nums;
     font-size: 0.75rem;
   }
 
   .highlights-text {
     color: var(--text-secondary);
+    font-size: 0.8125rem; // 13px, same as the bio
 
     &::first-letter {
       text-transform: lowercase;
@@ -1216,3 +1216,16 @@
   }
 }
 
+
+// Main page body text at 13px, matching the agents page.
+// Only body copy: bio, research paragraphs, name, role, affiliation, contact.
+.intro-section .intro-subsection-item,
+.intro-section .intro-subsection-item-content,
+.intro-section .intro-subsection-item p,
+.intro-section .intro-block p,
+.intro-section .intro-header-name,
+.intro-section .intro-header-role,
+.intro-section .intro-header-affiliation,
+.intro-section .intro-header-contact {
+  font-size: 0.8125rem;
+}

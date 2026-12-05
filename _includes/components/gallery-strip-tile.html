@@ -45,9 +45,23 @@
 {% endif %}
 {% capture avatar_jsons_joined %}[{{ avatar_jsons | join: ',' }}]{% endcapture %}
 
-<button
+{% comment %} A tile that goes straight to a page (external link, or its own page) is a real link.
+   Only tiles that open the overlay stay buttons. {% endcomment %}
+{% assign tile_href = '' %}
+{% assign tile_external = false %}
+{% if include.link and include.link != '' %}
+  {% assign tile_href = include.link %}
+  {% assign tile_external = true %}
+{% elsif include.url and include.url != '' %}
+  {% if include.open_page or include.count > 1 %}
+    {% assign tile_href = include.url %}
+  {% endif %}
+{% endif %}
+{% if tile_href != '' %}<a
+  href="{{ tile_href }}"{% if tile_external %} target="_blank" rel="noopener noreferrer"{% endif %}
+  class="gallery-strip-tile gallery-strip-tile-link"{% else %}<button
   type="button"
-  class="gallery-strip-tile"
+  class="gallery-strip-tile"{% endif %}
   data-gallery-title="{{ include.title | escape }}"
   data-gallery-authors="{{ include.authors | escape }}"
   data-gallery-author-avatars='{{ avatar_jsons_joined }}'
@@ -75,9 +89,9 @@
         <span class="gallery-strip-play-badge" aria-hidden="true">▶</span>
       {% endif %}
       {% if include.count and include.count > 1 %}
-        <span class="gallery-strip-count-badge" aria-hidden="true">
-          {{ include.count }}
-          <svg class="gallery-strip-count-icon" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <span class="gallery-strip-count-badge" title="{{ include.count }} images">
+          {{ include.count }}<span class="visually-hidden"> images</span>
+          <svg class="gallery-strip-count-icon" aria-hidden="true" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
             <rect x="0.75" y="0.75" width="14.5" height="14.5" stroke="currentColor" stroke-width="1.5"/>
           </svg>
         </span>
@@ -102,4 +116,4 @@
       {% endif %}
     </div>
   {% endif %}
-</button>
+{% if tile_href != '' %}</a>{% else %}</button>{% endif %}

@@ -47,7 +47,7 @@
     {% for pub in gallery_pubs %}
       {% assign pub_url_with_slash = pub.url | append: '/' %}
       {% if pub.url and known_pub_urls contains pub_url_with_slash %}
-        {% assign pub_href = pub.url | relative_url %}
+        {% assign pub_href = pub_url_with_slash | relative_url %}
       {% else %}
         {% assign pub_href = '' %}
       {% endif %}

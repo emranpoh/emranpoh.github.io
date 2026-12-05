@@ -212,7 +212,7 @@
     - "software learning"
   tagline: ""
 
-- title: "Supporting Artefact Awareness for Partially-Replicated Workspaces"
+- title: "Supporting Artefact Awareness in Partially-Replicated Workspaces"
   gallery_order: 2
   title_short: "Supporting Artefact Awareness"
   authors: "Emran Poh, Anthony Tang, Jeannie Lee, and Shengdong Zhao"
@@ -306,7 +306,7 @@
 
 - title: "Mixed Reality for Engineering Design Review Using Finite Element Analysis"
   gallery_order: 7
-  title_short: "Mixed Reality for Assembly"
+  title_short: "Mixed Reality for Design Review"
   authors: "Emran Poh, Kyrin Liong, and Jeannie Lee"
   type: "Poster"
   venue: "2022 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)"
@@ -399,7 +399,7 @@
   title_short: "MR4FEA-Load"
   authors: "Emran Poh, Kyrin Liong, and Jeannie Lee"
   type: "Full Paper"
-  venue: "Innovations in Social Computing and Digital Transformation, International Conference on Human-Computer Interaction 2021"
+  venue: "Social Computing and Social Media: Experience Design and Social Network Analysis, International Conference on Human-Computer Interaction 2021"
   venue_short: "HCII"
   location: "Virtual"
   date: "July 24–29, 2021"
