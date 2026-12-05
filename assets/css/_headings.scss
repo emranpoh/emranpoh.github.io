@@ -12,25 +12,6 @@ h1,
   @include type-display;
 }
 
-.intro-name {
-  font-size: $text-xl;
-  line-height: $leading-snug;
-}
-
-.intro-name-above .intro-name {
-  font-size: $text-3xl;
-}
-
-@include mobile {
-  .profile-name {
-    font-size: $text-2xl;
-  }
-
-  .intro-name {
-    font-size: $text-xl;
-  }
-}
-
 @include tablet-up {
   .intro-header-name {
     font-size: $text-3xl;
@@ -58,29 +39,6 @@ h2,
 .publication-detail .related-work-heading {
   @include type-section;
   margin: 0 0 0.75rem;
-}
-
-// CV uses uppercase section labels
-.cv-section-title {
-  @include type-section;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  margin: 0 0 1rem;
-}
-
-.publication-detail .related-work-heading {
-  font-size: $text-sm;
-  color: var(--text-secondary);
-  letter-spacing: 0.04em;
-}
-
-// Subtitles sit under display titles — Synonym body, not section headings
-h2.project-subtitle {
-  @include type-body-sm;
-  font-style: normal;
-  text-transform: none;
-  color: var(--text-secondary);
-  margin-bottom: 1rem;
 }
 
 // Subsection headings — Satoshi bold
@@ -116,11 +74,3 @@ h4, h5, h6 {
   color: var(--text-primary);
 }
 
-// Teaching course titles — Satoshi bold card headings
-.teaching-course {
-  font-family: $font-sans;
-  font-size: $text-xl;
-  font-weight: $weight-bold;
-  line-height: $leading-snug;
-  color: var(--text-primary);
-}

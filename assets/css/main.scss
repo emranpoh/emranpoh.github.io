@@ -14,51 +14,13 @@
 @import "mobile-works";
 @import "home";
 @import "intro";
-@import "project";
 @import "publication";
 @import "works";
-@import "teach";
 @import "masonry";
 @import "research-theme";
 @import "print";
 @import "headings";
 @import "gallery-strip";
-
-// Additional styles that don't fit into modules
-// Desktop hello-text styles
-@include tablet-up {
-  .hello-text {
-    @include type-body;
-    user-select: none;
-    -webkit-user-select: none;
-    -moz-user-select: none;
-    -ms-user-select: none;
-
-    a {
-      user-select: text;
-      -webkit-user-select: text;
-      -moz-user-select: text;
-      -ms-user-select: text;
-      cursor: crosshair;
-    }
-
-    .emoji,
-    ul {
-      font-size: inherit;
-    }
-  }
-}
-
-// Mobile hello-text styles
-@include mobile {
-  .hello-text {
-    font-size: $text-sm !important;
-
-    .emoji {
-      font-size: inherit;
-    }
-  }
-}
 
 /* 404 Error Page */
 .error-page {
@@ -125,45 +87,6 @@
 /* 404 page: ensure main grows */
 body.page-error main.content {
   flex: 1;
-}
-
-/* Desktop Profile */
-.desktop-profile {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-
-  @include mobile {
-    display: none;
-  }
-}
-
-/* Hide citation text on research page publication cards */
-body.page-research .research-column-pubs .work-citation.work-citation-desktop,
-body.page-research .research-column-pubs .work-citation,
-body.page-research .research-column-pubs .work-citation-desktop {
-  display: none !important;
-  visibility: hidden !important;
-  height: 0 !important;
-  overflow: hidden !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  line-height: 0 !important;
-  font-size: 0 !important;
-}
-
-/* Hide short title in pub list section - show full title only */
-body.page-research .research-column-pubs .work-tile-summary,
-.publications-section-wrapper .work-tile-summary,
-.publications-section-container .work-tile-summary {
-  display: none !important;
-}
-
-/* Unbold pub titles in pub list section */
-body.page-research .research-column-pubs .work-title-text,
-.publications-section-wrapper .work-title-text,
-.publications-section-container .work-title-text {
-  font-weight: 400;
 }
 
 // Curated homepage overrides: keep last so they win over intro/gallery styles

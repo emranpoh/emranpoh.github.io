@@ -50,22 +50,6 @@
   opacity: 1;
 }
 
-.gallery-strip-play-badge {
-  position: absolute;
-  top: 0.5rem;
-  right: 0.5rem;
-  width: 1.5rem;
-  height: 1.5rem;
-  border-radius: 50%;
-  background: rgba(0, 0, 0, 0.55);
-  color: #fff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 0.5625rem;
-  pointer-events: none;
-}
-
 .gallery-strip-count-badge {
   position: absolute;
   top: 0.5rem;
@@ -87,22 +71,6 @@
 .gallery-strip-tile:hover .gallery-strip-count-badge,
 .gallery-strip-tile:focus-visible .gallery-strip-count-badge {
   opacity: 1;
-}
-
-.gallery-strip-link-badge {
-  position: absolute;
-  bottom: 0.5rem;
-  right: 0.5rem;
-  width: 1.5rem;
-  height: 1.5rem;
-  border-radius: 50%;
-  background: rgba(0, 0, 0, 0.55);
-  color: #fff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 0.75rem;
-  pointer-events: none;
 }
 
 .gallery-strip-count-icon {
@@ -139,20 +107,11 @@
   color: var(--text-tertiary);
 }
 
-.breadcrumb-current {
-  color: var(--text-tertiary);
-}
-
 .breadcrumb-title {
   margin: 0;
   font: inherit;
   color: var(--text-primary);
   text-transform: none;
-}
-
-.detail-header {
-  margin-top: 0.75rem;
-  margin-bottom: 2rem;
 }
 
 .detail-meta-row {
@@ -216,30 +175,6 @@
   text-decoration: underline;
 }
 
-.detail-title {
-  font-family: 'Fragment Mono', ui-monospace, monospace;
-  font-size: 1.5rem;
-  font-weight: 600;
-  color: var(--text-primary);
-  margin: 0 0 0.5rem;
-}
-
-.detail-meta {
-  font-family: 'Fragment Mono', ui-monospace, monospace;
-  font-size: 0.75rem;
-  color: var(--text-tertiary);
-  text-transform: lowercase;
-  margin: 0 0 0.75rem;
-}
-
-.detail-description {
-  font-size: 0.9375rem;
-  color: var(--text-secondary);
-  line-height: 1.6;
-  max-width: 42rem;
-  margin: 0;
-}
-
 .gallery-strip-tile:focus {
   outline: none;
 }
@@ -297,14 +232,6 @@ a.gallery-strip-tile:hover {
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
-}
-
-.gallery-strip-empty-venue {
-  margin-top: 0.375rem;
-  font-size: 0.625rem;
-  color: var(--text-tertiary);
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
 }
 
 .gallery-strip-empty-detail {
@@ -800,22 +727,6 @@ a.gallery-strip-tile:hover {
   border-radius: 50%;
   background: var(--text-primary);
   margin-top: 0.3125rem;
-}
-
-.gallery-overlay-author-name {
-  font-size: 0.5rem;
-  color: var(--text-tertiary);
-  text-align: center;
-  line-height: 1.25;
-}
-
-.gallery-overlay-author-me .gallery-overlay-author-name {
-  color: var(--text-primary);
-  font-weight: 600;
-}
-
-a.gallery-overlay-author:hover .gallery-overlay-author-name {
-  color: var(--text-primary);
 }
 
 .gallery-overlay-body .gallery-overlay-venue {
