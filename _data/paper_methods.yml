@@ -1,0 +1,245 @@
+# Research methods and related-work areas for each paper, taken from the papers themselves.
+# Every value is backed by a verbatim quote in tools/paper-methods-evidence.yml. Values the paper does not state are left out.
+- paper: not-too-early-ai-mediated-self-disclosure
+  title: 'Not Too Early, Not All at Once: Design Tensions in AI-Mediated Self-Disclosure in Online Dating'
+  paper_kind: empirical study
+  methods_source: published version
+  methods:
+  - study: interview-based study
+    design: semi-structured interviews with illustrative provocations
+    participants:
+      n: 29
+      who: individuals who had used dating apps within the past year
+      recruitment: online sign-up forms circulated through social media and community channels
+    tasks_or_conditions:
+    - 'Phase 1: AI Mediation Provocations'
+    - 'Phase 2: Recalling Awkward Past Exchanges & Speculating on Design'
+    - 'Scenario: pacing, or the timing and appropriateness of disclosures relative to the stage of the relationship'
+    - 'Scenario: reciprocity, or the balance of sharing between participants'
+    - 'Delivery mode: private agent prompts shown only to the participant vs. public agent prompts shown to both partners'
+    - 'Perspective: the participant''s own behavior vs. the partner''s experience'
+    data_collected:
+    - video recordings
+    - verbatim transcripts (anonymized)
+    - demographic information and dating app usage (sign-up form)
+    analysis: inductive thematic analysis approach, in which the codebook was developed iteratively (MAXQDA used to manage coding)
+    session_length_and_compensation: Sessions lasted 90–120 minutes, and participants were compensated for their time.
+  related_work_areas:
+  - Self-Disclosure in Romantic Relationships
+  - AI Mediation for Dyadic Interaction
+- paper: grandpa-speak-nicer-chatbot
+  title: '''Grandpa, Can You Speak Nicer?'': Envisioned Chatbot Roles and Design Tensions in Intergenerational Communication Conflicts'
+  paper_kind: null
+  methods_source: published version
+  methods:
+  - study: Scenario-based Design Interview
+    design: semi-structured design interviews with each participant pair (scenario-based interview approach, conducted jointly)
+    participants:
+      n: 20
+      who: 10 pairs, each pair consisting of two family members from different generations
+      recruitment: via social media postings in Singapore
+    tasks_or_conditions:
+    - S1 Elder → Young Divergence
+    - S2 Young → Elder Divergence
+    - S3 Elder → Young Underaccommodation
+    - S4 Young → Elder Underaccommodation
+    - 'C1: a public message posted to the conversation after the non-accommodative message'
+    - 'C2: a private, pre-emptive prompt shown to the sender while composing a potentially non-accommodative message'
+    - 'C3: a private message sent to the sender after the non-accommodative message had been posted'
+    - 'C4: a private message sent to the recipient after receiving the non-accommodative message'
+    data_collected:
+    - participants' designed chatbot interventions (160 chatbot designs)
+    - audio recordings from discussions and interviews (approximately 11 hours)
+    - transcripts (transcribed using Otter.ai and manually proofread)
+    - basic demographic and contextual information
+    analysis: inductive reflexive thematic analysis approach
+    session_length_and_compensation: approximately 90-minute semi-structured design interviews with each participant pair; compensation not stated
+  related_work_areas:
+  - Expanding the Palette of Intergenerational Interaction
+  - Communication Accommodation Theory
+  - Mediating Text-based Communciation
+- paper: show-it-software-guidance
+  title: '''Show It, Don''t Just Say It'': The Complementary Effects of Instruction Multimodality for Software Guidance'
+  paper_kind: empirical study
+  methods_source: published version
+  methods:
+  - study: observational study of ten teacher–student pairs
+    design: observational study, qualitative, exploratory approach
+    participants:
+      n: 10
+      who: 10 teacher-student pairs (10 teachers, 10 students). Experienced Figma users (six months or more) taught novices with minimal or no experience
+      recruitment: Targeted outreach on social media and university networks
+    setting: Controlled lab setting. Teacher and student used separate laptops connected to the same Zoom call (screen sharing, annotation, remote control)
+    tasks_or_conditions:
+    - 'Task 1 (Weather Icons): 15-30 minutes of teaching, 10 minutes of post-task testing, 10-minute discussion'
+    - 'Task 2 (Weather Cards): 15-30 minutes of teaching, 10 minutes of post-task testing, final 10-minute discussion'
+    - Independent post-lesson tests applying learned skills to new but similar tasks
+    - 'Available modalities: speech, visual annotations, remote screen control'
+    data_collected:
+    - synchronized screen and audio recordings from all sessions
+    - visual annotations drawn through Zoom’s annotation tools
+    - remote-control segments
+    - speech transcripts generated via automated speech recognition and manually corrected
+    - semi-structured interviews with teachers and students
+    - video recordings of post-lesson tests
+    measures:
+    - modality usage frequency counts
+    - completion of independent transfer tests (Test 1, Test 2)
+    - inter-rater reliability (Cohen’s Kappa)
+    analysis: Content analysis of modality usage (open coding by two researchers on two sessions, coding scheme, independent coding, Cohen’s Kappa 0.82). Inductive thematic analysis with affinity diagramming for teacher-student dynamics (inter-rater reliability 0.77)
+    session_length_and_compensation: Approximately 1.5 hours per teacher-student pair. Participants received $30 in compensation
+  related_work_areas:
+  - Foundational Learning Theories
+  - Software Task Assistance and Learning
+  - Multimodality in Education
+  - Adaptiveness of Guidance Tools
+- paper: when-not-to-help
+  title: 'When Not to Help: A Human-Teaching Lens on AI Tutoring'
+  paper_kind: position paper
+  methods_source: authors' PDF
+  methods:
+  - study: observational study of ten teacher-student pairs [1]
+    design: observational study
+    participants:
+      n: 10
+      who: Teacher-student pairs. Teachers were experienced Figma users (6+ months to 2+ years), students from complete novices to 1-6 months
+    setting: Controlled lab environment, teaching through videoconferencing, teacher and student physically separated by a divider
+    tasks_or_conditions:
+    - Weather Icons Creation
+    - Weather Cards Design
+    - Independent transfer tests immediately after each lesson
+    - Communication constrained to speech, visual annotations via Zoom’s drawing tools, and remote screen control
+    measures:
+    - transfer tests (Test 1, Test 2 completion)
+    builds_on: '[1] Poh, Hou, Zhang, Li. 2026. Show It, Don’t Just Say It (CHI ’26). doi:10.1145/3772318.3791200'
+  related_work_areas: []
+- paper: desire-paths-in-learning
+  title: '''Desire Paths'' in AI-Guided Software Learning'
+  paper_kind: position paper
+  methods_source: authors' PDF
+  methods:
+  - study: observational study of ten teacher–student pairs [1]
+    design: observational study
+    participants:
+      n: 10
+      who: Teacher–student pairs. Experienced Figma users taught novices
+    setting: Via videoconferencing with screen sharing, annotation, and remote control
+    tasks_or_conditions:
+    - two graphic design features taught through multi-step procedures
+    - 'communication limited to three channels: speech, visual annotations, and remote screen control'
+    data_collected:
+    - recordings of all interactions
+    analysis: analyzed for modality use, switching, and adaptation
+    builds_on: '[1] Poh, Hou, Zhang, Li. 2026. Show It, Don’t Just Say It (CHI ’26). doi:10.1145/3772318.3791200'
+  related_work_areas: []
+- paper: artefact-awareness-workspaces
+  title: Supporting Artefact Awareness in Partially-Replicated Workspaces
+  paper_kind: null
+  methods_source: authors' PDF
+  methods: []
+  related_work_areas:
+  - Partially Replicated Workspaces in Cross Reality
+  - Forms of Awareness in Collaboration
+  - Temporal Aspects of Collaboration
+- paper: intvrsection
+  title: 'IntVRsection: Virtual Reality Environment for Evaluating Signalized and Unsignalized Intersection Scenarios'
+  paper_kind: system/demo
+  methods_source: published version
+  methods: []
+  related_work_areas: []
+- paper: mr-fea-design-review
+  title: Mixed Reality for Engineering Design Review Using Finite Element Analysis
+  paper_kind: null
+  methods_source: not available (abstract only)
+  methods: []
+  related_work_areas: []
+- paper: mr-assembly-planning
+  title: Mixed Reality for Mechanical Design and Assembly Planning
+  paper_kind: null
+  methods_source: arXiv preprint
+  methods:
+  - study: Requirement gathering session with professional design engineers
+    design: requirement gathering session
+    participants:
+      who: professional design engineers
+    data_collected:
+    - list of assembly planning features
+  - study: Pilot Quantitative Study
+    design: pilot quantitative study
+    participants:
+      n: 7
+      who: 'participants (Age: 20-45) who have no prior experience in mixed reality and engineering'
+    tasks_or_conditions:
+    - assemble the vehicular lifter through the use of all available assembly guidance
+    data_collected:
+    - relative usability
+    - perceived flow
+    measures:
+    - System Usability Scale
+    - Flow State Scale
+    system_or_apparatus: MR assembly planning application built with Unity and Microsoft Mixed Reality Toolkit (MRTK), deployed on Microsoft Hololens 2; vehicular heavy lifter CAD assembly (13 parts)
+  - study: Pilot Qualitative Study
+    design: pilot think-aloud
+    participants:
+      n: 3
+      who: 'senior design engineers (Age: 35-50) with 8 to 10 years of experience in coordinating assembly planning and conducting design reviews'
+    tasks_or_conditions:
+    - assemble the heavy vehicular loader
+    data_collected:
+    - think-aloud
+    - semi-structured feedback
+    analysis: thematic analysis
+    system_or_apparatus: MR assembly planning application built with Unity and Microsoft Mixed Reality Toolkit (MRTK), deployed on Microsoft Hololens 2
+  related_work_areas: []
+- paper: designing-with-holograms
+  title: Designing with Holograms – A Preliminary Study on Improving Design Visualisation Through Holographic Display
+  paper_kind: empirical study
+  methods_source: authors' PDF
+  methods:
+  - study: internal preliminary user study
+    design: internal preliminary user study
+    participants:
+      n: 3
+      who: senior design engineers from an engineering design firm
+    tasks_or_conditions:
+    - utilize the application to test its usefulness in design visualization for 15 minutes
+    data_collected:
+    - participants' views on how the application would help their process
+    - participants' comments
+    session_length_and_compensation: 15 minutes of application use; compensation not stated
+    system_or_apparatus: internally developed MR application deployed on Microsoft HoloLens2; holographic CAD components; large-scale bomb loader assembly (3.5 by 1.5m, 2m high, 4 tons)
+  related_work_areas: []
+- paper: mr-load-application-fea
+  title: Mixed Reality Interface for Load Application in Finite Element Analysis
+  paper_kind: null
+  methods_source: authors' manuscript
+  methods:
+  - study: pilot within-subjects usability experiment
+    design: pilot within-subjects usability experiment; mixed-methods approach
+    participants:
+      n: 10
+      who: final year undergraduates with little to no experience in MR or FEA, between the ages of 20-30; healthy participants
+      recruitment: volunteer participants
+    tasks_or_conditions:
+    - Load Application through Point-Apply Interaction
+    - Load Application through Point-Hold Interaction
+    - Load Application through Point-Drag Interaction
+    data_collected:
+    - think-aloud while undergoing each interface
+    - semi-structured interview after completing all three conditions
+    - baseline SSQ score before the experiment and at the end of each interface
+    - survey instruments
+    measures:
+    - NASA Task Load Index Questionnaire (NASA TLX)
+    - Flow State Scale (FSS)
+    - System Usability Scale Questionnaire (SUS)
+    - Simulation Sickness Questionnaire (SSQ)
+    analysis: post-experiment analysis; mixed-methods approach
+    system_or_apparatus: 'MR gesture interface for FEA load application: Microsoft HoloLens 1 with Mixed Reality Toolkit, Unity Engine, Solidworks and Abaqus for simulation and export of stress results'
+  related_work_areas:
+  - Computation of FEA in MR
+  - Interaction of FEA in MR
+  - Gesture Taxonomy
+  - Point, Tap, and Hold
+  - Extension of Simple Gestures
+  - Metaphoric and Iconic Gestures
