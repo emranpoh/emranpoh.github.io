@@ -134,4 +134,3 @@ exclude:
   - postcss.config.js
   - docker-compose.yml
   - _templates/
-  - assets/pdfs/sample.pdf
