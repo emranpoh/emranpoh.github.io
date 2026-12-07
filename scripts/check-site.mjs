@@ -1,0 +1,142 @@
+// Open every built page in headless Chrome and check what a visitor would see.
+// Usage: node scripts/check-site.mjs <built-site-dir>
+// Exits 1 with a list of problems if any check fails. Run by scripts/check-site.sh.
+//
+// Checks, per page:
+//   all widths      no sideways scrolling; no JS errors; every <img> loads
+//   desktop widths  the content column is 48rem (768px) and centred (layout-masonry pages)
+//                   gallery tiles are square
+//   once            internal links and asset references point at files that exist
+import { chromium } from 'playwright-core';
+import { createServer } from 'node:http';
+import { readFile, stat } from 'node:fs/promises';
+import { readdirSync, statSync, existsSync } from 'node:fs';
+import { join, extname, resolve } from 'node:path';
+import { execFileSync } from 'node:child_process';
+
+const root = resolve(process.argv[2] || '_site');
+const DESKTOP = [1280, 1512, 2560];
+const PHONE = 390;
+const COLUMN = 768;
+const SKIP = [/^\/googleb[0-9a-f]+\.html$/, /^\/404\.html$/];
+
+const TYPES = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json',
+  '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp',
+  '.gif': 'image/gif', '.woff2': 'font/woff2', '.pdf': 'application/pdf', '.xml': 'application/xml', '.txt': 'text/plain',
+  '.mp4': 'video/mp4', '.ico': 'image/x-icon' };
+
+// Map a URL path to a file in the built site the way GitHub Pages does.
+function fileFor(urlPath) {
+  let p = decodeURIComponent(urlPath.split(/[?#]/)[0]);
+  const f = join(root, p);
+  for (const c of [f, join(f, 'index.html'), f + '.html']) {
+    if (existsSync(c) && statSync(c).isFile()) return c;
+  }
+  return null;
+}
+
+const server = createServer(async (req, res) => {
+  const f = fileFor(req.url);
+  if (!f) { res.writeHead(404); return res.end('not found'); }
+  res.writeHead(200, { 'content-type': TYPES[extname(f)] || 'application/octet-stream' });
+  res.end(await readFile(f));
+});
+await new Promise(r => server.listen(0, '127.0.0.1', r));
+const base = `http://127.0.0.1:${server.address().port}`;
+
+function walk(dir) {
+  return readdirSync(dir).flatMap(n => {
+    const p = join(dir, n);
+    return statSync(p).isDirectory() ? walk(p) : [p];
+  });
+}
+const pages = walk(root).filter(f => f.endsWith('.html'))
+  .map(f => '/' + f.slice(root.length + 1).replace(/index\.html$/, ''))
+  .filter(u => !SKIP.some(re => re.test(u)))
+  .sort();
+
+const problems = [];
+const add = (page, msg) => problems.push(`${page}  ${msg}`);
+
+// Progress bar (see ~/.claude/CLAUDE.md), only if the helper exists.
+let job = null;
+const progress = (...a) => { try { return execFileSync('progress', a, { encoding: 'utf8' }).trim(); } catch { return null; } };
+job = progress('start', 'site checks', String(pages.length));
+
+const browser = await chromium.launch({ channel: 'chrome', headless: true });
+const ctx = await browser.newContext();
+
+for (const url of pages) {
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', e => errors.push(e.message));
+  page.on('console', m => { if (m.type() === 'error' && !/favicon|Failed to load resource/.test(m.text())) errors.push(m.text()); });
+  const badRequests = [];
+  page.on('response', r => { if (r.status() >= 400 && r.url().startsWith(base)) badRequests.push(r.url().slice(base.length)); });
+
+  for (const w of [...DESKTOP, PHONE]) {
+    await page.setViewportSize({ width: w, height: 900 });
+    const resp = await page.goto(base + url, { waitUntil: 'load' });
+    if (!resp || resp.status() >= 400) { add(url, `HTTP ${resp && resp.status()}`); break; }
+    // Redirect stubs (meta refresh) have no layout to check.
+    if (await page.$('meta[http-equiv="refresh"]')) break;
+    // Load lazy images so every one is checked.
+    await page.$$eval('img[loading="lazy"]', imgs => imgs.forEach(i => (i.loading = 'eager')));
+    await page.waitForFunction(() => [...document.images].every(i => i.complete), null, { timeout: 15000 }).catch(() => {});
+    await page.waitForTimeout(150);
+
+    const r = await page.evaluate(({ w, COLUMN }) => {
+      const out = [];
+      const de = document.documentElement;
+      if (de.scrollWidth > de.clientWidth + 1) out.push(`scrolls sideways (${de.scrollWidth}px content in ${de.clientWidth}px)`);
+      for (const img of document.images) {
+        if (img.complete && img.naturalWidth === 0 && img.getAttribute('src')) out.push(`image does not load: ${img.getAttribute('src')}`);
+      }
+      if (w > 768) {
+        const main = document.querySelector('body.layout-masonry .main-column main.content');
+        if (main) {
+          const b = main.getBoundingClientRect(), cs = getComputedStyle(main);
+          const inner = b.width - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+          const left = b.left + parseFloat(cs.paddingLeft), right = de.clientWidth - (b.right - parseFloat(cs.paddingRight));
+          if (Math.abs(inner - COLUMN) > 2) out.push(`content column is ${Math.round(inner)}px, expected ${COLUMN}px`);
+          else if (Math.abs(left - right) > 2) out.push(`content column is off-centre (${Math.round(left)}px left, ${Math.round(right)}px right)`);
+        }
+        for (const t of document.querySelectorAll('.gallery-strip-thumb')) {
+          const tb = t.getBoundingClientRect();
+          if (tb.width > 0 && Math.abs(tb.height - tb.width) > 2) {
+            out.push(`tile not square (${Math.round(tb.width)}x${Math.round(tb.height)}): ${t.getAttribute('src') || ''}`);
+            break; // one per page is enough
+          }
+        }
+      }
+      return out;
+    }, { w, COLUMN });
+    for (const m of r) add(url, `@${w}px: ${m}`);
+  }
+
+  // Internal links and assets (checked once, from the HTML).
+  const refs = await page.$$eval('a[href], link[href], script[src], img[src], source[src], video[src]', els =>
+    els.map(e => e.getAttribute('href') ?? e.getAttribute('src')));
+  for (const ref of new Set(refs)) {
+    if (!ref || !ref.startsWith('/') || ref.startsWith('//')) continue;
+    if (!fileFor(ref)) add(url, `broken link: ${ref}`);
+  }
+  for (const b of new Set(badRequests)) add(url, `request failed: ${b}`);
+  for (const e of new Set(errors)) add(url, `JS error: ${e.slice(0, 160)}`);
+  await page.close();
+  if (job) progress('step', job, '1', url);
+}
+
+await browser.close();
+server.close();
+
+// Collapse the same message repeated across widths.
+const unique = [...new Set(problems)];
+if (unique.length) {
+  if (job) progress('fail', job, `${unique.length} problems`);
+  console.error(`\nSite checks FAILED, ${unique.length} problem(s) on ${pages.length} pages:\n`);
+  for (const p of unique) console.error('  ' + p);
+  process.exit(1);
+}
+if (job) progress('done', job, `${pages.length} pages ok`);
+console.log(`Site checks passed: ${pages.length} pages at ${[...DESKTOP, PHONE].join(', ')}px.`);

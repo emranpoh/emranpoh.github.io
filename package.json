@@ -35,6 +35,7 @@
   "devDependencies": {
     "autoprefixer": "^10.4.21",
     "cssnano": "^7.0.0",
+    "playwright-core": "^1.65.2",
     "postcss": "^8.4.35",
     "sharp": "^0.34.5"
   }
