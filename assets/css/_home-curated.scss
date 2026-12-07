@@ -78,11 +78,6 @@
   .home-narrow .intro-header-meta {
     width: 16rem;
   }
-  /* 4 papers in one row */
-  .home-narrow .gallery-strip-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0.75rem;
-  }
 }
 /* Tight updates: one line each, date first */
 .recent-highlights-compact {
