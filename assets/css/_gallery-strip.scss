@@ -115,26 +115,21 @@
 }
 
 .detail-meta-row {
+  /* One column: details table, then the abstract/description, full width of the 48rem page */
   display: flex;
-  align-items: flex-start;
-  gap: 2.5rem;
-  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 2rem;
   margin-top: 2rem;
   margin-bottom: 2rem;
 }
 
 .meta-table {
   margin-top: 0;
-  width: 360px;
-  max-width: 100%;
-  flex: 0 0 auto;
+  width: 100%;
   margin-bottom: 0;
 }
 
 .detail-meta-text {
-  flex: 1 1 320px;
-  min-width: 240px;
-  max-width: 70ch; /* readable line length on wide screens */
   margin: 0;
   color: var(--text-secondary);
   font-size: 0.9375rem;
@@ -142,9 +137,9 @@
 }
 
 .meta-table-row {
-  display: flex;
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr); /* label | value, value reads left to right */
   align-items: baseline;
-  justify-content: space-between;
   gap: 1rem;
   padding: 0.4rem 0;
   border-bottom: 1px solid color-mix(in srgb, var(--border-color) 40%, transparent);
@@ -164,7 +159,7 @@
 
 .meta-table-value {
   color: var(--text-primary);
-  text-align: right;
+  text-align: left;
 }
 
 .meta-table-link {
@@ -186,10 +181,12 @@ a.gallery-strip-tile:hover {
   text-decoration: none;
 }
 
-/* Tablet widths: smaller tiles so the count doesn't halve at 769px */
-@media (min-width: 769px) and (max-width: 1023px) {
+/* Desktop: every page uses the 48rem column (_layout.scss), so tiles sit
+   4 to a row, the same as the homepage */
+@media (min-width: 769px) {
   .gallery-strip-grid {
-    grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.75rem;
   }
 }
 
@@ -201,6 +198,7 @@ a.gallery-strip-tile:hover {
 .gallery-strip-thumb {
   display: block;
   width: 100%;
+  height: auto; /* the img's width/height attrs would otherwise pin it at 800px tall */
   aspect-ratio: 1 / 1;
   object-fit: cover;
 }

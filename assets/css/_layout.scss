@@ -11,17 +11,19 @@ body.layout-sidebar .main-content {
   }
 }
 
-/* Full-width desktop canvas: let the page use the full viewport width.
-   Sections that need a readable text column (e.g. .content-inner, intro bio)
-   set their own max-width, so this only removes the outer page-level cap.
+/* Desktop page column: every page uses the homepage's 48rem (768px) column,
+   centred, with side padding on top so the content itself stays 48rem wide.
    Starts at the tablet breakpoint so 769-1280px is centred like wider screens. */
 @media (min-width: 769px) {
   body.layout-sidebar .main-content,
   body.layout-masonry .main-column main.content {
+    --page-pad: clamp(2rem, 6vw, 6rem);
     width: 100%;
-    max-width: 100%;
-    padding-left: clamp(2rem, 6vw, 6rem);
-    padding-right: clamp(2rem, 6vw, 6rem);
+    max-width: calc(48rem + 2 * var(--page-pad));
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: var(--page-pad);
+    padding-right: var(--page-pad);
     box-sizing: border-box;
   }
 }
