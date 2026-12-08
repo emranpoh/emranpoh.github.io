@@ -148,6 +148,7 @@
   # CV fields, read by ~/work/projects/cv/make-pubs.py
   cv:
     id: "W.3"
+    note: "not peer-reviewed"
     tag: "CHI '26 W"
     venue: '\textit{CHI 2026 Workshop: Understanding and Engaging Critical Resistance to AI in Education}, Barcelona, Spain'
   type: "Workshop Paper"
@@ -197,6 +198,7 @@
   # CV fields, read by ~/work/projects/cv/make-pubs.py
   cv:
     id: "W.2"
+    note: "not peer-reviewed"
     tag: "CHI '26 W"
     venue: '\textit{CHI 2026 Workshop: Human-AI-UI Interactions Across Modalities}, Barcelona, Spain'
   type: "Position Paper"
@@ -490,6 +492,7 @@
   # CV fields, read by ~/work/projects/cv/make-pubs.py
   cv:
     id: "D.1"
+    note: "not peer-reviewed"
     tag: "NewRIIS '21"
     venue: '\textit{NewRIIS Research Conference (NewRIIS 2021)}'
     date: "August 2021"
