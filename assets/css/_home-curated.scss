@@ -15,7 +15,7 @@
 }
 /* One link style for the whole page:
    slightly darker text, no underline, dark on hover,
-   and an arrow that says where the link goes (↗ leaves the site, → stays) */
+   and an arrow in the same shade that says where the link goes (↗ leaves the site, → stays) */
 .home-narrow a:not(.gallery-strip-tile),
 .home-narrow .recent-highlights .highlights-text a {
   color: color-mix(in srgb, var(--text-primary) 78%, transparent);
@@ -40,10 +40,7 @@
   display: inline-block;
   margin-left: 0.2em;
   text-decoration: none;
-  color: var(--text-tertiary);
-}
-.home-narrow a:not(.gallery-strip-tile):hover::after {
-  color: currentColor;
+  color: currentColor; /* same shade as the link text */
 }
 /* Quieter section heading: body size, muted, like the other small labels */
 .home-narrow .gallery-strip .publications-subsection-title {

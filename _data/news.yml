@@ -7,6 +7,18 @@ settings:
   sort_order: "newest_first"  # Options: newest_first, oldest_first
 
 news_items:
+  - id: news-023
+    title: "qualifyings are donneee"
+    date: "2026-11-19"
+    category: "Education"
+    tags: ["smu", "phd", "qe"]
+    featured: true
+    type: "education"
+    institution: "smu"
+    summary: "qualifyings are donneee"
+    content: |
+      qualifyings are donneee
+
   - id: news-022
     title: "i presented my chi paper at the [sg hci meetup 26 & hri workshop 26](/events/sghci-hri-meetup-2026/)"
     date: "2026-06-18"

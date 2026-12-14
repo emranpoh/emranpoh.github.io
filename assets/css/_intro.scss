@@ -383,3 +383,18 @@
 .intro-section .intro-header-contact {
   font-size: 0.8125rem;
 }
+
+// One-line research direction: indented to set it apart
+.intro-section .intro-research-lead .intro-subsection-item:first-child {
+  padding-left: 1.5em;
+}
+
+// Background paragraph: first line indented
+.intro-section .intro-current-above .intro-subsection-item {
+  text-indent: 1.5em;
+
+  // the link arrows are inline-block and would inherit the indent
+  a::after {
+    text-indent: 0;
+  }
+}
