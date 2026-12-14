@@ -180,14 +180,18 @@
   }
 }
 
+@media (hover: hover) {
 // White overlay on hover for light images (black text = needs lightening)
 .work-grid-item.has-white-text:hover .work-image::after {
   background: rgba(255, 255, 255, 0.3);
 }
+}
 
+@media (hover: hover) {
 // Dark overlay on hover for dark images (white text = needs darkening)
 .work-grid-item.has-black-text:hover .work-image::after {
   background: rgba(0, 0, 0, 0.3);
+}
 }
 
 .work-title-overlay {
@@ -223,9 +227,11 @@
   }
 }
 
+@media (hover: hover) {
 .work-grid-item[data-type="pub"]:hover .work-title-overlay,
 .work-grid-item[data-type="presentation"]:hover .work-title-overlay {
   opacity: 1;
+}
 }
 
 .work-author-label {
@@ -247,8 +253,10 @@
   }
 }
 
+@media (hover: hover) {
 .work-grid-item[data-type="pub"]:hover .work-author-label {
   opacity: 0;
+}
 }
 
 // Publications and Theses: allow tile to expand based on content
@@ -277,8 +285,10 @@
   }
 }
 
+@media (hover: hover) {
 .work-grid-item[data-type="presentation"]:hover .work-date-label {
   opacity: 0;
+}
 }
 
 @include mobile {
@@ -297,8 +307,8 @@
     width: 100%;
     
     p {
-      color: var(--text-tertiary);
-      font-size: 0.8125rem;
+      color: color-mix(in srgb, var(--text-tertiary) 60%, transparent); // quiet: smaller and fainter than body text
+      font-size: 0.6875rem;
     }
   }
 
@@ -330,8 +340,8 @@
     font-size: 0.875rem;
     
     p {
-      color: var(--text-tertiary);
-      font-size: 0.8125rem;
+      color: color-mix(in srgb, var(--text-tertiary) 60%, transparent); // quiet: smaller and fainter than body text
+      font-size: 0.6875rem;
     }
   }
 

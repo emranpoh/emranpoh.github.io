@@ -105,8 +105,10 @@
   color: var(--text-secondary);
   transition: background-color 0.2s;
 
+  @media (hover: hover) {
   &:hover {
     background-color: var(--border-color-strong);
+  }
   }
 
   &[data-tag="repo"] {

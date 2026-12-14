@@ -26,20 +26,24 @@
   padding: 1.5rem;
   margin-bottom: 1rem;
   transition: all 0.2s ease;
+  @media (hover: hover) {
   
   &:hover {
     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
 
+  }
   }
 }
 
 .research-link {
   color: var(--research-primary);
   text-decoration: none;
+  @media (hover: hover) {
   
   &:hover {
     color: var(--research-secondary);
     text-decoration: underline;
+  }
   }
 }
 

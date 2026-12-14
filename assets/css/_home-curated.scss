@@ -13,6 +13,10 @@
   font-family: 'Fragment Mono', ui-monospace, monospace;
   font-size: 0.8125rem;
 }
+/* Fainter than other links; still darkens on hover */
+.home-narrow p.home-agent-link a {
+  color: color-mix(in srgb, var(--text-tertiary) 50%, transparent);
+}
 /* One link style for the whole page:
    slightly darker text, no underline, dark on hover,
    and an arrow in the same shade that says where the link goes (↗ leaves the site, → stays) */
@@ -23,9 +27,11 @@
   text-decoration: none;
   transition: color 0.2s ease;
 }
+@media (hover: hover) {
 .home-narrow a:not(.gallery-strip-tile):hover,
 .home-narrow .recent-highlights .highlights-text a:hover {
   color: var(--text-primary);
+}
 }
 .home-narrow a:not(.gallery-strip-tile)[href^="http"]::after,
 .home-narrow a:not(.gallery-strip-tile)[href$=".pdf"]::after {
@@ -42,8 +48,14 @@
   text-decoration: none;
   color: currentColor; /* same shade as the link text */
 }
-/* Quieter section heading: body size, muted, like the other small labels */
-.home-narrow .gallery-strip .publications-subsection-title {
+/* Work page: start the content as high as the homepage does */
+.content-work > .gallery-strip:first-of-type {
+  margin-top: 0;
+}
+/* Quieter section heading: body size, muted, like the other small labels.
+   The work page uses the same quiet headings as the homepage. */
+.home-narrow .gallery-strip .publications-subsection-title,
+.content-work .publications-subsection-title {
   font-size: 0.8125rem;
   font-weight: 400;
   line-height: 1.45;

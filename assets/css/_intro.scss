@@ -29,9 +29,11 @@
       text-decoration: underline;
       transition: color 0.2s ease;
 
+      @media (hover: hover) {
       &:hover {
         color: var(--text-primary);
         text-decoration: underline;
+      }
       }
     }
 
@@ -136,7 +138,7 @@
 
   .intro-header-keywords {
     list-style: none;
-    margin: 0.5rem 0 0;
+    margin: 0.75rem 0 0; // a little space between the cv link and the keywords
     padding: 0;
     width: 100%;
     display: flex;
@@ -144,11 +146,9 @@
     gap: 0.25rem;
 
     li {
-      font-size: 0.6875rem;
-      line-height: $leading-tight;
-      color: var(--text-tertiary);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
+      font-size: 0.8125rem; // same size and spacing as the name, role and contact lines
+      line-height: $leading-normal;
+      color: var(--text-secondary); // same colour as the name, role and contact lines
     }
   }
 
@@ -187,6 +187,12 @@
       width: 100%;
     }
 
+    // photo about as tall as the name, cv and keyword lines beside it
+    .intro-header-photo {
+      width: 10.5rem;
+      height: 10.5rem;
+    }
+
     .intro-header-meta {
       flex: 1;
       min-width: 0;
@@ -204,9 +210,16 @@
   }
 
   @media (max-width: 640px) {
+    // grows with the screen, up to about the height of the lines beside it
     .intro-header-photo {
-      width: 6rem;
-      height: 6rem;
+      width: clamp(6rem, 28vw, 10rem);
+      height: clamp(6rem, 28vw, 10rem);
+    }
+
+    // tighter crop on small screens: zoom in on the face
+    .intro-header-photo-img {
+      transform: scale(1.3);
+      transform-origin: 50% 40%;
     }
   }
 
@@ -397,4 +410,10 @@
   a::after {
     text-indent: 0;
   }
+}
+
+// Key phrases in the intro: darker text, not bold, to match the no-bold style
+.intro-section .intro-research-lead strong {
+  font-weight: inherit;
+  color: var(--text-primary);
 }

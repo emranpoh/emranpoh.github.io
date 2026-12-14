@@ -40,10 +40,12 @@
         max-width: none;
         word-wrap: break-word;
         overflow-wrap: break-word;
-        transition: color 0.3s ease;
+        transition: color 0.2s ease;
 
+        @media (hover: hover) {
         &:hover {
           color: var(--text-primary);
+        }
         }
       }
 
@@ -85,8 +87,10 @@
           background: var(--border-color-strong);
           border-radius: 2px;
 
+          @media (hover: hover) {
           &:hover {
             background: var(--border-color-strong);
+          }
           }
         }
       }
@@ -117,8 +121,10 @@
           background: var(--border-color-strong);
           border-radius: 2px;
 
+          @media (hover: hover) {
           &:hover {
             background: var(--border-color-strong);
+          }
           }
         }
       }

@@ -132,8 +132,10 @@
     background: var(--border-color-strong);
     border-radius: 2px;
 
+    @media (hover: hover) {
     &:hover {
       background: var(--border-color-strong);
+    }
     }
   }
 }

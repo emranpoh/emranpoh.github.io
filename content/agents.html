@@ -7,4 +7,7 @@ description: "The agent version of Emran Poh's site: the same facts written out 
 ---
 {% capture agent_md %}{% include agent-view.md %}{% endcapture %}
 <h1 class="visually-hidden">{{ site.author }}: agent version of this site</h1>
-<pre class="agent-raw">{{ agent_md | strip | escape }}</pre>
+{% capture nl %}
+{% endcapture %}{% assign agent_lines = agent_md | strip | split: nl %}
+<pre class="agent-raw">{% for line in agent_lines %}<span class="agent-line">{{ line | escape }}</span>
+{% endfor %}</pre>

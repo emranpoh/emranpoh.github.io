@@ -25,15 +25,17 @@
     margin: 0 auto;
   }
 
+  /* Same body style as the homepage paragraphs: 13px grey */
   .publication-content {
     line-height: 1.6;
-    font-size: 1.125rem;
-    font-weight: 350;
+    font-size: 0.8125rem;
+    font-weight: 400;
+    color: var(--text-secondary);
   }
 
   .publication-content p {
     margin-bottom: 1.5rem;
-    font-size: 1rem;
+    font-size: 0.8125rem;
   }
 
   .publication-content h2 {
@@ -69,13 +71,16 @@
 
 @include mobile {
 
+  /* Same body style as the homepage paragraphs: 13px grey */
   .publication-content {
-    font-size: 1rem;
-    font-weight: 350;
+    font-size: 0.8125rem;
+    font-weight: 400;
+    color: var(--text-secondary);
   }
 
   .publication-content p {
     margin-bottom: 1rem;
+    font-size: 0.8125rem;
   }
 
   .publication-content h2 {

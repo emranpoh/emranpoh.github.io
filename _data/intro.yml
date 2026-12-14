@@ -8,8 +8,6 @@ keywords:
   - "Human–AI Collaboration"
   - "Computer-Supported Cooperative Work"
   - "AI Agents"
-  - "Future of Work"
-  - "Human Agency"
 
 # Intro split: current, past
 current:
@@ -19,8 +17,8 @@ past:
   - "I hold an MComp from NUS ([Synteraction Lab](https://www.synteraction.org/)), advised by [Zhao Shengdong](https://shengdongzhao.com/) and [Tony Tang](https://hcitang.github.io/), and a BSc (Hons) in Computing Science from University of Glasgow, under [Jeannie Lee](https://www.singaporetech.edu.sg/directory/faculty/jeannie-lee)."
 
 research:
-  - "I study what happens to how people work together when AI moves from supporting work to participating in it."
-  - "Agents now interpret goals, coordinate activity, and act on people's behalf. I look at how this shifts discretion across workers, teams, and systems: whose preferences agents enact, what they make visible or obscure, and how they reshape judgment, responsibility, and relationships at work."
+  - "I study what happens to **how people work together** when AI moves from supporting work to participating in it."
+  - "Agents now interpret goals, coordinate activity, and act on people's behalf. I look at how this shifts **discretion** across workers, teams, and organisations: **whose preferences** agents enact, **what they make visible** or hide, and **who answers** for the outcome."
 
 teaching:
   - "I **teach** interaction design and programming courses, and enjoy sharing knowledge with students and professionals. I am particularly interested in AI Tutor design to enhance learning experiences through intelligent human-agent collaboration."

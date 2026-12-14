@@ -50,7 +50,7 @@ body {
   scroll-behavior: smooth;
 
   /* Gentle fade-in on load */
-  animation: page-fade-in 0.6s ease-out forwards;
+  animation: page-fade-in 0.2s ease-out forwards;
 
   /* Hide scrollbar permanently but keep scrolling */
   overflow-y: auto;
@@ -110,4 +110,43 @@ body {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
   }
+}
+
+/* Images can't be dragged out of the page (see assets/js/no-image-save.js) */
+img {
+  -webkit-user-drag: none;
+  user-select: none;
+  -webkit-touch-callout: none; /* no "Save image" press-and-hold menu on iOS */
+}
+
+/* Links and buttons don't highlight their text or drag their URL when clicked or dragged.
+   Paragraph text stays selectable. */
+a,
+button {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Interaction polish (from interfaces.rauno.me) */
+html {
+  -webkit-font-smoothing: antialiased;   /* even, lighter text rendering on macOS */
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;        /* iPhone landscape doesn't enlarge text */
+  text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent; /* no grey flash on tap; replaced below */
+}
+
+/* Replacement for the tap flash on touch screens: a brief fade while pressed */
+@media (hover: none) {
+  a:active,
+  button:active {
+    opacity: 0.6;
+  }
+}
+
+/* Selected text: soft grey instead of the default blue */
+::selection {
+  background: color-mix(in srgb, var(--text-primary) 15%, transparent);
+  color: var(--text-primary);
 }

@@ -67,8 +67,10 @@
   transition: background-color 0.2s ease;
 }
 
+@media (hover: hover) {
 .error-home-link:hover {
   background-color: var(--text-secondary);
+}
 }
 
 /* Sticky footer flush to bottom */

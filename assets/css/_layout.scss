@@ -70,8 +70,10 @@ body.layout-sidebar .main-content {
       color: var(--link-color);
       text-decoration: none;
 
+      @media (hover: hover) {
       &:hover {
         text-decoration: underline;
+      }
       }
     }
   }
@@ -218,11 +220,13 @@ section {
     max-width: none;
     word-wrap: break-word;
     overflow-wrap: break-word;
-    transition: color 0.3s ease;
+    transition: color 0.2s ease;
   }
+  @media (hover: hover) {
   
   .work-item a:hover {
     color: var(--text-primary);
+  }
   }
 
 }
