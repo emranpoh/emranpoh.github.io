@@ -180,9 +180,9 @@
 }
 
 .meta-table-link::after {
-  content: "\2197"; /* ↗ */
-  content: "\2197" / "";
-  display: inline-block;
+  content: "\2060\2197"; /* word joiner + ↗: never wraps alone */
+  content: "\2060\2197" / "";
+  display: inline;
   margin-left: 0.2em;
   color: currentColor;
 }

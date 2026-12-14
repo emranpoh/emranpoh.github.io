@@ -1,6 +1,6 @@
 # emran poh
 
-cs phd @ smu-hai lab · software learning, instructional design, and human agency with ai
+cs phd @ smu-hci · how people work together when ai agents join the work
 
 personal site: [emranpoh.github.io](https://emranpoh.github.io)
 

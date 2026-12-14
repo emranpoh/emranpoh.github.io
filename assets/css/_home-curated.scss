@@ -35,15 +35,15 @@
 }
 .home-narrow a:not(.gallery-strip-tile)[href^="http"]::after,
 .home-narrow a:not(.gallery-strip-tile)[href$=".pdf"]::after {
-  content: "\2197"; /* ↗ */
-  content: unquote('"\\2197" / ""'); /* same arrow, not read aloud */
+  content: "\2060\2197"; /* word joiner + ↗: the arrow never wraps onto its own line */
+  content: unquote('"\\2060\\2197" / ""'); /* same arrow, not read aloud */
 }
 .home-narrow a:not(.gallery-strip-tile)[href^="/"]:not([href$=".pdf"])::after {
-  content: "\2192"; /* → */
-  content: unquote('"\\2192" / ""');
+  content: "\2060\2192"; /* word joiner + → */
+  content: unquote('"\\2060\\2192" / ""');
 }
 .home-narrow a:not(.gallery-strip-tile)::after {
-  display: inline-block;
+  display: inline; /* inline (not inline-block) so it stays glued to the last word */
   margin-left: 0.2em;
   text-decoration: none;
   color: currentColor; /* same shade as the link text */

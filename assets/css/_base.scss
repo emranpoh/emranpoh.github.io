@@ -161,3 +161,8 @@ summary:focus-visible,
   outline-offset: 2px;
   border-radius: 2px;
 }
+
+/* Section headings land below the fixed header when jumped to (e.g. /work/#events-heading) */
+.publications-subsection-title[id] {
+  scroll-margin-top: 4.5rem;
+}
