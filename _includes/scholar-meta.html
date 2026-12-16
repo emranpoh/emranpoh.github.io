@@ -1,0 +1,33 @@
+{%- comment -%}
+  Google Scholar / Highwire citation tags for paper pages.
+  Finds this page's entry in _data/pubs.yml by URL (same match as _layouts/pages/publication.html)
+  and prints nothing on any other page. Scholar reads these to index papers, most of all the
+  self-hosted PDFs that have no DOI.
+{%- endcomment -%}
+{%- assign sm_url = page.url | replace: 'index.html', '' | append: '/' | replace: '//', '/' -%}
+{%- assign sm_pub = nil -%}
+{%- for p in site.data.pubs -%}
+  {%- assign p_url = p.url | replace: 'index.html', '' | append: '/' | replace: '//', '/' -%}
+  {%- if p_url == sm_url -%}{%- assign sm_pub = p -%}{%- endif -%}
+{%- endfor -%}
+{%- if sm_pub -%}
+  {%- assign sm_authors = sm_pub.authors | replace: ', and ', ', ' | replace: ' and ', ', ' | split: ', ' -%}
+  <meta name="citation_title" content="{{ sm_pub.title | escape }}">
+  {%- for a in sm_authors %}
+  <meta name="citation_author" content="{{ a | strip | escape }}">
+  {%- endfor %}
+  <meta name="citation_publication_date" content="{{ sm_pub.year }}">
+  {%- if sm_pub.venue and sm_pub.venue != '' %}
+  <meta name="citation_conference_title" content="{{ sm_pub.venue | escape }}">
+  {%- endif %}
+  {%- if sm_pub.doi and sm_pub.doi != '' %}
+  <meta name="citation_doi" content="{{ sm_pub.doi }}">
+  {%- endif %}
+  {%- for tag in sm_pub.tags %}
+    {%- if tag.name == 'pdf' and tag.url %}
+      {%- if tag.url contains '://' %}{% assign sm_pdf = tag.url %}{% else %}{% assign sm_pdf = site.url | append: tag.url %}{% endif %}
+  <meta name="citation_pdf_url" content="{{ sm_pdf }}">
+    {%- endif %}
+  {%- endfor %}
+  <meta name="citation_abstract_html_url" content="{{ site.url }}{{ sm_pub.url | append: '/' | replace: '//', '/' }}">
+{%- endif %}
