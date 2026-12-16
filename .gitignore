@@ -34,6 +34,5 @@ tools/photo-annotator/
 # Local Chrome DevTools workspace mapping
 .well-known/appspecific/com.chrome.devtools.json
 
-# GitHub Pages build check (scripts/check-ghpages-build.sh)
-.ghpages-check/
-gemfiles/*.lock
+# Site check build folder (scripts/check-site.sh)
+.site-check/

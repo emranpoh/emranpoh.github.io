@@ -1,0 +1,57 @@
+# Build and publish the site on every push to master.
+# Same Jekyll as local preview (Gemfile, Jekyll 4), CSS minified with PostCSS,
+# then every page checked in headless Chrome before it goes live.
+# Needs Settings > Pages > Source = "GitHub Actions".
+name: build and publish
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build with Jekyll
+        run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+      - name: Minify CSS
+        run: npx postcss _site/assets/css/main.css -o _site/assets/css/main.css
+        env:
+          NODE_ENV: production
+      - name: Check every page in headless Chrome
+        run: node scripts/check-site.mjs _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

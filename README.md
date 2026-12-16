@@ -19,7 +19,7 @@ open http://localhost:4000
 
 ## stack
 
-jekyll · github pages · scss
+jekyll 4 · github pages (built by github actions) · scss
 
 ## structure
 
@@ -35,6 +35,8 @@ emran.poh.2025[at]smu.edu.sg · [linkedin](https://linkedin.com/in/emranpoh) · 
 
 ## checks before going live
 
-`scripts/check-site.sh` builds a commit with GitHub Pages' own Jekyll, then opens every page in headless Chrome at 1280, 1512, 2560 and 390 px. It fails on sideways scrolling, a content column that is not 768px and centred, gallery tiles that are not square, images that do not load, broken internal links and JS errors. It takes about a minute.
+Pushes to `master` are built and published by `.github/workflows/pages.yml`: Jekyll 4 from the Gemfile (same as local preview), CSS minified with PostCSS, then the page check below. If the check fails, nothing is published. (Settings → Pages → Source must be "GitHub Actions".)
+
+`scripts/check-site.sh` builds a commit the same way, then opens every page in headless Chrome at 1280, 1512, 2560 and 390 px. It fails on sideways scrolling, a content column that is not 768px and centred, gallery tiles that are not square, images that do not load, broken internal links and JS errors. It takes about a minute.
 
 A `pre-push` hook runs it on every push to `master` and blocks the push if anything fails (`git push --no-verify` skips it). Hooks are not part of the repo, so on a new clone copy it in: `cp scripts/pre-push .git/hooks/pre-push`.
