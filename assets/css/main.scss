@@ -45,14 +45,6 @@
   line-height: 1.6;
 }
 
-.error-page .error-description,
-.content .error-page .error-description { /* beat the wide-screen .content p size */
-  font-size: 13px;
-  line-height: 1.6;
-  color: var(--text-secondary);
-  margin: 0 0 1rem 0;
-}
-
 .error-home-link,
 .content a.error-home-link { /* beat the wide-screen .content a rule */
   font-size: 13px;
