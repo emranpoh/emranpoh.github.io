@@ -67,6 +67,7 @@ sass:
   sass_dir: assets/css
   silence_deprecations:
     - slash-div
+    - import
 
 # Collections
 collections:

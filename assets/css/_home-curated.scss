@@ -1,3 +1,5 @@
+@use "sass:string";
+
 // Curated homepage: narrow column, compact updates, one link style.
 // Classes are set in content/index.markdown.
 
@@ -36,11 +38,11 @@
 .home-narrow a:not(.gallery-strip-tile)[href^="http"]::after,
 .home-narrow a:not(.gallery-strip-tile)[href$=".pdf"]::after {
   content: "\2060\2197"; /* word joiner + ↗: the arrow never wraps onto its own line */
-  content: unquote('"\\2060\\2197" / ""'); /* same arrow, not read aloud */
+  content: string.unquote('"\\2060\\2197" / ""'); /* same arrow, not read aloud */
 }
 .home-narrow a:not(.gallery-strip-tile)[href^="/"]:not([href$=".pdf"])::after {
   content: "\2060\2192"; /* word joiner + → */
-  content: unquote('"\\2060\\2192" / ""');
+  content: string.unquote('"\\2060\\2192" / ""');
 }
 .home-narrow a:not(.gallery-strip-tile)::after {
   display: inline; /* inline (not inline-block) so it stays glued to the last word */
