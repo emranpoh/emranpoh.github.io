@@ -15,9 +15,9 @@
   font-family: 'Fragment Mono', ui-monospace, monospace;
   font-size: 0.8125rem;
 }
-/* Fainter than other links; still darkens on hover */
+/* Fainter than other links (faintest shade that passes WCAG AA); still darkens on hover */
 .home-narrow p.home-agent-link a {
-  color: color-mix(in srgb, var(--text-tertiary) 50%, transparent);
+  color: var(--text-tertiary);
 }
 /* One link style for the whole page:
    slightly darker text, no underline, dark on hover,

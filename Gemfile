@@ -15,9 +15,6 @@ gem "base64"
 gem "bigdecimal"
 gem "logger"
 
-# Theme
-gem "minima", "~> 2.5"
-
 # Plugins
 group :jekyll_plugins do
   gem "jekyll-feed", "~> 0.17"

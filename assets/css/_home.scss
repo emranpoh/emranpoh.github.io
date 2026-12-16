@@ -307,7 +307,7 @@
     width: 100%;
     
     p {
-      color: color-mix(in srgb, var(--text-tertiary) 60%, transparent); // quiet: smaller and fainter than body text
+      color: var(--text-tertiary); // quiet: smaller than body text, faintest shade that still passes WCAG AA
       font-size: 0.6875rem;
     }
   }
@@ -340,7 +340,7 @@
     font-size: 0.875rem;
     
     p {
-      color: color-mix(in srgb, var(--text-tertiary) 60%, transparent); // quiet: smaller and fainter than body text
+      color: var(--text-tertiary); // quiet: smaller than body text, faintest shade that still passes WCAG AA
       font-size: 0.6875rem;
     }
   }

@@ -44,7 +44,7 @@
 
 .error-message {
   font-size: 1.25rem;
-  font-weight: 600;
+  font-weight: 400;
   color: var(--text-secondary);
   margin: 0 0 0.5rem 0;
 }
@@ -56,20 +56,18 @@
   max-width: 360px;
 }
 
-.error-home-link {
-  display: inline-block;
-  padding: 0.5rem 1.25rem;
-  background-color: var(--text-primary);
-  color: var(--bg-page);
+.error-home-link,
+.content a.error-home-link { /* beat the wide-screen .content a rule */
+  color: color-mix(in srgb, var(--text-primary) 78%, transparent);
   text-decoration: none;
-  border-radius: 0.5rem;
-  font-weight: 500;
-  transition: background-color 0.2s ease;
+  font-weight: 400;
+  transition: color 0.2s ease;
 }
 
 @media (hover: hover) {
-.error-home-link:hover {
-  background-color: var(--text-secondary);
+.error-home-link:hover,
+.content a.error-home-link:hover {
+  color: var(--text-primary);
 }
 }
 

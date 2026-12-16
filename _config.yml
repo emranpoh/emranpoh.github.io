@@ -52,7 +52,6 @@ analytics:
   domain: ""
 
 # Build Settings
-theme: minima
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
@@ -136,3 +135,6 @@ exclude:
   - postcss.config.js
   - docker-compose.yml
   - _templates/
+  # Local audit files (never in git, but Jekyll ignores git excludes)
+  - AUDIT.md
+  - audits/

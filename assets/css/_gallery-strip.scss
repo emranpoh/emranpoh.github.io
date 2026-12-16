@@ -249,7 +249,7 @@ a.gallery-strip-tile:hover {
 .gallery-strip-empty-title {
   font-size: 0.75rem;
   font-weight: 400;
-  color: var(--text-tertiary);
+  color: var(--text-secondary); /* tertiary fails contrast on the grey tile */
   text-transform: lowercase;
   line-height: 1.4;
   display: -webkit-box;
@@ -261,7 +261,7 @@ a.gallery-strip-tile:hover {
 .gallery-strip-empty-detail {
   margin-top: 0.5rem;
   font-size: 0.6875rem;
-  color: var(--text-tertiary);
+  color: var(--text-secondary);
   text-transform: lowercase;
   line-height: 1.4;
   display: -webkit-box;
@@ -302,7 +302,7 @@ a.gallery-strip-tile:hover {
 
 @media (hover: hover) {
 .gallery-strip-tile:hover .gallery-strip-empty-title {
-  color: var(--text-secondary);
+  color: var(--text-primary);
 }
 }
 
@@ -360,7 +360,7 @@ a.gallery-strip-tile:hover {
   overflow: hidden;
   display: flex;
   flex-direction: row;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  box-shadow: none;
 }
 
 .gallery-overlay-resize-handle {
@@ -495,8 +495,8 @@ a.gallery-strip-tile:hover {
 .gallery-overlay-caption-badge {
   flex-shrink: 0;
   font-size: 0.5625rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
+  font-weight: 400;
+  letter-spacing: normal;
   color: var(--text-tertiary);
   background: var(--bg-hover);
   border-radius: 3px;
@@ -549,7 +549,7 @@ a.gallery-strip-tile:hover {
 .gallery-overlay-pdf-canvas {
   max-width: 100%;
   max-height: 100%;
-  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.15);
+  box-shadow: none;
   display: none;
 }
 
@@ -706,7 +706,7 @@ a.gallery-strip-tile:hover {
 
 .gallery-overlay-title {
   font-size: 1.125rem;
-  font-weight: 600;
+  font-weight: 400;
   color: var(--text-primary);
   margin: 0 0 0.5rem;
   line-height: 1.35;
@@ -744,7 +744,7 @@ a.gallery-strip-tile:hover {
   background: var(--border-color);
   color: var(--text-secondary);
   font-size: 0.5625rem;
-  font-weight: 600;
+  font-weight: 400;
   flex-shrink: 0;
 }
 
@@ -795,8 +795,8 @@ a.gallery-strip-tile:hover {
   display: inline-flex;
   align-items: center;
   font-size: 0.5625rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+  text-transform: lowercase;
+  letter-spacing: normal;
   color: var(--text-secondary);
   background: var(--bg-hover);
   border-radius: 0.25rem;
@@ -833,15 +833,15 @@ a.gallery-strip-tile:hover {
 
 .gallery-overlay-citation-label {
   font-size: 0.5625rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
+  text-transform: lowercase;
+  letter-spacing: normal;
   color: var(--text-tertiary);
 }
 
 .gallery-overlay-copy-btn {
   font-size: 0.5625rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+  text-transform: lowercase;
+  letter-spacing: normal;
   color: var(--text-secondary);
   background: none;
   border: 1px solid var(--border-color-strong);
