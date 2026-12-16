@@ -33,45 +33,12 @@
   {% include components/site-header.html %}
   <div class="desktop-wrapper">
     
-    {% if page.id == 'research' %}
-    <main class="content content-research research-two-column" id="main-content" role="main">
-      <div class="research-column research-column-intro">
-        <div class="content-inner">
-          {{ content }}
-        </div>
-      </div>
-      <div class="research-column research-column-pubs">
-        <div class="publications-section-wrapper">
-          {% include components/publications-section.html %}
-        </div>
-      </div>
-    </main>
-    {% else %}
     <main class="content content-{{ page.id | default: page.title | replace: ' ', '-' | slice: 0, 5 }}" id="main-content" role="main">
       <div class="content-inner">
         {{ content }}
       </div>
     </main>
-    {% endif %}
 
-    <!-- Talks + Presentations Section (emran only) -->
-    {% if page.id != 'landing' %}
-      {% if page.id == 'emran' or page.title == 'Emran Poh' %}
-    <div class="talks-section-wrapper">
-      {% include components/talks-section.html %}
-    </div>
-      {% endif %}
-    {% endif %}
-    
-    <!-- Selected Works Section (emran/landing) -->
-    {% if page.id != 'landing' %}
-      {% if page.id == 'emran' or page.title == 'Emran Poh' %}
-    <div class="selected-works-wrapper">
-      {% include components/selected-works.html %}
-    </div>
-      {% endif %}
-    {% endif %}
-    
     {% unless page.id == 'landing' %}
     <footer class="footer" role="contentinfo">
       <p>&copy; {{ 'now' | date: '%Y' }} {{ site.title | downcase }}. All rights reserved.</p>
@@ -79,11 +46,6 @@
     {% endunless %}
   </div>
   
-  {% if page.id != 'landing' %}
-    {% if page.id == 'emran' or page.title == 'Emran Poh' %}
-  {% include components/work-detail-modal.html %}
-    {% endif %}
-  {% endif %}
 
   <script>
     // Scroll progress indicator (not shown on landing page)

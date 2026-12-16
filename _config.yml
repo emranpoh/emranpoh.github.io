@@ -1,17 +1,3 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your whole blog, values
-# which you are expected to set up once and rarely edit after that. If you find
-# yourself editing this file very often, consider using Jekyll's data files
-# feature for the data you need to update frequently.
-#
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
-#
-# If you need help with YAML syntax, here are some quick references for you:
-# https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/#yaml
-# https://learnxinyminutes.com/docs/yaml/
-#
 # Site Information
 title: Emran Poh
 email: emranpoh@gmail.com
@@ -68,19 +54,6 @@ sass:
     - slash-div
     - import
 
-# Collections
-collections:
-  posts:
-    output: true
-    permalink: /content/posts/:title/
-    path: content/posts
-  projects:
-    output: true
-    permalink: /projects/:name/
-  publications:
-    output: true
-    permalink: /research/:title/
-
 # Default Front Matter
 defaults:
   - scope:
@@ -92,21 +65,6 @@ defaults:
     values:
       layout: "pages/default"
       permalink: /
-  - scope:
-      path: "content/posts"
-      type: "posts"
-    values:
-      layout: "posts/post"
-  - scope:
-      path: "content/projects"
-      type: "projects"
-    values:
-      layout: "masonry"
-  - scope:
-      path: "content/research"
-      type: "publications"
-    values:
-      layout: "pages/publication"
   # Keep verification files and stray PDFs out of sitemap.xml
   - scope:
       path: "googleb503b410df61b723.html"
@@ -116,8 +74,6 @@ defaults:
 # Exclude from processing
 exclude:
   - assets/images-source/
-  - _posts/
-  - .sass-cache/
   - .jekyll-cache/
   - Gemfile
   - Gemfile.lock
@@ -133,7 +89,6 @@ exclude:
   - package.json
   - package-lock.json
   - postcss.config.js
-  - docker-compose.yml
   - _templates/
   # Local audit files (never in git, but Jekyll ignores git excludes)
   - AUDIT.md
