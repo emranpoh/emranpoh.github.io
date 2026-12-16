@@ -13,11 +13,11 @@
     {% assign other_projects = other_projects | push: project %}
   {% endif %}
 {% endfor %}
-{% assign other_projects = other_projects | sort: 'year' | reverse %}
-{% assign teaching_projects = teaching_projects | sort: 'year' | reverse %}
+{% assign other_projects = other_projects | sort_desc: 'year' %}
+{% assign teaching_projects = teaching_projects | sort_desc: 'year' %}
 
-{% assign sorted_talks = site.data.presentations.presentations | sort: 'date' | reverse %}
-{% assign sorted_events = site.data.events | sort: 'date' | reverse %}
+{% assign sorted_talks = site.data.presentations.presentations | sort_desc: 'date' %}
+{% assign sorted_events = site.data.events | sort_desc: 'date' %}
 
 {% comment %} ===================== Events ===================== {% endcomment %}
 {% if sorted_events.size > 0 %}

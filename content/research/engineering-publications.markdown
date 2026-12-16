@@ -1,8 +1,6 @@
 ---
-layout: masonry
-title: Engineering publications
+layout: redirect
 permalink: /research/engineering-publications/
-description: "Engineering and MR/FEA publications are listed on the homepage."
+redirect_to: /work/
+sitemap: false
 ---
-
-Mixed-reality and FEA / engineering publications are on **[the homepage]({{ '/' | relative_url }})** with talks and projects.

@@ -1,6 +1,6 @@
 # Verbatim quotes supporting _data/paper_methods.yml (checked against the source texts on 2026-12-05).
 - paper: show-it-software-guidance
-  source_used: /Users/emranpoh/Library/CloudStorage/Dropbox/backups/manuscripts/chi26-showit.pdf (camera-ready PDF with ACM rights block, ISBN and DOI. Not checked byte-for-byte against the ACM DL version)
+  source_used: ~/Dropbox/backups/manuscripts/chi26-showit.pdf (camera-ready PDF with ACM rights block, ISBN and DOI. Not checked byte-for-byte against the ACM DL version)
   evidence:
     doi: https://doi.org/10.1145/3772318.3791200
     paper_kind: This observational study employed a qualitative, exploratory approach to examine modality choice patterns during software skill instruction.
@@ -30,7 +30,7 @@
     related_work_sections: 2 Related Work ... 2.1 Foundational Learning Theories ... 2.2 Software Task Assistance and Learning ... 2.3 Multimodality in Education ... 2.4 Adaptiveness of Guidance Tools
   notes: n counts pairs (20 individuals). Setting is a lab with both people on Zoom, but the intro also says teaching was via videoconferencing, and Appendix 8.1 adds they sat facing each other behind a divider. Measured session durations were 61-92 minutes (M=71.5), against the planned approximately 1.5 hours. Pilot studies with no-Figma-experience participants were used to calibrate task difficulty, details not reported. Ethics approval stated. The paper itself says it analysed teaching behaviour rather than learning outcomes (Limitations). Author order on the title page (Poh, Zhang, Hou, Li) differs from the ACM Reference Format line (Poh, Hou, Zhang, Li). The ACM reference line says 18 pages. The PDF title uses curly quotes.
 - paper: when-not-to-help
-  source_used: '/Users/emranpoh/work/emranpoh.github.io/assets/pdfs/when-not-to-help.pdf (author PDF in ACM template with unfilled placeholders: 2018, Conference acronym ’XX, Woodstock NY, DOI XXXXXXX.XXXXXXX)'
+  source_used: 'assets/pdfs/when-not-to-help.pdf (author PDF in ACM template with unfilled placeholders: 2018, Conference acronym ’XX, Woodstock NY, DOI XXXXXXX.XXXXXXX)'
   evidence:
     paper_kind: This position emerges from an observational study [1] of human teachers coordinating speech, visual annotations, and remote screen control while teaching software skills to novices.
     methods[0].study: This position emerges from an observational study [1] of human teachers
@@ -46,7 +46,7 @@
     methods[0].builds_on: This position emerges from an observational study [1]
   notes: 'No study of its own. Section 2 is titled with the CHI ’26 paper’s title and summarises that study [1], so the methods entry records only what this PDF states about it. Recruitment, data collected, analysis, session length and compensation are not stated here and are left null or empty. N is given as N=10 without saying pairs, though the sentence says ten teacher-student pairs. No Related Work section (sections are 1 Introduction, 2 the CHI-titled study summary, 3 Implications for GenAI Design, 4 Personal Interests and Background). The workshop is not named in the PDF, the venue block is an unfilled template, and the running header says Poh and Li while only Emran Poh is listed as author. For fact-checkers: Section 3.1 states outcome patterns (students with too much direct control struggled with transfer) that the CHI paper’s Limitations say were not analysed (it analysed teaching behaviour, not learning outcomes).'
 - paper: desire-paths-in-learning
-  source_used: /Users/emranpoh/work/emranpoh.github.io/assets/pdfs/desire-paths.pdf (author PDF, no ACM rights block, venue or DOI)
+  source_used: assets/pdfs/desire-paths.pdf (author PDF, no ACM rights block, venue or DOI)
   evidence:
     paper_kind: This position paper takes up that thread.
     methods[0].study: We conducted an observational study of ten teacher–student pairs in which experienced Figma users taught novices two graphic design features through multi-step procedures [1].
@@ -96,7 +96,7 @@
   notes: 'Source is the ACM DL landing page full text (HTML render, fetched via web_fetch_exa). The HTML render omitted the top-level section 2 heading. ''Related Work'' is taken from the Overleaf source (\section{Related Work}) and was not confirmed in the published text, so its number and wording are unverified. ''Communciation'' is a typo in the published heading, kept verbatim. paper_kind left null because the paper frames itself as ''primarily conceptual and exploratory, rather than evaluative or prescriptive'' while reporting an interview study. n=20 comes from the Table 2 caption. The text says ''10 pairs''. The caption calls them ''parent–child dyads'', and Limitations says ''the final sample consisted entirely of parent-child pairs''. Ages: elder 48 to 68, younger 18 to 35. Setting is null: participants were recruited in Singapore and ''seated separately'', but in person or remote is not stated. Compensation and ethics approval are not stated. No named measures. Each pair did two
     of the four scenarios (one younger sender, one elder sender), with an individual design phase of about 15–20 min and joint discussion of about 10–15 min per scenario. Comparison with the Overleaf draft: methods headings, ''10 pairs'', recruitment, durations and the 160 designs / 11 hours match. The draft marks the recruitment phrase with \rev{}, a revision added for camera-ready. No differences spotted.'
 - paper: artefact-awareness-workspaces
-  source_used: /Users/emranpoh/Library/CloudStorage/Dropbox/backups/manuscripts/ismar23-workshop-artefact-awareness.pdf (author PDF)
+  source_used: ~/Dropbox/backups/manuscripts/ismar23-workshop-artefact-awareness.pdf (author PDF)
   evidence:
     methods: Finally, we outline a study design that aims to understand the differential impact of artefact awareness on remote collaboration activity.
     related_work_sections: We briefly outline three areas of related work that set the stage for our work.
@@ -143,7 +143,7 @@
     related_work_sections: Related Work
   notes: 'Source is the authors'' LaTeX draft, which may differ from the published LNCS chapter. Headings given without numbers because the .tex has no explicit numbering: Related Work is a \section with \subsections ''Computation of FEA in MR'', ''Interaction of FEA in MR'', ''Gesture Taxonomy'', and the last three items are \subsubsection headings under ''Gesture Taxonomy''. Setting, session length and compensation not stated. Analysis is only described as a ''post-experiment analysis'' and ''mixed-methods approach''; results report means and SDs per interface, no named statistical test. The introduction calls it ''a mixed-methods user study''. paper_kind left null (no self-label). The draft names the instrument ''Simulation Sickness Questionnaire (SSQ)'' in the list and ''simulator questionnaire'' in results.'
 - paper: designing-with-holograms
-  source_used: /Users/emranpoh/work/emranpoh.github.io/assets/pdfs/newriis.pdf (author PDF)
+  source_used: assets/pdfs/newriis.pdf (author PDF)
   evidence:
     paper_kind: Designing with Holograms – A Preliminary Study On Improving Design Visualisation Through Holographic Display
     methods[0].study: An internal preliminary user study was conducted for our internally developed MR application

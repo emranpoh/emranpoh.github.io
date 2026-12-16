@@ -25,7 +25,7 @@
     {% assign avatar_initials = avatar_first | append: avatar_last | upcase %}
     {% assign avatar_data = nil %}
     {% for a in site.data.authors %}
-      {% if a.name == avatar_author_name %}
+      {% if a.name == avatar_author_name or a.aliases contains avatar_author_name %}
         {% assign avatar_data = a %}
       {% endif %}
     {% endfor %}

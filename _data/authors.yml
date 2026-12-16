@@ -10,6 +10,7 @@
   photo: "/assets/images/authors/anthony-tang.webp"
 
 - name: "Jeannie Lee"
+  aliases: ["Jeannie S. Lee"]  # spelling used in some author lists (pubs.yml)
   url: "https://www.singaporetech.edu.sg/directory/faculty/jeannie-lee"
   affiliation: "Singapore Institute of Technology"
   photo: "/assets/images/authors/jeannie-lee.webp"
@@ -29,27 +30,27 @@
   affiliation: "Singapore Institute of Technology"
   photo: "/assets/images/authors/adriel-yeo.webp"
 
-- name: "B. Kwok"
+- name: "Benjamin Kwok"
   url: "https://www.linkedin.com/in/benjamin-kwok/"
   affiliation: "Singapore Institute of Technology"
   photo: "/assets/images/authors/b-kwok.webp"
 
-- name: "Z. F. Wong"
+- name: "Zi Feng Wong"
   url: "https://www.linkedin.com/in/wong-zi-feng/?originalSubdomain=sg"
   affiliation: "Singapore Institute of Technology"
   photo: "/assets/images/authors/z-f-wong.webp"
 
-- name: "R. Chan"
+- name: "Raymond Chan"
   url: "https://www.singaporetech.edu.sg/directory/faculty/raymond-chan"
   affiliation: "Singapore Institute of Technology"
   photo: "/assets/images/authors/raymond-chan.webp"
 
-- name: "A. Tan"
+- name: "Alfred Tan"
   url: "https://www.singaporetech.edu.sg/directory/faculty/alfred-tan"
   affiliation: "Singapore Institute of Technology"
   photo: "/assets/images/authors/alfred-tan.webp"
 
-- name: "V. Balachandran"
+- name: "Vivek Balachandran"
   url: "https://www.vivekb.info/"
   affiliation: "Singapore Institute of Technology"
   photo: "/assets/images/authors/vivek-balachandran.webp"
@@ -75,6 +76,7 @@
   photo: "/assets/images/authors/renwen-zhang.webp"
 
 - name: "Jiannan Li"
+  url: "https://jchrisli.github.io/"
   affiliation: "Singapore Management University"
   photo: "/assets/images/authors/jiannan-li.webp"
 

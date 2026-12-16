@@ -2,7 +2,7 @@
    Optional: limit (default 5), compact (date first as "01 aug 26", no time)
 {% endcomment %}
 {% assign max = include.limit | default: 5 %}
-{% assign items = site.data.news.news_items | sort: 'date' | reverse %}
+{% assign items = site.data.news.news_items | sort_desc: 'date' %}
 
 <section class="recent-highlights{% if include.compact %} recent-highlights-compact{% endif %}" aria-label="Updates">
   <ul class="highlights-list">

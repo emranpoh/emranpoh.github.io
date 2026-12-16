@@ -3,9 +3,6 @@ layout: pages/publication
 title: "'Show It, Don't Just Say It': The Complementary Effects of Instruction Multimodality for Software Guidance"
 image: "/assets/images/projects/show-it-software-guidance-hero.webp"
 permalink: /research/show-it-software-guidance/
-tags:
-  - name: "HCI"
-    url: "/research/#hci"
 related:
   - url: "/research/when-not-to-help/"
     title: "When Not to Help: A Human-Teaching Lens on AI Tutoring"

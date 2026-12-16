@@ -8,7 +8,7 @@
   {% if include.exclude_institution and include.exclude_institution != '' %}
     {% assign author_pubs = author_pubs | where_exp: "p", "p.institution != include.exclude_institution" %}
   {% endif %}
-  {% assign sorted_pubs = author_pubs | sort: 'sort_key' | reverse %}
+  {% assign sorted_pubs = author_pubs | sort_desc: 'sort_key' %}
   {% assign pub_types_short = "Workshop Paper|Position Paper|Poster|Late-Breaking Poster" | split: "|" %}
   {% assign pubs_main = sorted_pubs | where_exp: "item", "item.type != 'Workshop Paper'" | where_exp: "item", "item.type != 'Position Paper'" | where_exp: "item", "item.type != 'Poster'" | where_exp: "item", "item.type != 'Late-Breaking Poster'" %}
   {% assign pubs_short = sorted_pubs | where_exp: "item", "pub_types_short contains item.type" %}

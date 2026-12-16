@@ -88,12 +88,26 @@ def render(kind, key, fields):
             lines.append(f'  {k} = {{{v}}}')
     return f'@{kind}{{{key},\n' + ',\n'.join(lines) + '\n}'
 
+# Publisher records that get a name wrong, fixed here so a rebuild never brings the error back.
+# IEEE's record for the ISMAR 2023 paper swaps Shengdong Zhao's given and family names (Crossref has it too).
+AUTHOR_FIXES = {'Shengdong, Zhao': 'Zhao, Shengdong'}
+
+def fix_authors(fields):
+    out = []
+    for k, v in fields:
+        if k == 'author':
+            for wrong, right in AUTHOR_FIXES.items():
+                v = v.replace(wrong, right)
+        out.append((k, v))
+    return out
+
 entries = []
 for p in pubs:
     doi = (p.get('doi') or '').strip()
     if doi:
         kind, fields = parse(fetch(doi))
         fields = [(k, v) for k, v in fields if k != 'doi'] + [('doi', doi)]
+        fields = fix_authors(fields)
         if p.get('status') and p['status'] != 'published':
             fields.append(('note', p['status'].capitalize()))
     else:

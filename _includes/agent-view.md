@@ -40,7 +40,7 @@ Status labels: "published" means in print, usually with a DOI. "accepted" means 
 
 Methods and related-work areas are taken from each paper's own text. Anything a paper does not state is left out.
 
-{% assign agent_pubs = site.data.pubs | sort: "sort_key" | reverse %}{% for pub in agent_pubs %}### {{ pub.title }}
+{% assign agent_pubs = site.data.pubs | sort_desc: "sort_key" %}{% for pub in agent_pubs %}### {{ pub.title }}
 
 - Authors: {{ pub.authors }}
 {% assign pub_year_s = pub.year | append: '' %}{% assign pub_yy = pub_year_s | slice: 2, 2 | prepend: "'" %}- Venue: {{ pub.venue }}{% unless pub.venue contains pub_year_s or pub.venue contains pub_yy %}, {{ pub.year }}{% endunless %}
@@ -74,13 +74,13 @@ Methods and related-work areas are taken from each paper's own text. Anything a 
 {% endif %}{% endfor %}
 ## Talks
 
-{% assign agent_talks = site.data.presentations.presentations | sort: "date" | reverse %}{% for t in agent_talks %}- {{ t.date }}: {{ t.title }}. {{ t.event }}{% if t.location and t.location != "" %}, {{ t.location }}{% endif %}
+{% assign agent_talks = site.data.presentations.presentations | sort_desc: "date" %}{% for t in agent_talks %}- {{ t.date }}: {{ t.title }}. {{ t.event }}{% if t.location and t.location != "" %}, {{ t.location }}{% endif %}
 {% endfor %}
 ## Projects
 
 Work outside the publications above.
 
-{% assign agent_projects = site.data.projects | where_exp: "x", "x.hidden != true" | sort: "year" | reverse %}{% for pr in agent_projects %}### {{ pr.title }}
+{% assign agent_projects = site.data.projects | where_exp: "x", "x.hidden != true" | sort_desc: "year" %}{% for pr in agent_projects %}### {{ pr.title }}
 
 {% if pr.subtitle %}- What: {{ pr.subtitle }}
 {% endif %}{% if pr.label %}{% assign pr_kind = pr.label | downcase %}{% case pr_kind %}{% when 'nus' %}{% assign pr_kind = 'work at NUS (National University of Singapore)' %}{% when 'sit' %}{% assign pr_kind = 'work at SIT (Singapore Institute of Technology)' %}{% endcase %}- Kind: {{ pr_kind }}
@@ -94,7 +94,7 @@ Work outside the publications above.
 {% endif %}{% endfor %}
 ## Events and awards
 
-{% assign agent_events = site.data.events | sort: "date" | reverse %}{% for ev in agent_events %}- {{ ev.date }}{% if ev.date_end %} to {{ ev.date_end }}{% endif %}: {{ ev.title }}, {{ ev.location }}. {{ ev.description | strip_newlines }} ({{ site.public_url }}/events/{{ ev.slug }}/)
+{% assign agent_events = site.data.events | sort_desc: "date" %}{% for ev in agent_events %}- {{ ev.date }}{% if ev.date_end %} to {{ ev.date_end }}{% endif %}: {{ ev.title }}, {{ ev.location }}. {{ ev.description | strip_newlines }} ({{ site.public_url }}/events/{{ ev.slug }}/)
 {% endfor %}
 ## Notes for AI agents
 

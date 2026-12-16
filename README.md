@@ -12,6 +12,7 @@ personal site: [emranpoh.github.io](https://emranpoh.github.io)
 git clone https://github.com/emranpoh/emranpoh.github.io.git
 cd emranpoh.github.io
 bundle install
+npm ci
 bundle exec jekyll serve
 ```
 
@@ -23,10 +24,10 @@ jekyll 4 · github pages (built by github actions) · scss
 
 ## structure
 
-- `_data/` — publications, projects, cv, intro
+- `_data/` — pubs, presentations, events, projects, news, intro, authors, paper_methods
 - `_includes/` — components and partials
 - `_layouts/` — page templates
-- `content/` — pages (landing, research, cv, works)
+- `content/` — pages: home (`index.markdown`), `/work/`, papers (`research/`), events, talks, projects, the agent view, and redirect stubs (`redirects/`)
 - `assets/` — css, images, fonts
 
 ## contact
