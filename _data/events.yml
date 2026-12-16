@@ -223,7 +223,7 @@
   header_label: "future of cs edu (faculty)"
   date: "2025-11-07"
   location: "National University of Singapore, Singapore"
-  description: "Participated in the NUS-Google workshop on the future of software, CS education and curriculum at NUS."
+  description: "Volunteered at the NUS-Google workshop on the future of software, CS education and curriculum at NUS."
   items:
     - type: image
       image: "nus-google-workshop-2025-group-photo.webp"
@@ -234,7 +234,7 @@
   header_label: "ichec"
   date: "2025-11-23"
   location: "Singapore Management University, Singapore"
-  description: "Attended ICHEC 2025 at SMU, catching poster sessions and talks alongside fellow researchers."
+  description: "Student volunteer at ICHEC 2025 at SMU, catching poster sessions and talks alongside fellow researchers."
   items:
     - type: image
       image: "ichec-2025-closing-talk.webp"
