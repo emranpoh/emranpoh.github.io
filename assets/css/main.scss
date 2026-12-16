@@ -1,5 +1,6 @@
 ---
 ---
+@use "sass:string";
 
 @import "variables";
 @import "theme";
@@ -22,7 +23,7 @@
 @import "headings";
 @import "gallery-strip";
 
-/* 404 Error Page */
+/* 404 Error Page: same quiet 13px type as the rest of the site */
 .error-page {
   display: flex;
   flex-direction: column;
@@ -31,37 +32,39 @@
   min-height: 50vh;
   text-align: center;
   padding: 2rem;
+  font-size: 13px;
+  line-height: 1.6;
 }
 
 .error-code {
-  font-size: clamp(4rem, 12vw, 8rem);
-  font-weight: 200;
-  letter-spacing: -0.02em;
-  color: var(--text-secondary);
-  margin: 0 0 0.5rem 0;
-  line-height: 1;
-}
-
-.error-message {
-  font-size: 1.25rem;
+  font-size: 13px;
   font-weight: 400;
-  color: var(--text-secondary);
-  margin: 0 0 0.5rem 0;
+  letter-spacing: normal;
+  color: var(--text-tertiary);
+  margin: 0;
+  line-height: 1.6;
 }
 
-.error-description {
-  font-size: 1rem;
+.error-page .error-description,
+.content .error-page .error-description { /* beat the wide-screen .content p size */
+  font-size: 13px;
+  line-height: 1.6;
   color: var(--text-secondary);
-  margin: 0 0 2rem 0;
-  max-width: 360px;
+  margin: 0 0 1rem 0;
 }
 
 .error-home-link,
 .content a.error-home-link { /* beat the wide-screen .content a rule */
+  font-size: 13px;
   color: color-mix(in srgb, var(--text-primary) 78%, transparent);
   text-decoration: none;
   font-weight: 400;
   transition: color 0.2s ease;
+}
+.error-home-link::after {
+  content: "\2060\2192"; /* word joiner + →, same shade as the link */
+  content: string.unquote('"\\2060\\2192" / ""');
+  margin-left: 0.3em;
 }
 
 @media (hover: hover) {
