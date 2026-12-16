@@ -1,6 +1,6 @@
 paragraphs:
   - "**CS PhD Candidate**"
-  - "I'm currently a Ph.D. candidate in Computer Science at Singapore Management University, working on human-agent interactions with [Li Jiannan](https://jchrisli.github.io/) as part of the [SMU-HCI](https://smuhci.com/) community. I completed my Master of Computing at National University of Singapore working with [Zhao Shengdong](https://shengdongzhao.com/) and [Tony Tang](https://hcitang.github.io/), and my BSc (Hons) in Computing Science from University of Glasgow under Jeannie Lee's supervision."
+  - "I'm currently a Ph.D. candidate in Computer Science at Singapore Management University, working on human-agent interactions with [Jiannan Li](https://jchrisli.github.io/) as part of the [SMU-HCI](https://smuhci.com/) community. I completed my Master of Computing at National University of Singapore working with [Shengdong Zhao](https://shengdongzhao.com/) and [Tony Tang](https://hcitang.github.io/), and my BSc (Hons) in Computing Science from University of Glasgow under Jeannie Lee's supervision."
 
 university: "Singapore Management University"
 
@@ -11,10 +11,10 @@ keywords:
 
 # Intro split: current, past
 current:
-  - "I'm a Ph.D. candidate in Computer Science at Singapore Management University's [SMU-HCI](https://smuhci.com/), advised by [Li Jiannan](https://jchrisli.github.io/)."
+  - "I'm a Ph.D. candidate in Computer Science at Singapore Management University's [SMU-HCI](https://smuhci.com/), advised by [Jiannan Li](https://jchrisli.github.io/)."
 
 past:
-  - "I hold an MComp from NUS ([Synteraction Lab](https://www.synteraction.org/)), advised by [Zhao Shengdong](https://shengdongzhao.com/) and [Tony Tang](https://hcitang.github.io/), and a BSc (Hons) in Computing Science from University of Glasgow, under [Jeannie Lee](https://www.singaporetech.edu.sg/directory/faculty/jeannie-lee)."
+  - "I hold an MComp from NUS ([Synteraction Lab](https://www.synteraction.org/)), advised by [Shengdong Zhao](https://shengdongzhao.com/) and [Tony Tang](https://hcitang.github.io/), and a BSc (Hons) in Computing Science from University of Glasgow, under [Jeannie Lee](https://www.singaporetech.edu.sg/directory/faculty/jeannie-lee)."
 
 research:
   - "I study what happens to **how people work together** when AI moves from supporting work to participating in it."

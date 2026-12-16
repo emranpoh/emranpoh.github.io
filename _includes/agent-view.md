@@ -9,7 +9,7 @@ Generated from the site's data files on: {{ site.time | date: "%Y-%m-%d" }}
 - Name: {{ site.author }} (also written {{ site.name_chinese }}, {{ site.name_arabic }})
 - Role: PhD candidate in Computer Science
 - University: {{ site.data.intro.university }}, [SMU-HCI](https://smuhci.com/)
-- Advisor: [Li Jiannan](https://jchrisli.github.io/)
+- Advisor: [Jiannan Li](https://jchrisli.github.io/)
 - Location and time zone: Singapore (UTC+8)
 - ORCID: [{{ site.orcid_id }}](https://orcid.org/{{ site.orcid_id }})
 - Google Scholar: https://scholar.google.com/citations?user={{ site.scholar_id }}
@@ -36,7 +36,7 @@ Generated from the site's data files on: {{ site.time | date: "%Y-%m-%d" }}
 {% endfor %}
 ## Publications
 
-Status labels: "published" means in print, usually with a DOI. "accepted" means accepted but not yet in print.
+Status labels: "published" means in print, usually with a DOI. "accepted" means accepted but not yet in print. "presented" means presented at a non-archival workshop.
 
 Methods and related-work areas are taken from each paper's own text. Anything a paper does not state is left out.
 

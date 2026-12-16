@@ -8,7 +8,7 @@
     tag: "DIS '26"
     venue: '\textit{Proceedings of the 2026 ACM Designing Interactive Systems Conference (DIS ''26)}'
   type: "Full Paper"
-  venue: "2026 ACM Conference on Designing Interactive Systems (DIS '26)"
+  venue: "Proceedings of the 2026 Designing Interactive Systems Conference"
   venue_short: "DIS 26 Papers"
   year: 2026
   sort_key: "202606"
@@ -30,7 +30,7 @@
   abstract: "Online dating relies on self-disclosure, yet initial conversations are fragile: users must navigate uncertainty around timing, boundaries, and reciprocity with little shared context. While advances in AI raise the possibility of mediating disclosure, how such support might reshape the experience of early-stage relational disclosure remains underexplored. We conducted 29 semi-structured interviews to examine how daters envision AI-mediated self-disclosure in online dating. Our findings surface recurring design tensions rather than simple opportunities or risks. Participants welcomed guidance that could pace disclosure, support reflection, and reduce social awkwardness, but stressed preserving agency and authorship. They valued interpretive assistance for sense-making of ambiguous partner cues, yet worried that algorithmic interpretation might foreclose gradual discovery. Participants also described relational buffering as face-saving, while cautioning that increased efficiency risks undermining reciprocity, surprise, and co-constructed intimacy. Together, these findings suggest that designing AI for intimate contexts requires attending to how support redistributes agency, interpretation, and participation over time, rather than treating disclosure as an optimization problem."
   abstract_short: "We study design tensions when AI systems mediate self-disclosure in online dating, focusing on pacing and initiation so technology supports rather than rushes intimacy. The work reframes timing and granularity of automated prompts as core interaction design problems for relationship-seeking contexts."
   citation: |
-    Pei-Hua Tsai, Tianyi Zhang, Emran Poh, Anthony Tang, and Yung-Ju Chang. 2026. Not Too Early, Not All at Once: Design Tensions in AI-Mediated Self-Disclosure in Online Dating. In Designing Interactive Systems Conference (DIS '26), June 13–17, 2026, Singapore, Singapore. ACM, New York, NY, USA. https://doi.org/10.1145/3800645.3812961
+    Pei-Hua Tsai, Tianyi Zhang, Emran Poh, Anthony Tang, and Yung-Ju Chang. 2026. Not Too Early, Not All at Once: Design Tensions in AI-Mediated Self-Disclosure in Online Dating. In Proceedings of the 2026 Designing Interactive Systems Conference (DIS '26), June 13–17, 2026, Singapore, Singapore. ACM, New York, NY, USA. https://doi.org/10.1145/3800645.3812961
   work-tags:
     - "Research"
     - "Paper"
@@ -50,7 +50,7 @@
     tag: "DIS '26"
     venue: '\textit{Proceedings of the 2026 ACM Designing Interactive Systems Conference (DIS ''26)}'
   type: "Full Paper"
-  venue: "2026 ACM Conference on Designing Interactive Systems (DIS '26)"
+  venue: "Proceedings of the 2026 Designing Interactive Systems Conference"
   venue_short: "DIS 26 Papers"
   year: 2026
   sort_key: "202606"
@@ -69,7 +69,7 @@
   abstract: "Intergenerational conversations often break down when differences in tone, language, or expectations lead participants to feel dismissed or misunderstood. In this work, we explore how people envision AI-driven chatbot interventions for addressing communication problems in text-based intergenerational family chat. We conducted a scenario-based design interview with 10 pairs of family members from different generations, in which participants designed chatbot interventions that varied in intervention target and timing. Our findings show that participants expect chatbots to perform multiple themes of intervention, including mediating understanding, providing emotional support, offering evaluative commentary, and guiding interaction through behavioral suggestions. These expectations varied systematically across intervention contexts, giving rise to distinct chatbot roles such as neutral mediators, message coaches, repair facilitators, and emotion regulators. Across these roles, participants positioned chatbots as moral advisors that evaluate communicative appropriateness and exercise varying degrees of moral authority. Rather than prescribing specific system behaviors, this work offers a conceptual and exploratory account of AI-mediated intervention in intergenerational communication, and articulates key design tensions that arise when chatbots are imagined as socially and morally involved actors in intimate family interactions."
   abstract_short: "We examine how families envision chatbots intervening in intergenerational conflict and the roles, risks, and etiquette those visions imply. Findings highlight design tensions between mediation, respect, and autonomy when conversational agents enter sensitive family talk."
   citation: |
-    Tianyi Zhang, Emran Poh, Yueyue Hou, Yi-Chieh Lee, Renwen Zhang, Jiannan Li, and Anthony Tang. 2026. "Grandpa, Can You Speak Nicer?": Envisioned Chatbot Roles and Design Tensions in Intergenerational Communication Conflicts. In Designing Interactive Systems Conference (DIS '26), June 13–17, 2026, Singapore, Singapore. ACM, New York, NY, USA. https://doi.org/10.1145/3800645.3813010
+    Tianyi Zhang, Emran Poh, Yueyue Hou, Yi-Chieh Lee, Renwen Zhang, Jiannan Li, and Anthony Tang. 2026. "Grandpa, Can You Speak Nicer?": Envisioned Chatbot Roles and Design Tensions in Intergenerational Communication Conflicts. In Proceedings of the 2026 Designing Interactive Systems Conference (DIS '26), June 13–17, 2026, Singapore, Singapore. ACM, New York, NY, USA. https://doi.org/10.1145/3800645.3813010
   work-tags:
     - "Research"
     - "Paper"
@@ -89,7 +89,7 @@
     tag: "CHI '26"
     venue: '\textit{Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems (CHI ''26)}'
   type: "Full Paper"
-  venue: "2026 ACM Conference on Human Factors in Computing Systems (CHI '26)"
+  venue: "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems"
   venue_short: "CHI 26 Papers"
   location: "Barcelona, Spain"
   date: "April 13–17, 2026"
@@ -153,8 +153,7 @@
   date: "April 13–17, 2026"
   year: 2026
   sort_key: "202604"
-  status: "accepted"
-  status_note: "under revision"
+  status: "presented"
   institution: "smuhci"
   image: ""
   thumbnail: "when-not-to-help.webp"
@@ -201,7 +200,7 @@
   date: "April 13–17, 2026"
   year: 2026
   sort_key: "202604"
-  status: "accepted"
+  status: "presented"
   institution: "smuhci"
   image: ""
   thumbnail: "desire-paths-workshop.webp"
@@ -289,7 +288,7 @@
     tag: "AutoUI '23"
     venue: 'Demo. \textit{Adjunct Proceedings of the 15th International Conference on Automotive User Interfaces and Interactive Vehicular Applications (AutomotiveUI ''23 Adjunct)}, Ingolstadt, Germany'
   type: "Demonstration"
-  venue: "AutomotiveUI '23 Adjunct: Adjunct Proceedings of the 15th International Conference on Automotive User Interfaces and Interactive Vehicular Applications"
+  venue: "Adjunct Proceedings of the 15th International Conference on Automotive User Interfaces and Interactive Vehicular Applications"
   venue_short: "AutoUI 23"
   location: "Ingolstadt, Germany"
   date: "September 18–21, 2023"
@@ -370,7 +369,7 @@
     tag: "HCII '22"
     venue: 'Late-breaking poster. \textit{HCI International 2022 -- Late Breaking Posters}, CCIS'
   type: "Late-Breaking Poster"
-  venue: "24th International Conference on Human-Computer Interaction, HCII 2022"
+  venue: "HCI International 2022 – Late Breaking Posters (Communications in Computer and Information Science)"
   venue_short: "HCII"
   location: "Online"
   date: "June 26–July 1, 2022"
@@ -412,7 +411,7 @@
     tag: "HCII '21"
     venue: '\textit{Social Computing and Social Media: Experience Design and Social Network Analysis (HCII 2021)}, LNCS'
   type: "Full Paper"
-  venue: "Social Computing and Social Media: Experience Design and Social Network Analysis, International Conference on Human-Computer Interaction 2021"
+  venue: "Social Computing and Social Media: Experience Design and Social Network Analysis (Lecture Notes in Computer Science)"
   venue_short: "HCII"
   location: "Virtual"
   date: "July 24–29, 2021"
