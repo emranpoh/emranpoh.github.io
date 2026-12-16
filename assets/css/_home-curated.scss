@@ -36,6 +36,7 @@
 }
 }
 .home-narrow a:not(.gallery-strip-tile)[href^="http"]::after,
+.home-narrow a:not(.gallery-strip-tile)[href^="mailto:"]::after,
 .home-narrow a:not(.gallery-strip-tile)[href$=".pdf"]::after {
   content: "\2060\2197"; /* word joiner + ↗: the arrow never wraps onto its own line */
   content: string.unquote('"\\2060\\2197" / ""'); /* same arrow, not read aloud */

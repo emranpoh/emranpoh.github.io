@@ -24,4 +24,4 @@ bib: |
 description: "In an observational study of expert–novice graphic design tutoring, speech, annotations, and remote control each trade precision for learner agency and sense of control over the shared workspace. Teachers mix modalities adaptively, supporting contiguity principles while motivating precision–agency trade-offs and digital territoriality as design constraints for adaptive software guidance."
 ---
 
-Many concerns from this work were not included in the study. The paper is part of a small cluster of teaching-and-guidance work — see the related papers below.
+Many concerns from this work were not included in the study. The paper is part of a small cluster of teaching-and-guidance work — see the related papers above.

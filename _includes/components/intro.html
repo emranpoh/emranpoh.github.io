@@ -9,7 +9,7 @@
         <div class="intro-header-meta">
           <h1 class="intro-header-name">{{ site.title }}</h1>
           <p class="intro-header-role">CS PhD Candidate</p>
-          <p class="intro-header-contact">emran.poh.2025 [at] smu.edu.sg</p>
+          <p class="intro-header-contact"><a class="js-email" data-u="emran.poh.2025" data-d="smu.edu.sg">emran.poh.2025 [at] smu.edu.sg</a></p>
           {% if include.show_cv %}<p class="intro-header-contact intro-header-cv"><a href="{{ '/assets/pdfs/emran-cv-short.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">cv (pdf)<span class="visually-hidden"> (opens in a new tab)</span></a></p>{% endif %}
           {% if site.data.intro.keywords %}
           <ul class="intro-header-keywords">
@@ -67,7 +67,7 @@
         </div>
         <div class="intro-meta-bottom">
           <div class="intro-email-line">
-            <span class="intro-email">emran.poh.2025 [at] smu.edu.sg</span>
+            <span class="intro-email"><a class="js-email" data-u="emran.poh.2025" data-d="smu.edu.sg">emran.poh.2025 [at] smu.edu.sg</a></span>
           </div>
         </div>
       </div>
@@ -165,3 +165,12 @@
 })();
 </script>
 {% endif %}
+<script>
+  // Email as a clickable link, put together here so the plain address never appears in the HTML for spam bots.
+  // Without JavaScript the "[at]" text stays as it is.
+  document.querySelectorAll('a.js-email').forEach(function (a) {
+    var addr = a.dataset.u + '@' + a.dataset.d;
+    a.href = 'mailto:' + addr;
+    a.textContent = addr;
+  });
+</script>
