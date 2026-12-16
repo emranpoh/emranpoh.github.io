@@ -3,7 +3,7 @@
 
 presentations:
   - id: pres-001
-    title: "Emptiness, Isolation, Death: Parallels from Kojima's Death Stranding for Human Connection"
+    title: "Emptiness, Isolation, Death, Hope: Parallels from Kojima's Death Stranding for Human Connection"
     date: "2024-01-24"
     year: 2024
     event: "Synteraction Lab Seminar"
@@ -20,10 +20,10 @@ presentations:
       - "Talk"
     
   - id: pres-002
-    title: "How to use XR for Physical Assault — A Less-than-Optimistic Commentary of 'The Ethics of Realism in Virtual and Augmented Reality' through Netflix's Black Mirror"
+    title: "How to use Extended Reality for Physical Assault — A Less-than-Optimistic Commentary of 'The Ethics of Realism in Virtual and Augmented Reality' through Netflix's Black Mirror"
     date: "2023-06-23"
     year: 2023
-    event: "Synteraction Lab Seminar"
+    event: "NUS-HCI CHciE (Continuing HCI Education) Presentation"
     type: "seminar"
     location: "NUS"
     country: "Singapore"
@@ -133,14 +133,14 @@ presentations:
       - "Talk"
 
   - id: pres-008
-    title: "Engineering Demo for the Institution of Engineering and Technology"
-    date: "2023-01-01"
+    title: "The Institution of Engineering and Technology (IET) Singapore Talk"
+    date: "2023-04-01"  # CV gives the month only (Apr 23)
     year: 2023
-    event: "IET Showcase"
-    type: "showcase"
+    event: "Singapore Polytechnic Graduate's Guild"
+    type: "talk"
     location: "Singapore"
     country: "Singapore"
-    description: "Demo showcase for the Institution of Engineering and Technology (IET) in Singapore."
+    description: "IET Singapore talk at the Singapore Polytechnic Graduate's Guild."
     link: ""
     image: "iet-engineering-showcase-group-photo.webp"
     institution: "iet"
@@ -148,3 +148,19 @@ presentations:
     tags: ["engineering", "demo", "iet"]
     work-tags:
       - "Project Showcase"
+
+  - id: pres-010
+    title: "'Desire Paths' in AI-Guided Software Learning"
+    date: "2026-04-13"  # CV gives the month only (Apr 26); workshop week April 13–17, 2026
+    year: 2026
+    event: "CHI 2026 Workshop: Human-AI-UI Interactions Across Modalities"
+    type: "workshop"
+    location: "Barcelona, Spain"
+    country: "Spain"
+    description: "Presented the position paper at the CHI 2026 workshop on Human-AI-UI Interactions Across Modalities."
+    link: "/research/desire-paths-in-learning"
+    image: "desire-paths-workshop.webp"
+    institution: "smuhci"
+    tags: ["chi", "workshop", "software-learning", "talk"]
+    work-tags:
+      - "Talk"

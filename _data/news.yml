@@ -206,17 +206,16 @@ news_items:
 
   - id: news-004
     title: "Went to [National Yang Ming Chiao Tung University (NYCU)](/events/hci-visit-nycu-2025/) in Hsinchu, Taiwan for an HCI meetup with friends"
-    date: "2025-08-20"
+    date: "2025-12-01"
     time: "14:00"
     category: "Conference"
     location: "Hsinchu, Taiwan"
     tags: ["nycu", "hci", "meetup", "taiwan"]
     featured: true
     type: "conference"
-    conference: "sciwork Meetup at NYCU"
-    conference_link: "https://sciwork.dev/meetup/2025/0820-nycu"
+    conference: "HCI Research Gathering at NYCU"
     institution: "nycu"
-    summary: "Dropped by National Yang Ming Chiao Tung University (NYCU) in Hsinchu, Taiwan for the sciwork HCI meetup — talks and hanging out with friends."
+    summary: "Dropped by National Yang Ming Chiao Tung University (NYCU) in Hsinchu, Taiwan for an HCI research gathering — talks and hanging out with friends."
     content: |
       Went to National Yang Ming Chiao Tung University (NYCU) in Hsinchu, Taiwan for an HCI meetup with friends. Nice to see the community and catch some talks.
 
@@ -267,7 +266,7 @@ news_items:
 
   - id: news-001
     title: "First time at [CHI, Yokohama 2025](/events/chi-2025/) 🇯🇵"
-    date: "2025-04-20"
+    date: "2025-04-26"
     time: "09:15"
     category: "Conference"
     location: "Yokohama, Japan"
