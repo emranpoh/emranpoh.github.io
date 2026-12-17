@@ -118,8 +118,7 @@ section {
 /* Mobile scrolling fix */
 @include mobile {
   .desktop-wrapper {
-    padding: 32px;
-    padding-bottom: 5rem; /* Extra bottom space so content isn’t covered by fixed mobile nav */
+    padding: 32px; /* same on all sides: the fixed mobile nav that needed 5rem at the bottom is gone */
   }
   
   .main-column {

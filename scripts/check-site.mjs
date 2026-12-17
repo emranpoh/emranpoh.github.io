@@ -4,6 +4,7 @@
 //
 // Checks, per page:
 //   all widths      no sideways scrolling; no JS errors; every <img> loads
+//                   short pages don't scroll (no min-height overflow), no scroll bar on pages that can't scroll
 //   desktop widths  the content column is 48rem (768px) and centred (layout-masonry pages)
 //                   gallery tiles are square
 //   once            internal links and asset references point at files that exist
@@ -89,6 +90,16 @@ for (const url of pages) {
       const out = [];
       const de = document.documentElement;
       if (de.scrollWidth > de.clientWidth + 1) out.push(`scrolls sideways (${de.scrollWidth}px content in ${de.clientWidth}px)`);
+      // A short page must not scroll: if the page is taller than the window only because the wrapper's
+      // min-height pushed it there (not its content), a min-height rule and the header spacer add up wrong.
+      const wrap = document.querySelector('.desktop-wrapper');
+      const redirect = document.querySelector('meta[http-equiv="refresh"]');
+      if (wrap && !redirect && de.scrollHeight > innerHeight + 1) {
+        const min = parseFloat(getComputedStyle(wrap).minHeight) || 0;
+        if (wrap.getBoundingClientRect().height <= min + 1) out.push(`scrolls ${de.scrollHeight - innerHeight}px with nothing to scroll to (wrapper min-height ${Math.round(min)}px)`);
+      }
+      const bar = document.querySelector('.scroll-progress');
+      if (bar && getComputedStyle(bar).display !== 'none' && de.scrollHeight <= innerHeight + 1) out.push('scroll bar shown on a page that does not scroll');
       for (const img of document.images) {
         if (img.complete && img.naturalWidth === 0 && img.getAttribute('src')) out.push(`image does not load: ${img.getAttribute('src')}`);
       }
