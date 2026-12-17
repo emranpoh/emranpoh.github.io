@@ -39,7 +39,7 @@
   background: var(--bg-page);
   color: var(--text-primary);
   font-family: 'Fragment Mono', ui-monospace, monospace;
-  font-size: 0.6875rem;
+  font-size: 13px;
   text-transform: lowercase;
   opacity: 0;
   pointer-events: none;
@@ -61,19 +61,18 @@
   gap: 0.25rem;
   padding: 0.1875rem 0.5rem;
   background: var(--bg-page);
-  color: var(--text-primary);
+  color: var(--text-secondary); /* grey that still passes 4.5:1 (was a 50% fade: 3.95:1) */
   font-family: 'Fragment Mono', ui-monospace, monospace;
-  font-size: 0.625rem;
-  letter-spacing: 0.01em;
-  opacity: 0.5;
-  transition: opacity 0.15s ease;
+  font-size: 13px;
+  letter-spacing: normal;
+  transition: color 0.15s ease;
   pointer-events: none;
 }
 
 @media (hover: hover) {
 .gallery-strip-tile:hover .gallery-strip-count-badge,
 .gallery-strip-tile:focus-visible .gallery-strip-count-badge {
-  opacity: 1;
+  color: var(--text-primary);
 }
 }
 
@@ -170,6 +169,7 @@
 .meta-table-value {
   color: var(--text-primary);
   text-align: left;
+  overflow-wrap: anywhere; /* long links and DOIs wrap instead of pushing the page sideways at 320px */
 }
 
 /* Same link style as the homepage: dark grey, arrow in the same shade, dark on hover */

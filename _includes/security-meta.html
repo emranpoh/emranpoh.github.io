@@ -1,0 +1,17 @@
+{%- comment -%}
+  Security policy as meta tags: GitHub Pages can't send headers, so this is the strongest we can set here.
+  Allow-list = what the site really loads: its own files, pdf.js from cdnjs (gallery PDF viewer),
+  and the analytics service when one is switched on in _config.yml. Add a host here before loading anything new.
+  'unsafe-inline' stays because the layouts use inline scripts and styles.
+{%- endcomment -%}
+{%- assign a_script = "" -%}{%- assign a_connect = "" -%}
+{%- if site.analytics.domain and site.analytics.domain != "" -%}
+  {%- if site.analytics.provider == "goatcounter" -%}
+    {%- capture a_script %} https://gc.zgo.at{% endcapture -%}
+    {%- capture a_connect %} https://{{ site.analytics.domain }}.goatcounter.com{% endcapture -%}
+  {%- else -%}
+    {%- assign a_script = " https://plausible.io" -%}{%- assign a_connect = " https://plausible.io" -%}
+  {%- endif -%}
+{%- endif %}
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com{{ a_script }}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:{{ a_connect }}; font-src 'self'; connect-src 'self'{{ a_connect }}; worker-src 'self' blob: https://cdnjs.cloudflare.com; media-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">

@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  {% include security-meta.html %}
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="google-site-verification" content="_SkyeQz8QnWuiacmJ5NwERPqONMd7w2CJG" />
   <meta name="robots" content="noai, noimageai">
@@ -9,9 +10,11 @@
   <meta name="theme-color" content="#fcfbfa">
   {% include favicon.html %}
   {% seo %}
+  {% include og-default.html %}
   <link rel="preload" href="{{ '/assets/fonts/FragmentMono-Regular-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
   {% include theme-init.html %}
+  {% include components/site-header-style.html %}
   {% include schema-person.html %}
   {% include agent-alternate.html %}
   {% include analytics.html %}
