@@ -265,6 +265,8 @@
   if (header && spacer) {
     var syncSpacerHeight = function () {
       spacer.style.height = header.offsetHeight + 'px';
+      // Shared with the page wrapper so header + page fill the window exactly (no needless scroll)
+      document.documentElement.style.setProperty('--header-h', header.offsetHeight + 'px');
     };
     syncSpacerHeight();
     window.addEventListener('resize', syncSpacerHeight);

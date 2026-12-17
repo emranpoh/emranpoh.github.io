@@ -68,7 +68,7 @@
 
 /* Sticky footer flush to bottom */
 .desktop-wrapper {
-  min-height: 100vh;
+  min-height: calc(100vh - var(--header-h, 0px)); /* the header spacer sits above it */
   display: flex;
   flex-direction: column;
 }
