@@ -526,83 +526,18 @@ a.gallery-strip-tile:hover {
   margin: 0 auto;
 }
 
-.gallery-overlay-pdf {
-  display: none;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  height: 100%;
-  gap: 0.75rem;
-}
 
-.gallery-overlay-pdf-pages {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  flex: 1;
-  min-height: 0;
-  width: 100%;
-}
 
-.gallery-overlay-pdf-canvas {
-  max-width: 100%;
-  max-height: 100%;
-  box-shadow: none;
-  display: none;
-}
 
-.gallery-overlay-pdf-canvas.is-visible {
-  display: block;
-}
 
-.gallery-overlay-pdf-controls {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  flex-shrink: 0;
-}
 
-.gallery-overlay-pdf-nav {
-  width: 1.75rem;
-  height: 1.75rem;
-  border: 1px solid var(--border-color);
-  background: var(--bg-surface);
-  border-radius: 50%;
-  font-size: 1rem;
-  line-height: 1;
-  color: var(--text-secondary);
-  cursor: crosshair;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-}
 
 @media (hover: hover) {
-.gallery-overlay-pdf-nav:hover {
-  background: var(--bg-hover);
-}
 }
 
-.gallery-overlay-pdf-nav:disabled {
-  opacity: 0.35;
-  cursor: default;
-}
 
-.gallery-overlay-pdf-label {
-  font-size: 0.6875rem;
-  color: var(--text-tertiary);
-  font-family: 'Fragment Mono', ui-monospace, monospace;
-  min-width: 3.5rem;
-  text-align: center;
-}
 
 @media (max-width: $bp-tablet-max) {
-  .gallery-overlay-pdf-pages {
-    flex-direction: column;
-  }
 }
 
 .gallery-overlay-image-wrap.no-image {
@@ -617,22 +552,9 @@ a.gallery-strip-tile:hover {
   display: block;
 }
 
-.gallery-overlay-image-wrap.has-pdf {
-  padding: 1.5rem;
-  background: var(--bg-surface);
-}
 
-.gallery-overlay-image-wrap.has-pdf .gallery-overlay-placeholder {
-  display: none;
-}
 
-.gallery-overlay-image-wrap.has-pdf .gallery-overlay-image {
-  display: none;
-}
 
-.gallery-overlay-image-wrap.has-pdf .gallery-overlay-pdf {
-  display: flex;
-}
 
 .gallery-overlay-image-wrap.has-video {
   padding: 0;
@@ -686,10 +608,6 @@ a.gallery-strip-tile:hover {
     max-height: 45vh;
   }
 
-  .gallery-overlay-image-wrap.has-pdf {
-    height: 45vh;
-    padding: 1rem;
-  }
 
   .gallery-overlay-video {
     height: auto;
@@ -873,7 +791,6 @@ a.gallery-strip-tile:hover {
 }
 
 .gallery-overlay-close:focus,
-.gallery-overlay-pdf-nav:focus,
 .gallery-overlay-copy-btn:focus,
 .gallery-overlay-link-btn:focus,
 .gallery-overlay-author:focus {
@@ -881,7 +798,6 @@ a.gallery-strip-tile:hover {
 }
 
 .gallery-overlay-close:focus-visible,
-.gallery-overlay-pdf-nav:focus-visible,
 .gallery-overlay-copy-btn:focus-visible,
 .gallery-overlay-link-btn:focus-visible,
 .gallery-overlay-author:focus-visible {

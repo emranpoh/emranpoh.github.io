@@ -15,13 +15,6 @@
   var captionBadge = document.getElementById('gallery-overlay-caption-badge');
   var dimsRow = document.getElementById('gallery-overlay-dims-row');
   var dimsValue = document.getElementById('gallery-overlay-dims-value');
-  var pdfWrap = document.getElementById('gallery-overlay-pdf');
-  var pdfPages = document.getElementById('gallery-overlay-pdf-pages');
-  var pdfCanvas1 = document.getElementById('gallery-overlay-pdf-canvas-1');
-  var pdfCanvas2 = document.getElementById('gallery-overlay-pdf-canvas-2');
-  var pdfPrevBtn = document.getElementById('gallery-overlay-pdf-prev');
-  var pdfNextBtn = document.getElementById('gallery-overlay-pdf-next');
-  var pdfLabel = document.getElementById('gallery-overlay-pdf-label');
   var title = document.getElementById('gallery-overlay-title');
   var authors = document.getElementById('gallery-overlay-authors');
   var venue = document.getElementById('gallery-overlay-venue');
@@ -117,100 +110,6 @@
     pdf: 'PDF'
   };
 
-  var PDFJS_VERSION = '3.11.174';
-  var pdfjsLoadPromise = null;
-  function loadPdfjs() {
-    if (window.pdfjsLib) return Promise.resolve(window.pdfjsLib);
-    if (pdfjsLoadPromise) return pdfjsLoadPromise;
-    pdfjsLoadPromise = new Promise(function (resolve, reject) {
-      var script = document.createElement('script');
-      script.src = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/' + PDFJS_VERSION + '/pdf.min.js';
-      script.onload = function () {
-        window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/' + PDFJS_VERSION + '/pdf.worker.min.js';
-        resolve(window.pdfjsLib);
-      };
-      script.onerror = reject;
-      document.head.appendChild(script);
-    });
-    return pdfjsLoadPromise;
-  }
-
-  var pdfDoc = null;
-  var pdfCurrentPage = 1;
-  var pdfNumPages = 0;
-
-  function pdfPagesPerView() {
-    return window.matchMedia('(min-width: 641px)').matches ? 2 : 1;
-  }
-
-  function renderPdfPage(canvas, pageNum) {
-    if (!pageNum || pageNum > pdfNumPages) {
-      canvas.classList.remove('is-visible');
-      return Promise.resolve();
-    }
-    return pdfDoc.getPage(pageNum).then(function (page) {
-      var containerHeight = pdfPages.clientHeight || 600;
-      var pagesPerView = pdfPagesPerView();
-      var containerWidth = (pdfPages.clientWidth || 900) / pagesPerView - 8;
-      var baseViewport = page.getViewport({ scale: 1 });
-      var scale = Math.min(containerHeight / baseViewport.height, containerWidth / baseViewport.width);
-      var dpr = window.devicePixelRatio || 1;
-      var viewport = page.getViewport({ scale: scale * dpr });
-      canvas.width = viewport.width;
-      canvas.height = viewport.height;
-      canvas.style.width = (viewport.width / dpr) + 'px';
-      canvas.style.height = (viewport.height / dpr) + 'px';
-      canvas.classList.add('is-visible');
-      var ctx = canvas.getContext('2d');
-      return page.render({ canvasContext: ctx, viewport: viewport }).promise;
-    });
-  }
-
-  function renderPdfSpread() {
-    var pagesPerView = pdfPagesPerView();
-    var second = pagesPerView === 2 ? pdfCurrentPage + 1 : null;
-    pdfCanvas2.classList.remove('is-visible');
-    Promise.all([
-      renderPdfPage(pdfCanvas1, pdfCurrentPage),
-      second ? renderPdfPage(pdfCanvas2, second) : Promise.resolve()
-    ]);
-    var rangeEnd = second && second <= pdfNumPages ? second : pdfCurrentPage;
-    pdfLabel.textContent = pdfCurrentPage === rangeEnd ? (pdfCurrentPage + ' / ' + pdfNumPages) : (pdfCurrentPage + '–' + rangeEnd + ' / ' + pdfNumPages);
-    pdfPrevBtn.disabled = pdfCurrentPage <= 1;
-    pdfNextBtn.disabled = pdfCurrentPage + pagesPerView > pdfNumPages;
-  }
-
-  function pdfStep(delta) {
-    if (!pdfDoc) return;
-    var pagesPerView = pdfPagesPerView();
-    var next = pdfCurrentPage + delta * pagesPerView;
-    pdfCurrentPage = Math.max(1, Math.min(next, pdfNumPages));
-    renderPdfSpread();
-  }
-
-  function openPdf(url) {
-    pdfDoc = null;
-    pdfCurrentPage = 1;
-    pdfNumPages = 0;
-    pdfCanvas1.classList.remove('is-visible');
-    pdfCanvas2.classList.remove('is-visible');
-    pdfLabel.textContent = '';
-    loadPdfjs().then(function (pdfjsLib) {
-      return pdfjsLib.getDocument(url).promise;
-    }).then(function (doc) {
-      pdfDoc = doc;
-      pdfNumPages = doc.numPages;
-      pdfCurrentPage = 1;
-      renderPdfSpread();
-    });
-  }
-
-  pdfPrevBtn.addEventListener('click', function () { pdfStep(-1); });
-  pdfNextBtn.addEventListener('click', function () { pdfStep(1); });
-  window.addEventListener('resize', function () {
-    if (pdfDoc && imageWrap.classList.contains('has-pdf')) renderPdfSpread();
-  });
-
   function closeOverlay() {
     if (!overlay.classList.contains('is-open')) return;
     overlay.classList.remove('is-open');
@@ -231,20 +130,11 @@
     var imgSrc = tile.getAttribute('data-gallery-image');
     var videoSrc = tile.getAttribute('data-gallery-video');
     var tileTitleForAlt = tile.getAttribute('data-gallery-title') || '';
-    var linksRawForImage = tile.getAttribute('data-gallery-links');
-    var linkTagsForImage = [];
-    if (linksRawForImage) {
-      try { linkTagsForImage = JSON.parse(linksRawForImage) || []; } catch (e) { linkTagsForImage = []; }
-    }
-    var pdfLink = null;
-    linkTagsForImage.forEach(function (tag) {
-      if (tag && tag.name === 'pdf' && tag.url) pdfLink = tag.url;
-    });
 
     video.pause();
     video.removeAttribute('src');
     video.load();
-    imageWrap.classList.remove('no-image', 'has-pdf', 'has-video');
+    imageWrap.classList.remove('no-image', 'has-video');
 
     sourceValue.textContent = tile.getAttribute('data-gallery-source') || '';
 
@@ -272,13 +162,6 @@
       image.src = imgSrc;
       // Describe the picture itself when a caption exists, else fall back to the title
       image.alt = tile.getAttribute('data-gallery-image-caption') || tileTitleForAlt;
-    } else if (pdfLink) {
-      image.src = '';
-      typeValue.textContent = 'document';
-      dimsRow.style.display = 'none';
-      imageWrap.classList.add('has-pdf');
-      pdfPages.setAttribute('aria-label', tileTitleForAlt ? ('PDF preview: ' + tileTitleForAlt) : 'PDF preview');
-      openPdf(pdfLink);
     } else {
       image.src = '';
       typeValue.textContent = 'text';
