@@ -3,12 +3,13 @@
 // Exits 1 with a list of problems if any check fails. Run by scripts/check-site.sh.
 //
 // Checks, per page:
-//   all widths      no sideways scrolling; no JS errors; every <img> loads
+//   all widths      no sideways scrolling (incl. 320px, WCAG reflow); no JS errors; every <img> loads
+//   1280            text contrast as drawn, 4.5:1 (3:1 for large text), WCAG 1.4.3
 //                   short pages don't scroll (no min-height overflow), no scroll bar on pages that can't scroll
 //   desktop widths  the content column is 48rem (768px) and centred (layout-masonry pages)
 //                   gallery tiles are square
 //   once            internal links and asset references point at files that exist
-import { chromium } from 'playwright-core';
+import { chromium, webkit, firefox } from 'playwright-core';
 import { createServer } from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
 import { readdirSync, statSync, existsSync } from 'node:fs';
@@ -18,6 +19,7 @@ import { execFileSync } from 'node:child_process';
 const root = resolve(process.argv[2] || '_site');
 const DESKTOP = [1280, 1512, 2560];
 const PHONE = 390;
+const NARROW = 320; // smallest phones and 400% zoom (WCAG 1.4.10 reflow)
 const COLUMN = 768;
 const SKIP = [/^\/googleb[0-9a-f]+\.html$/, /^\/404\.html$/];
 
@@ -64,7 +66,11 @@ let job = null;
 const progress = (...a) => { try { return execFileSync('progress', a, { encoding: 'utf8' }).trim(); } catch { return null; } };
 job = progress('start', 'site checks', String(pages.length));
 
-const browser = await chromium.launch({ channel: 'chrome', headless: true });
+// ENGINE=webkit (Safari's engine) or ENGINE=firefox runs the same checks there; default is installed Chrome.
+const ENGINE = process.env.ENGINE || 'chromium';
+const browser = ENGINE === 'webkit' ? await webkit.launch({ headless: true })
+  : ENGINE === 'firefox' ? await firefox.launch({ headless: true })
+  : await chromium.launch({ channel: 'chrome', headless: true });
 const ctx = await browser.newContext();
 
 for (const url of pages) {
@@ -75,7 +81,11 @@ for (const url of pages) {
   const badRequests = [];
   page.on('response', r => { if (r.status() >= 400 && r.url().startsWith(base)) badRequests.push(r.url().slice(base.length)); });
 
-  for (const w of [...DESKTOP, PHONE]) {
+  // Redirect stubs (meta refresh) have no layout to check. Skip them before opening: in WebKit and
+  // Firefox the refresh to a PDF starts a download and the page never finishes loading.
+  const stub = fileFor(url);
+  const isRedirect = stub && /http-equiv="refresh"/i.test(await readFile(stub, 'utf8'));
+  for (const w of isRedirect ? [] : [...DESKTOP, PHONE, NARROW]) {
     await page.setViewportSize({ width: w, height: 900 });
     const resp = await page.goto(base + url, { waitUntil: 'load' });
     if (!resp || resp.status() >= 400) { add(url, `HTTP ${resp && resp.status()}`); break; }
@@ -102,6 +112,31 @@ for (const url of pages) {
       if (bar && getComputedStyle(bar).display !== 'none' && de.scrollHeight <= innerHeight + 1) out.push('scroll bar shown on a page that does not scroll');
       for (const img of document.images) {
         if (img.complete && img.naturalWidth === 0 && img.getAttribute('src')) out.push(`image does not load: ${img.getAttribute('src')}`);
+      }
+      // Text contrast as drawn (WCAG 1.4.3): own text of each visible element against the
+      // background behind it, with every ancestor's opacity applied. Hidden (opacity 0) text is skipped.
+      if (w === 1280) {
+        document.getAnimations().forEach(an => { try { an.finish(); } catch (e) {} }); // measure the settled page, not the load fade-in
+        const rgb = c => { const m = c.match(/rgba?\(([^)]+)\)/); if (m) { const v = m[1].split(/[ ,/]+/).filter(Boolean).map(Number); return [v[0], v[1], v[2], v[3] ?? 1]; }
+          const n = c.match(/color\(srgb ([^)]+)\)/); if (n) { const v = n[1].split(/[ /]+/).filter(Boolean).map(Number); return [v[0] * 255, v[1] * 255, v[2] * 255, v[3] ?? 1]; } return null; };
+        const lum = ([r, g, b]) => { const f = x => { x /= 255; return x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4; }; return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b); };
+        const behind = e => { const layers = []; for (let n = e; n; n = n.parentElement) { const cs = getComputedStyle(n);
+            if (cs.backgroundImage !== 'none') return null; // text over a picture: can't judge here
+            const c = rgb(cs.backgroundColor); if (c && c[3] > 0) { layers.push(c); if (c[3] >= 1) break; } }
+          let base = [255, 255, 255]; for (const c of layers.reverse()) base = base.map((v, i) => c[i] * c[3] + v * (1 - c[3])); return base; };
+        const seen = new Set();
+        for (const e of document.querySelectorAll('body *')) {
+          if (![...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim())) continue;
+          const r = e.getBoundingClientRect(); if (!r.width || !r.height || e.closest('.visually-hidden, .skip-link')) continue;
+          const cs = getComputedStyle(e); if (cs.visibility === 'hidden') continue;
+          let op = 1; for (let n = e; n; n = n.parentElement) op *= parseFloat(getComputedStyle(n).opacity); if (op === 0) continue;
+          const fg = rgb(cs.color), bg = behind(e); if (!fg || !bg) continue;
+          const a = fg[3] * op, col = fg.slice(0, 3).map((v, i) => v * a + bg[i] * (1 - a));
+          const L1 = lum(col), L2 = lum(bg), ratio = (Math.max(L1, L2) + 0.05) / (Math.min(L1, L2) + 0.05);
+          const px = parseFloat(cs.fontSize), large = px >= 24 || (parseInt(cs.fontWeight) >= 700 && px >= 18.66), need = large ? 3 : 4.5;
+          const key = e.tagName + '.' + e.className;
+          if (ratio < need && !seen.has(key)) { seen.add(key); out.push(`text contrast ${ratio.toFixed(2)}:1, needs ${need}:1 ("${e.textContent.trim().slice(0, 30)}", ${e.tagName.toLowerCase()}.${String(e.className).split(' ')[0]})`); }
+        }
       }
       if (w > 768) {
         const main = document.querySelector('body.layout-masonry .main-column main.content');
@@ -150,4 +185,4 @@ if (unique.length) {
   process.exit(1);
 }
 if (job) progress('done', job, `${pages.length} pages ok`);
-console.log(`Site checks passed: ${pages.length} pages at ${[...DESKTOP, PHONE].join(', ')}px.`);
+console.log(`Site checks passed: ${pages.length} pages at ${[...DESKTOP, PHONE, NARROW].join(', ')}px${ENGINE === 'chromium' ? '' : ' in ' + ENGINE}.`);

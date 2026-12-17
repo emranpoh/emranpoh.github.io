@@ -3,6 +3,8 @@
   Allow-list = what the site really loads: only its own files,
   and the analytics service when one is switched on in _config.yml. Add a host here before loading anything new.
   'unsafe-inline' stays because the layouts use inline scripts and styles.
+  No upgrade-insecure-requests: github.io is HTTPS-only already, and in Safari/WebKit the directive
+  forces https on http://localhost too, so the local preview would load with no CSS or images.
 {%- endcomment -%}
 {%- assign a_script = "" -%}{%- assign a_connect = "" -%}
 {%- if site.analytics.domain and site.analytics.domain != "" -%}
@@ -13,5 +15,5 @@
     {%- assign a_script = " https://plausible.io" -%}{%- assign a_connect = " https://plausible.io" -%}
   {%- endif -%}
 {%- endif %}
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'{{ a_script }}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:{{ a_connect }}; font-src 'self'; connect-src 'self'{{ a_connect }}; worker-src 'self'; media-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'{{ a_script }}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:{{ a_connect }}; font-src 'self'; connect-src 'self'{{ a_connect }}; worker-src 'self'; media-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">

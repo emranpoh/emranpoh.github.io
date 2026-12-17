@@ -171,6 +171,8 @@
   document.querySelectorAll('a.js-email').forEach(function (a) {
     var addr = a.dataset.u + '@' + a.dataset.d;
     a.href = 'mailto:' + addr;
-    a.textContent = addr;
+    // Narrow screens: break after the @, never inside the domain ("smu.edu.s / g")
+    a.textContent = '';
+    a.append(a.dataset.u + '@', document.createElement('wbr'), a.dataset.d);
   });
 </script>
