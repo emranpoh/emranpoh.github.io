@@ -1,4 +1,21 @@
 # Verbatim quotes supporting _data/paper_methods.yml (checked against the source texts on 2026-12-05).
+- paper: cgm-beyond-diabetes
+  source_used: ~/work/projects/book-cgm/overleaf-source (LaTeX source from 19 Nov 2026, before the 3 Dec revision was submitted. Recheck against the camera-ready)
+  evidence:
+    methods[0].data_collected[0]: We analyzed the final corpus containing 12,304 threads.
+    methods[0].data_collected[0] (unit): we treated each thread, including the original post and comments, as the unit of analysis
+    methods[0].data_collected[0] (dates): published between January 2020
+    methods[0].data_collected[1]: We identified people who explicitly self-described as non-diabetic CGM users, resulting in a dataset of 5,744 unique Reddit usernames.
+    methods[0].analysis: The initial codes were consolidated into a codebook comprising 12 themes and 85 codes
+    methods[0].analysis (coders): Using the codebook, two researchers independently coded the remaining dataset
+    methods[0].analysis (screening): We used a staged pipeline combining keyword-based rules, GPT-4o-mini screening, and human review.
+    methods[1].data_collected: For each platform, we collected official product documentation, mobile application interface walkthroughs, and publicly available promotional materials.
+    methods[1].data_collected (n): We identified 9 platforms mentioned in our Reddit dataset
+    methods[1].analysis: Two authors analyzed the collected materials through an iterative affinity diagramming process.
+    methods[2].participants: 'We conducted semi-structured interviews with 5 CGM experts: 2 endocrinologists, 1 family physician (E4), 1 dietitian specializing in prediabetes and gestational diabetes (E2), and 1 sports (E3) dietitian.'
+    methods[2].participants.recruitment: Participants were recruited through mailing lists at local hospitals and snowball sampling
+    methods[2].analysis: We analyzed interview transcripts using inductive thematic analysis.
+    methods[2].analysis (codebook): developing a codebook comprising 6 themes and 52 codes
 - paper: show-it-software-guidance
   source_used: ~/Dropbox/backups/manuscripts/chi26-showit.pdf (camera-ready PDF with ACM rights block, ISBN and DOI. Not checked byte-for-byte against the ACM DL version)
   evidence:

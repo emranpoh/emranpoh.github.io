@@ -7,6 +7,19 @@ settings:
   sort_order: "newest_first"  # Options: newest_first, oldest_first
 
 news_items:
+  - id: news-024
+    title: "book's [cgm paper](/research/cgm-beyond-diabetes/) got accepted at chi 2027!"
+    date: "2026-12-18"
+    category: "Publication"
+    tags: ["chi", "paper", "hci"]
+    featured: true
+    type: "publication"
+    conference: "CHI 2027"
+    institution: "acm"
+    summary: "Our paper on continuous glucose monitoring beyond diabetes, led by Book, was accepted at CHI 2027."
+    content: |
+      Our paper on continuous glucose monitoring beyond diabetes, led by Book, was accepted at CHI 2027.
+
   - id: news-023
     title: "qualifyings are donneee"
     date: "2026-11-19"

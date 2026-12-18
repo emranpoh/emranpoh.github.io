@@ -1,5 +1,41 @@
-- title: "Not Too Early, Not All at Once: Design Tensions in AI-Mediated Self-Disclosure in Online Dating"
+- title: "Making Sense of Continuous Glucose Monitoring Beyond Diabetes: Understanding User Practices, Interface Design, and Clinical Perspectives"
   gallery_order: 5
+  title_short: "Making Sense of Continuous Glucose Monitoring Beyond Diabetes"
+  authors: "Book Sadprasid, Emran Poh, Young-Ho Kim, Khai N. Truong, and Fanny Chevalier"
+  # CV fields, read by ~/work/projects/cv/make-pubs.py
+  cv:
+    id: "C.5"
+    tag: "CHI '27"
+    venue: '\textit{Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI ''27)}'
+    note: "to appear"
+  type: "Full Paper"
+  venue: "Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems"
+  venue_short: "CHI 27 Papers"
+  location: "Pittsburgh, PA, USA"
+  date: "May 10–14, 2027"
+  year: 2027
+  sort_key: "202705"
+  status: "accepted"
+  image: "cgm-beyond-diabetes.webp"
+  image_caption: "Social media landscape of 5,744 Reddit users discussing CGM use beyond diabetes (January 2020–February 2026)"
+  emoji: "📈"
+  url: "/research/cgm-beyond-diabetes"
+  doi: ""
+  tags: []
+  abstract: "Continuous glucose monitors (CGMs), developed to support people with diabetes, are now available over-the-counter for anyone. HCI has studied CGM interfaces for diabetes, but glucose presentation in personal health tracking remains underexplored. We analyzed 12,304 Reddit threads about non-diabetic CGM use to characterize goals, practices, and interpretive challenges, examined how nine platforms present glucose, and discussed these findings with 5 clinical experts. Redditors used CGMs across heterogeneous goals, and commonly relate glucose fluctuations to context (e.g. meals, exercise, sleep, stress, and symptoms). We found consumer platforms still place emphasis around continuous time-series visualizations which might not suit non-diabetics use well as they have no need to surveil their glucose for safety—but rather to understand impact of lifestyle factors and trends. Experts identified benefits of continuous feedback while cautioning against unsupported thresholds, opaque metrics, and representations implying excessive precision. We identify opportunities for context-centred interfaces organized around events, communicate uncertainty, and support self-experimentation."
+  abstract_short: "We study how people without diabetes use continuous glucose monitors, through 12,304 Reddit threads, nine consumer platforms, and interviews with five clinical experts. The findings point to interfaces organized around events and context that communicate uncertainty and support self-experimentation."
+  citation: |
+    Book Sadprasid, Emran Poh, Young-Ho Kim, Khai N. Truong, and Fanny Chevalier. 2027. Making Sense of Continuous Glucose Monitoring Beyond Diabetes: Understanding User Practices, Interface Design, and Clinical Perspectives. In Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI '27), May 10–14, 2027, Pittsburgh, PA, USA. ACM, New York, NY, USA. To appear.
+  work-tags:
+    - "Research"
+    - "Paper"
+  subject-tags:
+    - "personal informatics"
+    - "consumer health"
+  tagline: ""
+
+- title: "Not Too Early, Not All at Once: Design Tensions in AI-Mediated Self-Disclosure in Online Dating"
+  gallery_order: 6
   title_short: "Not Too Early, Not All at Once"
   authors: "Pei-Hua Tsai, Tianyi Zhang, Emran Poh, Anthony Tang, and Yung-Ju Chang"
   # CV fields, read by ~/work/projects/cv/make-pubs.py
@@ -41,7 +77,7 @@
   tagline: ""
 
 - title: "'Grandpa, Can You Speak Nicer?': Envisioned Chatbot Roles and Design Tensions in Intergenerational Communication Conflicts"
-  gallery_order: 6
+  gallery_order: 7
   title_short: "Grandpa, Can You Speak Nicer?"
   authors: "Tianyi Zhang, Emran Poh, Yueyue Hou, Yi-Chieh Lee, Renwen Zhang, Jiannan Li, and Anthony Tang"
   # CV fields, read by ~/work/projects/cv/make-pubs.py
@@ -279,7 +315,7 @@
   tagline: ""
 
 - title: "IntVRsection: Virtual Reality Environment for Evaluating Signalized and Unsignalized Intersection Scenarios"
-  gallery_order: 8
+  gallery_order: 9
   title_short: "IntVRsection"
   authors: "Jeannie Lee, Adriel Yeo, Benjamin Kwok, Zi Feng Wong, Emran Poh, and Raymond Chan"
   # CV fields, read by ~/work/projects/cv/make-pubs.py
@@ -321,7 +357,7 @@
   tagline: ""
 
 - title: "Mixed Reality for Engineering Design Review Using Finite Element Analysis"
-  gallery_order: 7
+  gallery_order: 8
   title_short: "Mixed Reality for Design Review"
   authors: "Emran Poh, Kyrin Liong, and Jeannie Lee"
   # CV fields, read by ~/work/projects/cv/make-pubs.py

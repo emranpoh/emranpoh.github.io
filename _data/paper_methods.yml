@@ -1,5 +1,33 @@
 # Research methods and related-work areas for each paper, taken from the papers themselves.
 # Every value is backed by a verbatim quote in tools/paper-methods-evidence.yml. Values the paper does not state are left out.
+- paper: cgm-beyond-diabetes
+  title: 'Making Sense of Continuous Glucose Monitoring Beyond Diabetes: Understanding User Practices, Interface Design, and Clinical Perspectives'
+  paper_kind: null
+  methods_source: authors' manuscript
+  methods:
+  - study: Reddit data analysis
+    data_collected:
+    - 12,304 Reddit threads (original post and comments), posts published between January 2020 and February 2026
+    - 5,744 unique Reddit usernames of self-described non-diabetic CGM users
+    analysis: open coding, codebook development (12 themes and 85 codes) and full dataset coding by two researchers; screening combined keyword-based rules, GPT-4o-mini screening and human review
+  - study: analysis of consumer CGM platforms
+    data_collected:
+    - official product documentation, mobile application interface walkthroughs and publicly available promotional materials for 9 platforms
+    analysis: iterative affinity diagramming by two authors
+  - study: interviews with CGM experts
+    design: semi-structured interviews
+    participants:
+      n: 5
+      who: 2 endocrinologists, 1 family physician, 1 dietitian specializing in prediabetes and gestational diabetes, and 1 sports dietitian
+      recruitment: mailing lists at local hospitals and snowball sampling
+    data_collected:
+    - interview transcripts
+    analysis: inductive thematic analysis (codebook of 6 themes and 52 codes)
+  related_work_areas:
+  - CGMs and Their Use in Diabetes
+  - CGMs and Their Use beyond Diabetes
+  - How People Make Sense of Personal Health Data
+  - Using Social Media to Understand Societal Discourse
 - paper: not-too-early-ai-mediated-self-disclosure
   title: 'Not Too Early, Not All at Once: Design Tensions in AI-Mediated Self-Disclosure in Online Dating'
   paper_kind: empirical study
