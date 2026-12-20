@@ -26,3 +26,6 @@ teaching:
 others:
   - "I'm Chinese-Malay, from Singapore 🇸🇬. I enjoy building and occasionally crashing interplanetary rockets in Kerbal Space Program 🚀 and creating unnecessarily complicated factory designs in Factorio 🔧"
 
+# Last line of the bio. js-email turns the [at] text into a mail link in the browser (see intro.html)
+contact:
+  - 'If you wanna get in touch, ping me! at <a class="js-email" data-u="emran.poh.2025" data-d="smu.edu.sg">emran.poh.2025 [at] smu.edu.sg</a>'

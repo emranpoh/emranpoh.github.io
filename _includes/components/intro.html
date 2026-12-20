@@ -36,7 +36,8 @@
             <div class="intro-subsection-item">
               <div class="intro-subsection-item-content">{{ intro_para_items | join: ' ' | markdownify }}</div>
             </div>
-            {% for item in site.data.intro.others %}
+            {% assign intro_closing_items = site.data.intro.others | concat: site.data.intro.contact %}
+            {% for item in intro_closing_items %}
             <div class="intro-subsection-item">
               <div class="intro-subsection-item-content">{{ item | markdownify }}</div>
             </div>
