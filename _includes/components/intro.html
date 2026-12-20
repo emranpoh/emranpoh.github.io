@@ -3,8 +3,8 @@
     {% if include.research_page and site.data.intro.research %}
     <header class="intro-header">
       <div class="intro-header-left">
-        <div class="intro-header-photo" aria-hidden="true">
-          <img src="{{ '/assets/images/projects/me.webp' | relative_url }}" alt="" class="intro-header-photo-img" width="545" height="545">
+        <div class="intro-header-photo">
+          <img src="{{ '/assets/images/projects/me.webp' | relative_url }}" alt="Emran Poh smiling, in clear-framed glasses and a light blue striped shirt over a white T-shirt" class="intro-header-photo-img" width="545" height="545">
         </div>
         <div class="intro-header-meta">
           <h1 class="intro-header-name">{{ site.title }}</h1>
@@ -36,6 +36,11 @@
             <div class="intro-subsection-item">
               <div class="intro-subsection-item-content">{{ intro_para_items | join: ' ' | markdownify }}</div>
             </div>
+            {% for item in site.data.intro.others %}
+            <div class="intro-subsection-item">
+              <div class="intro-subsection-item-content">{{ item | markdownify }}</div>
+            </div>
+            {% endfor %}
           </div>
           {% endif %}
         </div>

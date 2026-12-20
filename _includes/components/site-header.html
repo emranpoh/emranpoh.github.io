@@ -19,6 +19,11 @@
         <a href="https://scholar.google.com/citations?user={{ site.scholar_id }}" target="_blank" rel="noopener noreferrer" class="site-icon-link" aria-label="Google Scholar">
           {% include icon.html name="scholar" %}
         </a>
+        {% if site.github_username %}
+        <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="me noopener noreferrer" class="site-icon-link" aria-label="GitHub">
+          {% include icon.html name="github" %}
+        </a>
+        {% endif %}
         {% if site.orcid_id %}
         <a href="https://orcid.org/{{ site.orcid_id }}" target="_blank" rel="me noopener noreferrer" class="site-icon-link" aria-label="ORCID">
           {% include icon.html name="orcid" %}

@@ -34,6 +34,11 @@ Generated from the site's data files on: {{ site.time | date: "%Y-%m-%d" }}
 {% for p in site.data.intro.teaching %}{{ p | remove: "**" }}
 
 {% endfor %}
+## Personal
+
+{% for p in site.data.intro.others %}{{ p }}
+
+{% endfor %}
 ## Publications
 
 Status labels: "published" means in print, usually with a DOI. "accepted" means accepted but not yet in print. "presented" means presented at a non-archival workshop.
