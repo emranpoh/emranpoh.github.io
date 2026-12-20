@@ -12,9 +12,10 @@ A structured version of this site for AI agents is at {{ site.public_url }}{{ '/
 
 ## Key pages
 
+- [Agent version (Markdown)]({{ site.public_url }}{{ '/agents.md' | relative_url }}) — full profile and publications list, with abstracts, status and citations
+- [Agent version (web page)]({{ site.public_url }}{{ '/agents/' | relative_url }}) — the same text as a web page
 - [Homepage]({{ site.public_url }}{{ '/' | relative_url }}) — profile, selected papers, and recent updates
 - [All work]({{ site.public_url }}{{ '/work/' | relative_url }}) — every paper, event, project, talk and course
-- [Agent version]({{ site.public_url }}{{ '/agents/' | relative_url }}) — full profile and publications list, with abstracts, status and citations
 - [Publications as BibTeX]({{ site.public_url }}{{ '/publications.bib' | relative_url }}) — every paper, with DOIs where they exist
 - [ORCID](https://orcid.org/{{ site.orcid_id }})
 - [Google Scholar](https://scholar.google.com/citations?user={{ site.scholar_id }})
