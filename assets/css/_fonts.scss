@@ -1,4 +1,30 @@
 // Self-hosted variable fonts (woff2 only)
+// Albert Sans 1.300 (SIL Open Font License 1.1, Andreas Rasmussen, github.com/usted/Albert-Sans), self-hosted.
+// Latin and Latin-ext subset, weights 400 and 600 (the weights the site uses) plus 400 italic.
+@font-face {
+  font-family: 'Albert Sans';
+  src: url('../fonts/AlbertSans-Regular.woff2') format('woff2');
+  font-weight: 100 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Albert Sans';
+  src: url('../fonts/AlbertSans-SemiBold.woff2') format('woff2');
+  font-weight: 600 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Albert Sans';
+  src: url('../fonts/AlbertSans-Italic.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
 @font-face {
   font-family: 'Satoshi';
   src: url('../fonts/Satoshi-Variable.woff2') format('woff2');

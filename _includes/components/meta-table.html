@@ -44,7 +44,7 @@
   {% if include.link_url and include.link_url != '' %}
   <div class="meta-table-row">
     <dt class="meta-table-label">{{ include.link_label | default: "link" }}</dt>
-    <dd class="meta-table-value"><a href="{{ include.link_url }}" class="meta-table-link" target="_blank" rel="noopener noreferrer">visit ↗</a></dd>
+    <dd class="meta-table-value"><a href="{{ include.link_url }}" class="meta-table-link" target="_blank" rel="noopener noreferrer">{{ include.link_text | default: "visit ↗" }}</a></dd>
   </div>
   {% endif %}
 {% endcapture %}

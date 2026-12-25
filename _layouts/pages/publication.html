@@ -60,12 +60,18 @@ layout: masonry
     {% capture pub_doi_href %}https://doi.org/{{ pub_doi_value }}{% endcapture %}
   {% endif %}
 
+  {% assign story_slug = current_url_norm | split: '/' | last %}
+  {% assign story = site.data.paper_stories[story_slug] %}
+  {% assign pub_copy_url = nil %}
+  {% if story %}{% assign pub_copy = matched_pub.tags | where: 'name', 'repository' | first %}{% assign pub_copy_url = story.copy.url | default: pub_copy.url %}{% assign pub_copy_text = story.copy.text | default: "smu repository" %}{% endif %}
+  {% if story %}<p class="paper-finding">{{ story.finding }}</p>{% endif %}
   <div class="detail-meta-row">
-    {% include components/meta-table.html authors=pub_authors venue=pub_venue_line year=pub_year status=pub_status acceptance=pub_acceptance_compact acceptance_title=pub_acceptance_tip doi_value=pub_doi_value doi_url=pub_doi_href %}
-    {% if pub_abstract and pub_abstract != '' %}
+    {% include components/meta-table.html link_label="free copy" link_text=pub_copy_text link_url=pub_copy_url authors=pub_authors venue=pub_venue_line year=pub_year status=pub_status acceptance=pub_acceptance_compact acceptance_title=pub_acceptance_tip doi_value=pub_doi_value doi_url=pub_doi_href %}
+    {% if pub_abstract and pub_abstract != '' and story == nil %}
     <p class="detail-meta-text">{{ pub_abstract }}</p>
     {% endif %}
   </div>
+  {% if story %}{% include components/paper-story.html story=story abstract=pub_abstract citation=matched_pub.citation %}{% endif %}
 
   {% assign pub_author_list = pub_authors | replace: ', and ', ', ' | replace: ' and ', ', ' | split: ', ' %}
   <script type="application/ld+json">

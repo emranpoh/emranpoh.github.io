@@ -61,7 +61,10 @@ Methods and related-work areas are taken from each paper's own text. Anything a 
 {% endif %}{% if pub.url %}{% assign pub_url_slash = pub.url | append: '/' | replace: '//', '/' %}- Page on this site: {{ site.public_url }}{{ pub_url_slash }}
 {% endif %}{% for tag in pub.tags %}{% if tag.name == 'pdf' and tag.url %}{% assign pdf_abs = tag.url %}{% unless tag.url contains 'http' %}{% assign pdf_abs = site.public_url | append: tag.url %}{% endunless %}- PDF: {{ pdf_abs }}
 {% endif %}{% endfor %}{% if pub.subject-tags and pub.subject-tags.size > 0 %}- Topics: {{ pub.subject-tags | join: ", " }}
-{% endif %}{% assign pub_slug = pub.url | split: "/" | last %}{% assign pm = site.data.paper_methods | where: "paper", pub_slug | first %}{% if pm %}{% if pm.paper_kind %}- Paper kind: {{ pm.paper_kind }}
+{% endif %}{% assign pub_slug = pub.url | split: "/" | last %}{% assign pm = site.data.paper_methods | where: "paper", pub_slug | first %}{% assign ps = site.data.paper_stories[pub_slug] %}{% if ps %}- Main finding: {{ ps.finding }}
+{% for f in ps.findings %}  - {% if f.heading %}{{ f.heading }}: {% endif %}{{ f.text }}
+{% endfor %}- What should change: {{ ps.change }}
+{% endif %}{% if pm %}{% if pm.paper_kind %}- Paper kind: {{ pm.paper_kind }}
 {% endif %}{% if pm.related_work_areas.size > 0 %}- Related work areas: {{ pm.related_work_areas | join: "; " }}
 {% endif %}- Method details taken from: {{ pm.methods_source }}
 {% for m in pm.methods %}- Study {{ forloop.index }}: {{ m.study }}{% if m.design %}

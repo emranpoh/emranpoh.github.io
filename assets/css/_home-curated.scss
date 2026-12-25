@@ -12,7 +12,7 @@
 /* Agent link, above the intro */
 .home-narrow p.home-agent-link {
   margin: 0 0 1rem;
-  font-family: 'Fragment Mono', ui-monospace, monospace;
+  font-family: 'Albert Sans', system-ui, sans-serif;
   font-size: 0.8125rem;
 }
 /* Fainter than other links (faintest shade that passes WCAG AA); still darkens on hover */
@@ -125,7 +125,7 @@
   margin-bottom: 0;
 }
 .curated-strip-links {
-  font-family: 'Fragment Mono', ui-monospace, monospace;
+  font-family: 'Albert Sans', system-ui, sans-serif;
   font-size: 0.8125rem;
   color: var(--text-tertiary);
 }

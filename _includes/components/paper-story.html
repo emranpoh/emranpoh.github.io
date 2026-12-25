@@ -1,0 +1,32 @@
+{% comment %} Plain-language story of a paper (from _data/paper_stories.yml), then the abstract and citation folded away.
+   Params: story, abstract, citation {% endcomment %}
+<div class="paper-story">
+  <section>
+    <h2 class="type-section">{{ include.story.study_label | default: "how we studied it" }}</h2>
+    <p>{{ include.story.study }}</p>
+  </section>
+  <section>
+    <h2 class="type-section">{{ include.story.findings_label | default: "what we found" }}</h2>
+    {% for f in include.story.findings %}
+    <div class="paper-story-finding">
+      {% if f.heading %}<h3>{{ f.heading }}</h3>{% endif %}
+      <p>{{ f.text }}</p>
+      {% if f.quote %}<p class="paper-story-quote">“{{ f.quote }}” {{ f.who }}</p>{% endif %}
+    </div>
+    {% endfor %}
+  </section>
+  <section>
+    <h2 class="type-section">{{ include.story.change_label | default: "what should change" }}</h2>
+    <p>{{ include.story.change }}</p>
+  </section>
+  {% if include.story.role %}
+  <section>
+    <h2 class="type-section">my part</h2>
+    <p>{{ include.story.role }}</p>
+  </section>
+  {% endif %}
+  <div>
+    {% if include.abstract and include.abstract != '' %}<details><summary>abstract</summary><p>{{ include.abstract }}</p></details>{% endif %}
+    {% if include.citation and include.citation != '' %}<details><summary>how to cite</summary><p>{{ include.citation | strip }}</p></details>{% endif %}
+  </div>
+</div>

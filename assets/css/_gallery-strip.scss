@@ -38,7 +38,7 @@
   padding: 0.1875rem 0.5rem;
   background: var(--bg-page);
   color: var(--text-primary);
-  font-family: 'Fragment Mono', ui-monospace, monospace;
+  font-family: 'Albert Sans', system-ui, sans-serif;
   font-size: 13px;
   text-transform: lowercase;
   opacity: 0;
@@ -62,7 +62,7 @@
   padding: 0.1875rem 0.5rem;
   background: var(--bg-page);
   color: var(--text-secondary); /* grey that still passes 4.5:1 (was a 50% fade: 3.95:1) */
-  font-family: 'Fragment Mono', ui-monospace, monospace;
+  font-family: 'Albert Sans', system-ui, sans-serif;
   font-size: 13px;
   letter-spacing: normal;
   transition: color 0.15s ease;
@@ -89,7 +89,7 @@
   align-items: baseline;
   column-gap: 0.4em;
   row-gap: 0.15em;
-  font-family: 'Fragment Mono', ui-monospace, monospace;
+  font-family: 'Albert Sans', system-ui, sans-serif;
   font-size: 0.8125rem; /* quiet grey trail, like the homepage labels */
   font-weight: 400;
   text-transform: lowercase;
@@ -152,7 +152,7 @@
   align-items: baseline;
   gap: 1rem;
   padding: 0.2rem 0; /* no divider lines between rows */
-  font-family: 'Fragment Mono', ui-monospace, monospace;
+  font-family: 'Albert Sans', system-ui, sans-serif;
   font-size: 0.8125rem;
 }
 
@@ -580,7 +580,7 @@ a.gallery-strip-tile:hover {
   overflow-y: auto;
   padding: 2.5rem;
   box-sizing: border-box;
-  font-family: 'Fragment Mono', ui-monospace, monospace;
+  font-family: 'Albert Sans', system-ui, sans-serif;
 }
 
 @media (max-width: $bp-tablet-max) {
@@ -778,7 +778,7 @@ a.gallery-strip-tile:hover {
 }
 
 .gallery-overlay-body .gallery-overlay-citation {
-  font-family: 'Fragment Mono', ui-monospace, monospace;
+  font-family: 'Albert Sans', system-ui, sans-serif;
   font-size: 0.5625rem;
   color: var(--text-secondary);
   line-height: 1.5;

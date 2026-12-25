@@ -1,0 +1,104 @@
+# Plain-language story for a paper page: the finding, the study, what was found, what should change.
+# First-authored papers only (Emran, 20 Dec 2026). Keyed by the last part of the paper's url.
+# Used by _layouts/pages/publication.html and _includes/agent-view.md.
+# Optional: study_label, findings_label, change_label (section headings), copy (free copy link),
+# role (the user's own words only, leave it out until they have written it).
+# Show It: worded from Emran's own CHI 2026 talk notes (chi-pres-final.pptx). Match that voice for the others.
+show-it-software-guidance:
+  finding: "Human teachers know how to switch between talking, drawing, and showing how to do something. But would an AI know when to switch? We looked at how human teachers do it, and the short answer is that it depends on the task and what the student needs. More precise help is not always better help."
+  study: "We ran an observational study with 10 teacher-student pairs. Each teacher taught their student two Figma lessons over Zoom, using speech, annotations, and remote control. We kept it to those three because they map onto what an on-screen AI assistant could plausibly do. In the end we had about 12.4 hours of screen and audio recordings, and we interviewed the teachers and students too."
+  findings:
+    - text: "Speech was the foundation, and every teacher used it throughout. Teachers added annotations to show where to work, and remote control to demonstrate exactly how to do it, or to step in and fix a mistake."
+    - text: "More precise instruction does not mean better learning, and it comes at a cost to the student’s agency. If the teacher says “click the rectangle button”, the student has to find it themselves. It’s effortful, but they learn through practice. With remote control, the student observes without getting that practice."
+    - text: "Teachers were already figuring out how to adjust to the student, like how stuck or fluent they looked in the moment. There was also a kind of digital territory, which shapes when taking over feels appropriate on someone else’s computer."
+      quote: "I shouldn’t have stepped in... I would rather annotate."
+      who: "one of the teachers"
+  change: "An AI tutor has to consider more than how precise its help is. It also has to consider how much agency the student keeps, what state the student is in, and whose screen it is."
+when-not-to-help:
+  finding: "Good teachers often hold back on purpose. AI tutors should be designed to do the same."
+  study_label: "what it draws on"
+  study: "This is a position paper. It builds on our study of 10 pairs, where experienced Figma users taught novices by talking, drawing on the screen or taking control of it."
+  findings_label: "the argument"
+  findings:
+    - heading: "Holding back is a skill"
+      text: "Teachers avoided the most precise kinds of help when it would get in the way of learning. I read that as good teaching, not inefficiency."
+      quote: "If I control too much, the student don’t get the experience."
+      who: "teacher, pair 2"
+    - heading: "The student’s screen is their space"
+      text: "Drawing on it felt acceptable. Taking control of it felt like stepping into someone else’s space."
+    - heading: "Finishing isn’t the same as learning"
+      text: "AI tutors are often judged on whether people finish a task, how fast, and how satisfied they are. A better test is how well people do later, without the tutor."
+  change: "AI tutors should know when to wait, let some effort stay with the learner, and ask before taking over the screen."
+desire-paths-in-learning:
+  finding: "When learners leave the planned steps, it can tell you something about what they need. AI tutors should read it before correcting it."
+  study_label: "what it draws on"
+  study: "This is a position paper. It takes the idea of desire paths, the trails people wear into the grass when the pavement doesn’t go where they need. It applies that to our study of 10 pairs teaching and learning Figma."
+  findings_label: "four ways learners leave the path"
+  findings:
+    - heading: "Skipping ahead"
+      text: "They may already know this step. Check what they understand before going back over it."
+    - heading: "Asking for the answer"
+      text: "They may be overloaded, frustrated, or learn better by watching. Try showing it another way."
+    - heading: "Wandering off"
+      text: "They may be curious, or working out how the software fits together. Don’t pull them back straight away."
+    - heading: "Stopping or going back"
+      text: "They may be about to get it. Give them time."
+  change: "An AI tutor should work out the route with the learner, not enforce one. How well it can tell these four apart, and which responses work, still needs testing."
+artefact-awareness-workspaces:
+  finding: "When two people work together from different places, some objects are real for one person and virtual for the other. We set out what each person needs to know about those objects to stay in step."
+  study_label: "what we did"
+  study: "We built early prototypes, sketched ways to show what is happening to an object, and turned what we learned into a framework. This is early work, and the paper plans a study to test it."
+  findings_label: "the ideas"
+  findings:
+    - heading: "Follow the object, not only the person"
+      text: "Most earlier work helps you see what your partner is doing. We focus on the things you are both working with."
+    - heading: "Past, present and future"
+      text: "The framework asks where an object is and what state it is in, where it has been, and where someone wants it to go."
+    - heading: "Ghosts, arrows and trails"
+      text: "A ghost copy shows that an object has moved on the other side. An arrow shows how it has turned. A trail shows the path it took."
+  change: "Tools for working together across real and virtual spaces should show what has happened to shared objects, and what people intend to do with them."
+mr-fea-design-review:
+  finding: "Reviewing an engineering design in mixed reality felt intuitive and absorbing, but it was more physically demanding than using a desktop."
+  study: "We built an app that lets engineers see a whole assembly, and how its parts behave under stress, in the room with them. In a small pilot, people did a design review either in mixed reality or on a desktop computer."
+  findings:
+    - heading: "More absorbing"
+      text: "The pilot suggests that people were more absorbed in the review in mixed reality, with a stronger sense of flow."
+    - heading: "More tiring"
+      text: "It also asked more of them physically than the desktop did."
+  change: "Mixed reality shows promise for design reviews. Tools built for it need to ask less of the body."
+mr-assembly-planning:
+  finding: "Engineers could plan how a 4-tonne machine fits together using virtual parts in a real room. They saw it as useful for large parts, but not yet accurate enough for delicate moves."
+  copy:
+    text: "arxiv"
+    url: "https://arxiv.org/abs/2209.01252"
+  study: "We built a HoloLens 2 app from features that design engineers asked for. Seven people new to both mixed reality and engineering used it to put together a 13-part vehicle lifter, and so did three senior design engineers."
+  findings:
+    - heading: "Enjoyable, but hard to pick up"
+      text: "First-time users enjoyed it and felt in control, but found it challenging to understand. It scored 56 out of 100 for usability."
+    - heading: "Good for the big picture"
+      text: "The engineers saw it as a way to check how large parts fit together without building a physical prototype."
+    - heading: "Pinching isn’t precise"
+      text: "Pointing and pinching felt natural, but wasn’t accurate enough for complex moves."
+  change: "Tools like this need more guidance for first-time users, and details engineers rely on, such as how much gap is allowed between parts."
+mr-load-application-fea:
+  finding: "For applying force to a virtual 3D model by hand, simple gestures worked better than a more complex one."
+  study: "We built three hand gestures for a HoloLens app that shows how a part behaves under stress: point and apply, point and hold, and point and drag. Ten final-year students, with little or no experience of mixed reality or this kind of analysis, tried all three."
+  findings:
+    - heading: "The two simple gestures were close"
+      text: "Point and hold scored highest for usability, at 67.8 out of 100. Point and apply was just behind at 67.5."
+    - heading: "Dragging was the hardest"
+      text: "Point and drag scored 50.3 and felt like the most work."
+    - heading: "No clear rise in sickness"
+      text: "Simulator sickness scores were similar across the three gestures."
+  change: "Engineering tools in mixed reality should start with gestures people can pick up quickly. This was a small pilot with students, so it needs testing with engineers."
+designing-with-holograms:
+  finding: "Three senior engineers tried a life-size hologram of a 4-tonne machine, and saw it as a safer and cheaper first step than building a physical mock-up."
+  study: "We built a HoloLens 2 app for moving, scaling and fitting together virtual parts. Three senior design engineers used it for 15 minutes on a large bomb loader, then told us how it might help their work."
+  findings:
+    - heading: "A safer, cheaper mock-up"
+      text: "Engineers could try out a large design without the danger and cost of building it first."
+    - heading: "Clashes show up early"
+      text: "Parts turn red when they collide, so problems with the fit can be seen before anything is made."
+    - heading: "You can walk inside it"
+      text: "Stepping into the hologram helped with placing wiring and small parts in spots that are normally hard to reach."
+  change: "The engineers wanted a more intuitive interface, and more accuracy when picking up and moving parts."

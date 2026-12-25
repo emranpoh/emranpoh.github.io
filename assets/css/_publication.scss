@@ -96,3 +96,66 @@
     font-size: 0.75rem;
   }
 }
+
+/* Plain-language story on a paper page (components/paper-story.html) */
+.publication-detail .paper-finding {
+  margin: 2rem 0 0;
+  color: var(--text-primary);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.paper-story {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.publication-detail .paper-story h2 {
+  margin: 0 0 0.75rem;
+  color: var(--text-tertiary);
+  font-size: 0.8125rem;
+  font-weight: 400;
+  -webkit-text-stroke: 0;
+  line-height: 1.6;
+}
+
+.paper-story h3 {
+  margin: 0 0 0.25rem;
+  color: var(--text-primary);
+  font-size: 0.8125rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.publication-detail .paper-story p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+
+.paper-story-finding + .paper-story-finding {
+  margin-top: 1.25rem;
+}
+
+.publication-detail .paper-story .paper-story-quote {
+  margin-top: 0.25rem;
+  font-style: italic;
+}
+
+.paper-story details + details {
+  margin-top: 0.5rem;
+}
+
+.paper-story summary {
+  min-height: 1.5rem;
+  color: var(--text-primary);
+  font-size: 0.8125rem;
+  cursor: pointer;
+}
+
+.paper-story details p {
+  padding: 0.5rem 0 1rem;
+}
