@@ -15,20 +15,20 @@
   font-family: 'Albert Sans', system-ui, sans-serif;
   font-size: 0.8125rem;
 }
-/* Top row: agent link, plus email and cv on phones (they leave the name block there) */
-.home-narrow .home-top-row { display: block; margin: 0 0 1rem; }
+/* Top row: agent link, email and cv, above the photo at every width */
+.home-narrow .home-top-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+  margin: 0 0 1rem;
+}
 .home-narrow .home-top-row p.home-agent-link { margin: 0; }
-.home-narrow .home-top-contact { display: none; margin: 0; font-size: 0.8125rem; }
+.home-narrow .home-top-contact { display: contents; margin: 0; }
+.home-narrow .intro-header-meta .intro-header-contact { display: none; }
 @media (max-width: 640px) {
-  .home-narrow .home-top-row {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 0.25rem 1rem;
-  }
-  .home-narrow .home-top-contact { display: contents; }
+  /* on phones cv goes before the email so the first line fits */
   .home-narrow .home-top-contact a:first-child { order: 3; }
-  .home-narrow .intro-header-meta .intro-header-contact { display: none; }
 }
 /* Fainter than other links (faintest shade that passes WCAG AA); still darkens on hover */
 .home-narrow p.home-agent-link a {

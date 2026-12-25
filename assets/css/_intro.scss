@@ -146,6 +146,7 @@
     gap: 0.25rem;
 
     li {
+      margin: 0; // drop the global list-item margin so the gap above is the only spacing
       font-size: 0.8125rem; // same size and spacing as the name, role and contact lines
       line-height: $leading-normal;
       color: var(--text-secondary); // same colour as the name, role and contact lines
@@ -202,6 +203,23 @@
     .intro-header-right {
       flex-direction: column;
       gap: 1.5rem;
+    }
+
+    // Elbow arrow in the indent, pointing into the first line (elbow-arrow.svg).
+    .intro-research-lead .intro-subsection-item:first-child {
+      position: relative;
+
+      &::after {
+        content: "";
+        position: absolute;
+        left: 0.3em;
+        top: 0.12em;
+        width: 1.05em;
+        height: 1.05em;
+        background: var(--text-tertiary);
+        -webkit-mask: url('../images/elbow-arrow.svg') center / contain no-repeat;
+        mask: url('../images/elbow-arrow.svg') center / contain no-repeat;
+      }
     }
 
     .intro-header-highlights {
@@ -310,8 +328,31 @@
   gap: 1rem;
 
   .intro-current-above {
-    margin-top: 1.5rem;
+    margin-top: 0;
   }
+}
+
+// Desktop: the same spot in the indent gets a straight arrow (the text is beside the photo, not under it)
+@media (min-width: #{$bp-tablet-max + 1}) {
+  .intro-section .intro-research-lead .intro-subsection-item:first-child {
+    position: relative;
+
+    &::after {
+      content: "\2192";
+      position: absolute;
+      left: 0.2em;
+      top: 0;
+      color: var(--text-tertiary);
+    }
+  }
+}
+
+// Numbered phrases in the research line: real subscripts, a little larger than the Unicode glyphs
+.intro-section sub {
+  font-size: 0.75em;
+  line-height: 0;
+  vertical-align: sub;
+  margin-left: 0.05em;
 }
 
 // Intro content below image + first block (e.g. "I'm currently pursuing")

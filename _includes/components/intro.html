@@ -26,7 +26,7 @@
           <div class="intro-subsection intro-research-lead">
             {% for item in site.data.intro.research %}
             <div class="intro-subsection-item">
-              <div class="intro-subsection-item-content">{{ item | markdownify }}</div>
+              <div class="intro-subsection-item-content">{{ item | replace: '₁', '<sub>1</sub>' | replace: '₂', '<sub>2</sub>' | replace: '₃', '<sub>3</sub>' | markdownify }}</div>
             </div>
             {% endfor %}
           </div>
@@ -106,7 +106,7 @@
     <div class="intro-research-subsection">
       {% for item in site.data.intro.research %}
         <div class="intro-research-item">
-          <span class="intro-research-item-content">{{ item | markdownify }}</span>
+          <span class="intro-research-item-content">{{ item | replace: '₁', '<sub>1</sub>' | replace: '₂', '<sub>2</sub>' | replace: '₃', '<sub>3</sub>' | markdownify }}</span>
         </div>
       {% endfor %}
     </div>
