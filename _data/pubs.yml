@@ -5,8 +5,9 @@
   # CV fields, read by ~/work/projects/cv/make-pubs.py
   cv:
     id: "C.5"
+    bare: true
     tag: "CHI '27"
-    venue: '\textit{Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI ''27)}'
+    venue: '\textit{ACM CHI}'
     note: "to appear"
   type: "Full Paper"
   venue: "Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems"
@@ -41,8 +42,9 @@
   # CV fields, read by ~/work/projects/cv/make-pubs.py
   cv:
     id: "C.3"
+    bare: true
     tag: "DIS '26"
-    venue: '\textit{Proceedings of the 2026 ACM Designing Interactive Systems Conference (DIS ''26)}'
+    venue: '\textit{ACM DIS}'
   type: "Full Paper"
   venue: "Proceedings of the 2026 Designing Interactive Systems Conference"
   venue_short: "DIS 26 Papers"
@@ -83,8 +85,9 @@
   # CV fields, read by ~/work/projects/cv/make-pubs.py
   cv:
     id: "C.4"
+    bare: true
     tag: "DIS '26"
-    venue: '\textit{Proceedings of the 2026 ACM Designing Interactive Systems Conference (DIS ''26)}'
+    venue: '\textit{ACM DIS}'
   type: "Full Paper"
   venue: "Proceedings of the 2026 Designing Interactive Systems Conference"
   venue_short: "DIS 26 Papers"
@@ -122,8 +125,9 @@
   # CV fields, read by ~/work/projects/cv/make-pubs.py
   cv:
     id: "C.2"
+    bare: true
     tag: "CHI '26"
-    venue: '\textit{Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems (CHI ''26)}'
+    venue: '\textit{ACM CHI}'
   type: "Full Paper"
   venue: "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems"
   venue_short: "CHI 26 Papers"
@@ -178,9 +182,10 @@
   # CV fields, read by ~/work/projects/cv/make-pubs.py
   cv:
     id: "W.3"
+    noyear: true
     note: "not peer-reviewed"
     tag: "CHI '26 W"
-    venue: '\textit{CHI 2026 Workshop: Understanding and Engaging Critical Resistance to AI in Education}, Barcelona, Spain'
+    venue: '\textit{CHI Workshop on Critical Resistance to AI in Education}'
   type: "Workshop Paper"
   venue: "CHI 2026 Workshop: Understanding and Engaging Critical Resistance to AI in Education"
   venue_short: "CHI 26 Workshops"
@@ -225,9 +230,10 @@
   # CV fields, read by ~/work/projects/cv/make-pubs.py
   cv:
     id: "W.2"
+    noyear: true
     note: "not peer-reviewed"
     tag: "CHI '26 W"
-    venue: '\textit{CHI 2026 Workshop: Human-AI-UI Interactions Across Modalities}, Barcelona, Spain'
+    venue: '\textit{CHI Workshop on Human-AI-UI Interactions Across Modalities}'
   type: "Position Paper"
   venue: "CHI 2026 Workshop: Human-AI-UI Interactions Across Modalities"
   venue_short: "CHI 26 Workshops"
@@ -271,8 +277,9 @@
   # CV fields, read by ~/work/projects/cv/make-pubs.py
   cv:
     id: "W.1"
+    noyear: true
     tag: "ISMAR '23 W"
-    venue: '\textit{2023 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)}, 1st Joint Workshop on Cross Reality, Sydney, Australia'
+    venue: '\textit{Workshop on Cross Reality}'
   type: "Position Paper"
   venue: "2023 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)"
   venue_short: "ISMAR-Adjunct 23"
@@ -321,8 +328,9 @@
   # CV fields, read by ~/work/projects/cv/make-pubs.py
   cv:
     id: "D.4"
+    bare: true
     tag: "AutoUI '23"
-    venue: 'Demo. \textit{Adjunct Proceedings of the 15th International Conference on Automotive User Interfaces and Interactive Vehicular Applications (AutomotiveUI ''23 Adjunct)}, Ingolstadt, Germany'
+    venue: 'Demo. \textit{AutomotiveUI Adjunct}'
   type: "Demonstration"
   venue: "Adjunct Proceedings of the 15th International Conference on Automotive User Interfaces and Interactive Vehicular Applications"
   venue_short: "AutoUI 23"
@@ -363,8 +371,9 @@
   # CV fields, read by ~/work/projects/cv/make-pubs.py
   cv:
     id: "D.3"
+    bare: true
     tag: "ISMAR '22"
-    venue: 'Poster. \textit{2022 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)}, Singapore'
+    venue: 'Poster. \textit{IEEE ISMAR-Adjunct}'
   type: "Poster"
   venue: "2022 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)"
   venue_short: "ISMAR-Adjunct 22"
@@ -403,7 +412,8 @@
   cv:
     id: "D.2"
     tag: "HCII '22"
-    venue: 'Late-breaking poster. \textit{HCI International 2022 -- Late Breaking Posters}, CCIS'
+    venue: 'Late-breaking poster. \textit{HCI International (HCII)}, CCIS'
+    bare: true
   type: "Late-Breaking Poster"
   venue: "HCI International 2022 – Late Breaking Posters (Communications in Computer and Information Science)"
   venue_short: "HCII"
@@ -444,8 +454,9 @@
   # CV fields, read by ~/work/projects/cv/make-pubs.py
   cv:
     id: "C.1"
+    bare: true
     tag: "HCII '21"
-    venue: '\textit{Social Computing and Social Media: Experience Design and Social Network Analysis (HCII 2021)}, LNCS'
+    venue: '\textit{HCI International (HCII)}, LNCS'
   type: "Full Paper"
   venue: "Social Computing and Social Media: Experience Design and Social Network Analysis (Lecture Notes in Computer Science)"
   venue_short: "HCII"
@@ -487,9 +498,10 @@
   # CV fields, read by ~/work/projects/cv/make-pubs.py
   cv:
     id: "D.1"
+    bare: true
     note: "not peer-reviewed"
     tag: "NewRIIS '21"
-    venue: '\textit{NewRIIS Research Conference (NewRIIS 2021)}'
+    venue: '\textit{NewRIIS Research Conference}'
     date: "August 2021"
   venue: "NewRIIS Research Conference (NewRIIS 2021)"
   venue_short: "NewRIIS"
