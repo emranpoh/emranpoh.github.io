@@ -13,7 +13,10 @@ selected_papers:
 ---
 
 <div class="home-narrow">
+<div class="home-top-row">
 <p class="home-agent-link"><a href="{{ '/agents/' | relative_url }}">view as an agent</a></p>
+<p class="home-top-contact"><a class="js-email" data-u="emran.poh.2025" data-d="smu.edu.sg">emran.poh.2025 [at] smu.edu.sg</a><a href="{{ '/assets/pdfs/emran-cv-short.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">cv (pdf)<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+</div>
 {% include components/intro.html research_page=true highlights_limit=3 highlights_compact=true show_cv=true %}
 
 {% include components/selected-papers.html urls=page.selected_papers %}

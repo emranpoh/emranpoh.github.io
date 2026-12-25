@@ -212,8 +212,8 @@
   @media (max-width: 640px) {
     // grows with the screen, up to about the height of the lines beside it
     .intro-header-photo {
-      width: clamp(6rem, 28vw, 10rem);
-      height: clamp(6rem, 28vw, 10rem);
+      width: clamp(8rem, 42vw, 13rem);
+      height: clamp(8rem, 42vw, 13rem);
     }
 
     // tighter crop on small screens: zoom in on the face
@@ -400,16 +400,6 @@
 // One-line research direction: indented to set it apart
 .intro-section .intro-research-lead .intro-subsection-item:first-child {
   padding-left: 1.5em;
-}
-
-// Background paragraph: first line indented
-.intro-section .intro-current-above .intro-subsection-item {
-  text-indent: 1.5em;
-
-  // the link arrows are inline-block and would inherit the indent
-  a::after {
-    text-indent: 0;
-  }
 }
 
 // Key phrases in the intro: darker text, not bold, to match the no-bold style
