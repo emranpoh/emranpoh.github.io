@@ -16,7 +16,7 @@ bib: |
   @inproceedings{poh2026showit,
     title        = {'Show It, Don't Just Say It': The Complementary Effects of Instruction Multimodality for Software Guidance},
     author       = {Emran Poh and Yueyue Hou and Tianyi Zhang and Jiannan Li},
-    booktitle    = {Proceedings of the 2026 ACM Conference on Human Factors in Computing Systems},
+    booktitle    = {Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems},
     year         = {2026},
     publisher    = {ACM},
     address      = {New York, NY, USA}

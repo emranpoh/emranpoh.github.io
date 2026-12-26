@@ -65,19 +65,23 @@ Methods and related-work areas are taken from each paper's own text. Anything a 
 {% for f in ps.findings %}  - {% if f.heading %}{{ f.heading }}: {% endif %}{{ f.text }}
 {% endfor %}- What should change: {{ ps.change }}
 {% endif %}{% if pm %}{% if pm.paper_kind %}- Paper kind: {{ pm.paper_kind }}
-{% endif %}{% if pm.related_work_areas.size > 0 %}- Related work areas: {{ pm.related_work_areas | join: "; " }}
+{% endif %}{% if pm.related_work_areas.size > 0 %}- Related work areas:{% for x in pm.related_work_areas %}
+  - {{ x }}{% endfor %}
 {% endif %}- Method details taken from: {{ pm.methods_source }}
 {% for m in pm.methods %}- Study {{ forloop.index }}: {{ m.study }}{% if m.design %}
-  - Design: {{ m.design }}{% endif %}{% if m.participants %}
-  - Participants: {% if m.participants.n %}N={{ m.participants.n }}{% if m.participants.who %}, {% endif %}{% endif %}{{ m.participants.who }}{% if m.participants.recruitment %}
+  - Design: {{ m.design | replace: "; ", ", " }}{% endif %}{% if m.participants %}
+  - Participants: {% if m.participants.n %}N={{ m.participants.n }}{% if m.participants.who %}, {% endif %}{% endif %}{{ m.participants.who | replace: "; ", ", " }}{% if m.participants.recruitment %}
   - Recruitment: {{ m.participants.recruitment }}{% endif %}{% endif %}{% if m.setting %}
   - Setting: {{ m.setting }}{% endif %}{% if m.system_or_apparatus %}
-  - System: {{ m.system_or_apparatus }}{% endif %}{% if m.tasks_or_conditions %}
-  - Tasks or conditions: {{ m.tasks_or_conditions | join: "; " }}{% endif %}{% if m.data_collected %}
-  - Data collected: {{ m.data_collected | join: "; " }}{% endif %}{% if m.measures %}
-  - Measures: {{ m.measures | join: "; " }}{% endif %}{% if m.analysis %}
-  - Analysis: {{ m.analysis }}{% endif %}{% if m.session_length_and_compensation %}
-  - Sessions: {{ m.session_length_and_compensation }}{% endif %}{% if m.builds_on %}
+  - System: {{ m.system_or_apparatus | replace: "; ", ", " }}{% endif %}{% if m.tasks_or_conditions %}
+  - Tasks or conditions:{% for x in m.tasks_or_conditions %}
+    - {{ x }}{% endfor %}{% endif %}{% if m.data_collected %}
+  - Data collected:{% for x in m.data_collected %}
+    - {{ x }}{% endfor %}{% endif %}{% if m.measures %}
+  - Measures:{% for x in m.measures %}
+    - {{ x }}{% endfor %}{% endif %}{% if m.analysis %}
+  - Analysis: {{ m.analysis | replace: "; ", ", " }}{% endif %}{% if m.session_length_and_compensation %}
+  - Sessions: {{ m.session_length_and_compensation | replace: "; ", ", " }}{% endif %}{% if m.builds_on %}
   - Builds on: {{ m.builds_on }}{% endif %}
 {% endfor %}{% endif %}
 {% if pub.abstract and pub.abstract != "" %}Abstract: {{ pub.abstract | strip_newlines }}
@@ -87,7 +91,7 @@ Methods and related-work areas are taken from each paper's own text. Anything a 
 {% endif %}{% endfor %}
 ## Talks
 
-{% assign agent_talks = site.data.presentations.presentations | sort_desc: "date" %}{% for t in agent_talks %}- {{ t.date }}: {{ t.title }}. {{ t.event }}{% if t.location and t.location != "" %}, {{ t.location }}{% endif %}
+{% assign agent_talks = site.data.presentations.presentations | where_exp: "x", "x.hidden != true" | sort_desc: "date" %}{% for t in agent_talks %}- {{ t.date }}: {{ t.title }}. {{ t.event }}{% if t.location and t.location != "" %}, {{ t.location }}{% endif %}
 {% endfor %}
 ## Projects
 

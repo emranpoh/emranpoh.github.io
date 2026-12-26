@@ -247,7 +247,7 @@ a.gallery-strip-tile:hover {
 }
 
 .gallery-strip-empty-title {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   font-weight: 400;
   color: var(--text-secondary); /* tertiary fails contrast on the grey tile */
   text-transform: lowercase;
@@ -260,7 +260,7 @@ a.gallery-strip-tile:hover {
 
 .gallery-strip-empty-detail {
   margin-top: 0.5rem;
-  font-size: 0.6875rem;
+  font-size: 0.8125rem;
   color: var(--text-secondary);
   text-transform: lowercase;
   line-height: 1.4;
@@ -273,7 +273,7 @@ a.gallery-strip-tile:hover {
 .gallery-strip-caption {
   display: -webkit-box;
   padding: 0.5rem 0.625rem 0;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   font-weight: 400;
   color: var(--text-secondary);
   text-transform: lowercase;
@@ -286,7 +286,7 @@ a.gallery-strip-tile:hover {
 
 .gallery-strip-venue {
   padding: 0.1875rem 0.625rem 0.5rem;
-  font-size: 0.6875rem;
+  font-size: 0.8125rem;
   color: var(--text-tertiary);
 }
 
@@ -394,6 +394,7 @@ a.gallery-strip-tile:hover {
 }
 
 .gallery-overlay-close {
+  font-family: inherit;
   position: absolute;
   top: 0.75rem;
   right: 0.75rem;
@@ -433,6 +434,7 @@ a.gallery-strip-tile:hover {
 }
 
 .gallery-overlay-series-nav {
+  font-family: inherit;
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
@@ -494,7 +496,7 @@ a.gallery-strip-tile:hover {
 
 .gallery-overlay-caption-badge {
   flex-shrink: 0;
-  font-size: 0.5625rem;
+  font-size: 0.8125rem;
   font-weight: 400;
   letter-spacing: normal;
   color: var(--text-tertiary);
@@ -514,7 +516,7 @@ a.gallery-strip-tile:hover {
 
 .gallery-overlay-placeholder {
   display: none;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--text-tertiary);
 }
 
@@ -661,7 +663,7 @@ a.gallery-strip-tile:hover {
   justify-content: center;
   background: var(--border-color);
   color: var(--text-secondary);
-  font-size: 0.5625rem;
+  font-size: 0.8125rem;
   font-weight: 400;
   flex-shrink: 0;
 }
@@ -712,7 +714,7 @@ a.gallery-strip-tile:hover {
 .gallery-overlay-link-btn {
   display: inline-flex;
   align-items: center;
-  font-size: 0.5625rem;
+  font-size: 0.8125rem;
   text-transform: lowercase;
   letter-spacing: normal;
   color: var(--text-secondary);
@@ -750,14 +752,15 @@ a.gallery-strip-tile:hover {
 }
 
 .gallery-overlay-citation-label {
-  font-size: 0.5625rem;
+  font-size: 0.8125rem;
   text-transform: lowercase;
   letter-spacing: normal;
   color: var(--text-tertiary);
 }
 
 .gallery-overlay-copy-btn {
-  font-size: 0.5625rem;
+  font-family: inherit;
+  font-size: 0.8125rem;
   text-transform: lowercase;
   letter-spacing: normal;
   color: var(--text-secondary);
@@ -779,7 +782,7 @@ a.gallery-strip-tile:hover {
 
 .gallery-overlay-body .gallery-overlay-citation {
   font-family: 'Albert Sans', system-ui, sans-serif;
-  font-size: 0.5625rem;
+  font-size: 0.8125rem;
   color: var(--text-secondary);
   line-height: 1.5;
   margin: 0;

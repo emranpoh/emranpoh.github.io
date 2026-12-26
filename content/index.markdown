@@ -1,10 +1,10 @@
 ---
 layout: masonry
 title: Emran Poh
-tab_title: "emran poh"
+tab_title: "Emran Poh"
 permalink: /
 id: landing
-description: "Emran Poh, CS PhD candidate at SMU-HCI, studies how people work together when AI agents join the work: who decides, whose preferences count, and who answers."
+description: "Emran Poh, CS PhD candidate at SMU-HCI, studies how people work together when AI agents act on their behalf: who decides, whose preferences count, and who answers."
 selected_papers:
   - /research/show-it-software-guidance
   - /research/when-not-to-help

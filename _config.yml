@@ -3,7 +3,7 @@ title: Emran Poh
 email: emran.poh.2025@smu.edu.sg
 work_email: emran.poh.2025@smu.edu.sg
 description: >-
-  CS PhD @ SMU-HCI — how people work together when AI agents join the work
+  CS PhD candidate at SMU-HCI, studying how people work together when AI agents act on their behalf
 baseurl: ""
 url: "https://emranpoh.github.io"
 # Agent-facing files (agents.md, /agents/, llms.txt) always use this, even in local preview
@@ -21,8 +21,6 @@ show_profile_photo: false
 # Social Media
 github_username: emranpoh
 linkedin_username: emranpoh
-instagram_username: emranpoh_
-telegram_username: ehhhhmmmm
 scholar_id: wYcrORkAAAAJ
 orcid_id: 0000-0003-4721-1916
 # twitter_username: jekyllrb
@@ -48,6 +46,7 @@ plugins:
 # Our partials are in assets/css/, so we add it to the load path
 sass:
   style: compressed
+  sourcemap: never
   quiet_deps: true
   sass_dir: assets/css
   silence_deprecations:

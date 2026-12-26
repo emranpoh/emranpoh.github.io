@@ -64,7 +64,7 @@ presentations:
     
   - id: pres-005
     hidden: true
-    title: "Practice Talk: 'Show It, Don't Just Say It' (CHI '26)"
+    title: "Practice Talk: 'Show It, Don't Just Say It' (CHI 2026)"
     date: "2026-03-31"
     year: 2026
     event: "Pre-CHI Practice Talk"
@@ -82,7 +82,7 @@ presentations:
 
   - id: pres-006
     hidden: true
-    title: "\"Show It, Don't Just Say It\" (CHI '26)"
+    title: "\"Show It, Don't Just Say It\" (CHI 2026)"
     date: "2026-06-18"
     year: 2026
     event: "SG HCI Meetup 2026 & HRI Workshop 2026"

@@ -36,3 +36,6 @@ tools/photo-annotator/
 
 # Site check build folder (scripts/check-site.sh)
 .site-check/
+
+# Local evidence quotes from unpublished manuscripts. Never publish.
+tools/paper-methods-evidence.yml

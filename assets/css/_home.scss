@@ -218,12 +218,12 @@
 // Publication and presentation titles: smaller font, only show on hover
 .work-grid-item[data-type="pub"] .work-title-overlay,
 .work-grid-item[data-type="presentation"] .work-title-overlay {
-  font-size: 0.75rem !important;
+  font-size: 0.8125rem !important;
   opacity: 0;
   transition: opacity 0.2s ease;
   
   @include mobile {
-    font-size: 0.75rem !important;
+    font-size: 0.8125rem !important;
   }
 }
 
@@ -238,7 +238,7 @@
   position: absolute;
   bottom: 0.75rem;
   right: 0.75rem;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   font-weight: 400;
   font-style: italic;
   color: var(--bg-page);
@@ -249,7 +249,7 @@
   @include mobile {
     bottom: 0.5rem;
     right: 0.5rem;
-    font-size: 0.6875rem;
+    font-size: 0.8125rem;
   }
 }
 
@@ -270,7 +270,7 @@
   position: absolute;
   bottom: 0.75rem;
   right: 0.75rem;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   font-weight: 400;
   font-style: italic;
   color: var(--bg-page);
@@ -281,7 +281,7 @@
   @include mobile {
     bottom: 0.5rem;
     right: 0.5rem;
-    font-size: 0.6875rem;
+    font-size: 0.8125rem;
   }
 }
 
@@ -308,7 +308,7 @@
     
     p {
       color: var(--text-tertiary); // quiet: smaller than body text, faintest shade that still passes WCAG AA
-      font-size: 0.6875rem;
+      font-size: 0.8125rem;
     }
   }
 
@@ -341,7 +341,7 @@
     
     p {
       color: var(--text-tertiary); // quiet: smaller than body text, faintest shade that still passes WCAG AA
-      font-size: 0.6875rem;
+      font-size: 0.8125rem;
     }
   }
 

@@ -98,50 +98,6 @@
   -ms-user-select: none;
 }
 
-.tag {
-  display: inline-flex;
-  align-items: center;
-  padding: 4px 8px;
-  font-size: 12px;
-  border-radius: 4px;
-  background-color: var(--bg-hover);
-  color: var(--text-secondary);
-  transition: background-color 0.2s;
-
-  @media (hover: hover) {
-  &:hover {
-    background-color: var(--border-color-strong);
-  }
-  }
-
-  &[data-tag="repo"] {
-    background-color: #e8f5e9;
-    color: #2e7d32;
-  }
-
-  &[data-tag="pdf"] {
-    background-color: #ffebee;
-    color: #c62828;
-  }
-
-  &[data-tag="demo"] {
-    background-color: #e3f2fd;
-    color: #1565c0;
-  }
-
-  &[data-tag="video"] {
-    background-color: #f3e5f5;
-    color: #7b1fa2;
-  }
-}
-
-@include mobile {
-  .tag {
-    font-size: 10px;
-  }
-
-}
-
 /* Icons */
 .icon {
   display: inline-block;

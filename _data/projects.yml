@@ -72,7 +72,7 @@
   emoji: "🔔"
   label: "COURSEWORK"
   university: "NUS"
-  description: "CS4249 Phenomena and Theories of Human-Computer Interaction. Comparative study examining different notification design patterns and their impact on user attention and behavior. With Yash Gajaria, Ng Yu Zhong, Jasper Mai, Hyeyeon Yun"
+  description: "CS4249 Phenomena and Theories of Human-Computer Interaction. Comparative study examining different notification design patterns and their impact on user attention and behaviour. With Yash Gajaria, Ng Yu Zhong, Jasper Mai, Hyeyeon Yun"
   url: "/projects/notifications-reimagined"
   work-tags:
     - "dev"
@@ -129,7 +129,7 @@
   start-year: 2023
   end-year: 2023
   role: "Graduate Teaching Assistant"
-  description: "Graduate Teaching Assistant providing personalized guidance for 30+ students on their VR-based educational game projects. Led teams to win prizes at the 22nd SoC Term Project Showcase (STePS)"
+  description: "Graduate Teaching Assistant providing personalised guidance for 30+ students on their VR-based educational game projects. Led teams to win prizes at the 22nd SoC Term Project Showcase (STePS)"
   url: "/projects/cs4240-vr-ar"
   modal-link-url: "https://nusmods.com/courses/CS4240/interaction-design-for-virtual-and-augmented-reality"
   modal-link-label: "CS4240 Interaction Design for Virtual and Augmented Reality"
@@ -139,7 +139,7 @@
 - title: "Professional Certificate in User Interface and Interaction Design (November 2023)"
   slug: "professional-certificate-ui-interaction-design-nov-2023"
   title_short: "UI & Interaction Design Cert (Nov 2023)"
-  subtitle: "Graduate Teaching Assistant, with Zhao Shengdong"
+  subtitle: "Graduate Teaching Assistant, with Shengdong Zhao"
   label: "NUS"
   image: "prof-cert-ui-interaction-design-group-nov2023.webp"
   images:
@@ -150,7 +150,7 @@
   start-year: 2023
   end-year: 2023
   role: "Graduate Teaching Assistant"
-  description: "Assisted and conducted a six-day professional certification course in user interface and interaction design to a group of 20 industry professionals, under Zhao Shengdong."
+  description: "Assisted and conducted a six-day professional certification course in user interface and interaction design to a group of 20 industry professionals, under Shengdong Zhao."
   url: "/projects/professional-certificate-ui-interaction-design-nov-2023"
   work-tags:
     - "Teaching"
@@ -158,7 +158,7 @@
 - title: "Professional Certificate in User Interface and Interaction Design (May 2023)"
   slug: "professional-certificate-ui-interaction-design-may-2023"
   title_short: "UI & Interaction Design Cert (May 2023)"
-  subtitle: "Graduate Teaching Assistant, with Zhao Shengdong"
+  subtitle: "Graduate Teaching Assistant, with Shengdong Zhao"
   label: "NUS"
   image: "prof-cert-ui-interaction-design-group-may2023-a.webp"
   images:
@@ -171,20 +171,20 @@
   start-year: 2023
   end-year: 2023
   role: "Graduate Teaching Assistant"
-  description: "Assisted and conducted a six-day professional certification course in user interface and interaction design to a group of 20 industry professionals, under Zhao Shengdong."
+  description: "Assisted and conducted a six-day professional certification course in user interface and interaction design to a group of 20 industry professionals, under Shengdong Zhao."
   url: "/projects/professional-certificate-ui-interaction-design-may-2023"
   work-tags:
     - "Teaching"
 
 - title: "CS3240 Interaction Design"
   hidden: true
-  subtitle: "Graduate Teaching Assistant, with Zhao Shengdong"
+  subtitle: "Graduate Teaching Assistant, with Shengdong Zhao"
   label: "NUS"
   year: 2023
   start-year: 2023
   end-year: 2023
   role: "Graduate Teaching Assistant"
-  description: "Assisted with tutorials and project supervision for the undergraduate interaction design course, under Zhao Shengdong."
+  description: "Assisted with tutorials and project supervision for the undergraduate interaction design course, under Shengdong Zhao."
   tags:
     - name: "web"
       type: "web"

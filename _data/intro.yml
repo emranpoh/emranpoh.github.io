@@ -1,26 +1,25 @@
 paragraphs:
   - "**CS PhD Candidate**"
-  - "I'm currently a Ph.D. candidate in Computer Science at Singapore Management University, working on human-agent interactions with [Jiannan Li](https://jchrisli.github.io/) as part of the [SMU-HCI](https://smuhci.com/) community. I completed my Master of Computing at National University of Singapore working with [Shengdong Zhao](https://shengdongzhao.com/) and [Tony Tang](https://hcitang.github.io/), and my BSc (Hons) in Computing Science from University of Glasgow under Jeannie Lee's supervision."
 
 university: "Singapore Management University"
 
 keywords:
-  - "Human–AI Collaboration"
+  - "Human-AI Collaboration"
   - "Computer-Supported Cooperative Work"
   - "AI Agents"
 
 # Intro split: current, past
 current:
-  - "I'm a Ph.D. candidate in Computer Science at Singapore Management University's [SMU-HCI](https://smuhci.com/), advised by [Jiannan Li](https://jchrisli.github.io/)."
+  - "I'm a PhD candidate in Computer Science at Singapore Management University's [SMU-HCI](https://smuhci.com/), advised by [Jiannan Li](https://jchrisli.github.io/)."
 
 past:
-  - "I hold an MComp from NUS ([Synteraction Lab](https://www.synteraction.org/)), advised by [Shengdong Zhao](https://shengdongzhao.com/) and [Tony Tang](https://hcitang.github.io/), and a BSc (Hons) in Computing Science from University of Glasgow, under [Jeannie Lee](https://www.singaporetech.edu.sg/directory/faculty/jeannie-lee)."
+  - "I hold a Master of Computing from NUS ([Synteraction Lab](https://www.synteraction.org/)), advised by [Shengdong Zhao](https://shengdongzhao.com/) and [Anthony Tang](https://hcitang.github.io/), and a BSc (Hons) in Computing Science from University of Glasgow, under [Jeannie Lee](https://www.singaporetech.edu.sg/directory/faculty/jeannie-lee)."
 
 research:
   - "I study how people work together when AI agents act on their behalf, and how this changes how colleagues **understand**₁, **learn from**₂, and **answer for**₃ each other's work."
 
 teaching:
-  - "I **teach** interaction design and programming courses, and enjoy sharing knowledge with students and professionals. I am particularly interested in AI Tutor design to enhance learning experiences through intelligent human-agent collaboration."
+  - "I **teach** interaction design and programming courses, and enjoy sharing knowledge with students and professionals."
 
 others:
   - "I am Singaporean 🇸🇬! I enjoy building and occasionally crashing interplanetary rockets in Kerbal Space Program 🚀 and creating unnecessarily complicated factory designs in Factorio 🔧"

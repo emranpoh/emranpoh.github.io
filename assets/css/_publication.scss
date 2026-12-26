@@ -6,7 +6,7 @@
 
 .publication-detail pre,
 .publication-detail pre code {
-  font-size: 0.8rem;
+  font-size: 0.8125rem;
   line-height: 1.4;
   white-space: pre-wrap;
   word-break: break-word;
@@ -93,7 +93,7 @@
 
   .publication-detail pre {
     padding: 0.5rem 0.75rem;
-    font-size: 0.75rem;
+    font-size: 0.8125rem;
   }
 }
 
@@ -145,13 +145,17 @@
   font-style: italic;
 }
 
+.paper-story summary::marker {
+  color: var(--text-secondary);
+}
+
 .paper-story details + details {
   margin-top: 0.5rem;
 }
 
 .paper-story summary {
   min-height: 1.5rem;
-  color: var(--text-primary);
+  color: var(--text-secondary);
   font-size: 0.8125rem;
   cursor: pointer;
 }

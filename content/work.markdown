@@ -1,7 +1,7 @@
 ---
 layout: masonry
 title: "All work"
-tab_title: "emran poh: all work"
+tab_title: "work | Emran Poh"
 permalink: /work/
 id: work
 description: "Everything by Emran Poh: papers, events, projects, talks and teaching."

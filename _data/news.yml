@@ -44,12 +44,12 @@ news_items:
     conference: "SG HCI Meetup 2026 & HRI Workshop 2026"
     conference_link: "https://smuhci.com/blog/blog/sg-hci-meetup-2026-hri-workshop-2026"
     institution: "smu"
-    summary: "Presented our CHI '26 paper at the combined SG HCI Meetup & HRI Workshop 2026, hosted at SMU."
+    summary: "Presented our CHI 2026 paper at the combined SG HCI Meetup & HRI Workshop 2026, hosted at SMU."
     content: |
       Presented "Show it, Don't Just Say It" at the SG HCI Meetup 2026, combined this year with the HRI Workshop 2026. Good turnout and good to catch up with the local HCI/HRI crowd again.
 
   - id: news-020
-    title: "went to an [apple workshop](/events/apple-hig-swiftui-2026/) at the apple dev center during dis26"
+    title: "went to an [apple workshop](/events/apple-hig-swiftui-2026/) at the apple dev center during dis 2026"
     date: "2026-06-16"
     time: "10:15"
     category: "Workshop"
@@ -147,7 +147,7 @@ news_items:
     institution: "nus"
     summary: "On the organising team for the student-focused NUS-Google Workshop 2.0 at NUS (Jan 25, 2026)."
     content: |
-      Helped run Future CS Education Workshop 2.0 — a one-day workshop at NUS (with Google and NUS support) where we centered student voices on how AI is changing CS education.
+      Helped run Future CS Education Workshop 2.0 — a one-day workshop at NUS (with Google and NUS support) where we centred student voices on how AI is changing CS education.
 
   - id: news-005
     title: "Our paper 'Show it, Don't Just Say It' got accepted to CHI 2026 🇪🇸 🎉"
@@ -213,9 +213,9 @@ news_items:
     featured: true
     type: "education"
     institution: "smu"
-    summary: "Got awarded the Presidential Doctoral Fellowship at SMU — still pretty stoked about it."
+    summary: "Got awarded the Presidential Doctoral Fellowship at SMU, starting 1 August 2026. Still pretty stoked about it."
     content: |
-      Got awarded the Presidential Doctoral Fellowship at SMU. Still pretty stoked about it.
+      Got awarded the Presidential Doctoral Fellowship at SMU, starting 1 August 2026 (the awards ceremony was on 21 August). Still pretty stoked about it.
 
   - id: news-004
     title: "Went to [National Yang Ming Chiao Tung University (NYCU)](/events/hci-visit-nycu-2025/) in Hsinchu, Taiwan for an HCI meetup with friends"
@@ -273,9 +273,9 @@ news_items:
     type: "education"
     institution: "smu"
     link: "https://www.linkedin.com/posts/emranpoh_excited-to-share-that-ill-be-starting-activity-7307219143819214848-ANHC?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbmkKQB4nh6DS1TgnvUQUXD3ibMufiETSo"
-    summary: "Accepted into the PhD program at SMU SCIS with a full scholarship — joining Aug 2025, working with Li Jiannan on human-agent interaction."
+    summary: "Accepted into the PhD program at SMU SCIS with a full scholarship — joining Aug 2025, working with Jiannan Li on human-agent interaction."
     content: |
-      Got in — I'll be starting my PhD in Computer Science at SMU (SCIS) in August 2025 with a full scholarship, working with Li Jiannan. Really looking forward to diving deeper into human-agent interaction and the stuff I care about.
+      Got in — I'll be starting my PhD in Computer Science at SMU (SCIS) in August 2025 with a full scholarship, working with Jiannan Li. Really looking forward to diving deeper into human-agent interaction and the stuff I care about.
 
   - id: news-001
     title: "First time at [CHI, Yokohama 2025](/events/chi-2025/) 🇯🇵"

@@ -20,7 +20,6 @@
   --border-color: #dcd9d1;
   --border-color-strong: #c9c5bb;
   --link-color: #3d46c2;
-  --shadow-color: rgba(0, 0, 0, 0.08);
 }
 
 @mixin dark-theme-vars {
@@ -34,7 +33,6 @@
   --border-color: #333333;
   --border-color-strong: #444444;
   --link-color: #7b82e0;
-  --shadow-color: rgba(0, 0, 0, 0.4);
 }
 
 // Follow the OS/browser preference by default…

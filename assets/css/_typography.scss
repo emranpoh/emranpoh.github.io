@@ -9,7 +9,7 @@
 //   Label    — Satoshi medium, tags & UI controls
 //   Mono     — Geist Mono, code only
 
-$text-xs:   0.75rem;
+$text-xs:   0.8125rem;
 $text-sm:   0.875rem;
 $text-base: 1rem;
 $text-lg:   1.125rem;
@@ -31,7 +31,7 @@ $font-mono: 'Albert Sans', system-ui, sans-serif;
 @mixin type-display {
   font-family: $font-sans;
   font-size: $text-3xl;
-  font-weight: $weight-bold;
+  font-weight: $weight-normal;
   line-height: $leading-tight;
   letter-spacing: -0.02em;
   color: var(--text-primary);
@@ -40,7 +40,7 @@ $font-mono: 'Albert Sans', system-ui, sans-serif;
 @mixin type-section {
   font-family: $font-sans;
   font-size: $text-xl;
-  font-weight: $weight-bold;
+  font-weight: $weight-normal;
   line-height: $leading-snug;
   color: var(--text-primary);
   text-transform: lowercase;

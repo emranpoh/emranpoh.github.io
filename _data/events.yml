@@ -54,7 +54,7 @@
       caption: "Workshop packet for 'Understanding and Engaging Critical Resistance to AI in Education'"
     - type: image
       image: "chi-2026-badge-ribbons.webp"
-      caption: "My 1st CHI — badge, ribbons, and the CHI '26 program"
+      caption: "My 1st CHI — badge, ribbons, and the CHI 2026 program"
 
 - slug: "pre-chi-utokyo-2025"
   title: "Pre-CHI @ UTokyo"
@@ -85,7 +85,7 @@
   header_label: "sg hci meetup & hri workshop"
   date: "2026-06-18"
   location: "Singapore Management University, Singapore"
-  description: "The fourth Singapore HCI Meetup, combined with the HRI Workshop 2026, hosted by SMU SCIS with over 70 attendees. Presented \"Show It, Don't Just Say It\" (CHI '26) and caught keynotes and posters from the HCI/HRI community, including DIS 2026 presenters."
+  description: "The fourth Singapore HCI Meetup, combined with the HRI Workshop 2026, hosted by SMU SCIS with over 70 attendees. Presented \"Show It, Don't Just Say It\" (CHI 2026) and caught keynotes and posters from the HCI/HRI community, including DIS 2026 presenters."
   link: "https://smuhci.com/blog/blog/sg-hci-meetup-2026-hri-workshop-2026"
   items:
     - type: image
@@ -102,7 +102,7 @@
       caption: "A demo of a wearable sensor for tracking exercise form"
     - type: image
       image: "sghci-hri-2026-talk-show-it.webp"
-      caption: "Presenting \"Show It, Don't Just Say It\" (CHI '26)"
+      caption: "Presenting \"Show It, Don't Just Say It\" (CHI 2026)"
 
 - slug: "pre-dis-nus-ai4sg-2026"
   title: "Pre-DIS Meetup at NUS AI4SG Lab"
@@ -155,7 +155,7 @@
   header_label: "presidential doctoral fellowship"
   date: "2026-08-21"
   location: "Singapore Management University, Singapore"
-  description: "Received the Presidential Doctoral Fellowship from SMU's College of Graduate Research Studies, recognising outstanding research achievements in the PhD in Computer Science programme."
+  description: "Received the Presidential Doctoral Fellowship from SMU's College of Graduate Research Studies at the awards ceremony on 21 August 2026, recognising outstanding research achievements in the PhD in Computer Science programme."
   items:
     - type: image
       image: "presidential-doctoral-fellowship-2026-certificate.webp"

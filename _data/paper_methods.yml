@@ -1,5 +1,5 @@
 # Research methods and related-work areas for each paper, taken from the papers themselves.
-# Every value is backed by a verbatim quote in tools/paper-methods-evidence.yml. Values the paper does not state are left out.
+# Every value is backed by a verbatim quote in tools/paper-methods-evidence.yml (kept locally, not published). Values the paper does not state are left out.
 - paper: cgm-beyond-diabetes
   title: 'Making Sense of Continuous Glucose Monitoring Beyond Diabetes: Understanding User Practices, Interface Design, and Clinical Perspectives'
   paper_kind: null
@@ -139,7 +139,7 @@
     - Communication constrained to speech, visual annotations via Zoom’s drawing tools, and remote screen control
     measures:
     - transfer tests (Test 1, Test 2 completion)
-    builds_on: '[1] Poh, Hou, Zhang, Li. 2026. Show It, Don’t Just Say It (CHI ’26). doi:10.1145/3772318.3791200'
+    builds_on: '[1] Poh, Hou, Zhang, Li. 2026. Show It, Don’t Just Say It (CHI 26). doi:10.1145/3772318.3791200'
   related_work_areas: []
 - paper: desire-paths-in-learning
   title: '''Desire Paths'' in AI-Guided Software Learning'
@@ -158,7 +158,7 @@
     data_collected:
     - recordings of all interactions
     analysis: analyzed for modality use, switching, and adaptation
-    builds_on: '[1] Poh, Hou, Zhang, Li. 2026. Show It, Don’t Just Say It (CHI ’26). doi:10.1145/3772318.3791200'
+    builds_on: '[1] Poh, Hou, Zhang, Li. 2026. Show It, Don’t Just Say It (CHI 26). doi:10.1145/3772318.3791200'
   related_work_areas: []
 - paper: artefact-awareness-workspaces
   title: Supporting Artefact Awareness in Partially-Replicated Workspaces
