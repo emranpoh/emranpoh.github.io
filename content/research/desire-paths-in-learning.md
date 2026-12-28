@@ -9,6 +9,6 @@ bib: |
     booktitle    = {CHI 2026 Workshop: Human-AI-UI Interactions Across Modalities},
     year         = {2026}
   }
-description: "We borrow the idea of desire paths to reframe learner deviation in software training as informative signal—not error to stamp out—about needs, prior knowledge, and curriculum fit. Evidence from human Figma tutors shows experts already negotiate paths by shifting speech, annotation, and remote control rather than enforcing one rigid route."
+description: "Borrowing desire paths, we treat learner deviation in software training as a signal about needs and prior knowledge, not an error."
 image: "/assets/images/projects/desire-paths-workshop.webp"
 ---

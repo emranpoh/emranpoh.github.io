@@ -8,6 +8,8 @@
 //                   short pages don't scroll (no min-height overflow), no scroll bar on pages that can't scroll
 //   desktop widths  the content column is 48rem (768px) and centred (layout-masonry pages)
 //                   gallery tiles are square
+//   1280            site style rules: one h1, title is 'Emran Poh' or 'Page | Emran Poh', no text below 13px,
+//                   no bold (600+), no uppercase, no text or box shadows, no left-border accent bars
 //   once            internal links and asset references point at files that exist
 import { chromium, webkit, firefox } from 'playwright-core';
 import { createServer } from 'node:http';
@@ -136,6 +138,34 @@ for (const url of pages) {
           const px = parseFloat(cs.fontSize), large = px >= 24 || (parseInt(cs.fontWeight) >= 700 && px >= 18.66), need = large ? 3 : 4.5;
           const key = e.tagName + '.' + e.className;
           if (ratio < need && !seen.has(key)) { seen.add(key); out.push(`text contrast ${ratio.toFixed(2)}:1, needs ${need}:1 ("${e.textContent.trim().slice(0, 30)}", ${e.tagName.toLowerCase()}.${String(e.className).split(' ')[0]})`); }
+        }
+      }
+
+      // Site style rules (AUDIT.md, decisions): checked once per page as drawn.
+      if (w === 1280) {
+        const h1s = document.querySelectorAll('h1').length;
+        if (h1s !== 1) out.push(`style: ${h1s} h1 elements, expected 1`);
+        const t = document.title;
+        if (!(t === 'Emran Poh' || /^[^|]+ \| Emran Poh$/.test(t))) out.push(`style: page title "${t}" is not "Emran Poh" or "Page | Emran Poh"`);
+        const seenStyle = new Set();
+        const flag = (e, msg) => { const k = msg + e.tagName + '.' + String(e.className).split(' ')[0]; if (seenStyle.has(k)) return; seenStyle.add(k);
+          out.push(`style: ${msg} (${e.tagName.toLowerCase()}.${String(e.className).split(' ')[0]} "${(e.textContent || '').trim().slice(0, 24)}")`); };
+        for (const e of document.querySelectorAll('body *')) {
+          if (e.closest('script, style, svg, noscript, template, .visually-hidden, .skip-link')) continue;
+          const r = e.getBoundingClientRect(); if (!r.width || !r.height) continue;
+          const cs = getComputedStyle(e);
+          if (cs.visibility === 'hidden' || cs.display === 'none') continue;
+          const ownText = [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim());
+          if (ownText) {
+            if (parseFloat(cs.fontSize) < 12.99 && !e.closest('sub, sup')) flag(e, `text is ${parseFloat(cs.fontSize)}px, minimum is 13px`);
+            if (parseInt(cs.fontWeight) >= 600) flag(e, `font weight ${cs.fontWeight}, the site uses regular weight only`);
+            if (cs.textTransform === 'uppercase') flag(e, 'uppercase text');
+          }
+          if (cs.textShadow !== 'none') flag(e, 'text shadow');
+          if (cs.boxShadow !== 'none') flag(e, 'box shadow');
+          const bl = parseFloat(cs.borderLeftWidth) > 0 && cs.borderLeftStyle !== 'none';
+          const bo = ['Top', 'Right', 'Bottom'].some(side => parseFloat(cs['border' + side + 'Width']) > 0 && cs['border' + side + 'Style'] !== 'none');
+          if (bl && !bo) flag(e, 'left-border accent bar');
         }
       }
       if (w > 768) {

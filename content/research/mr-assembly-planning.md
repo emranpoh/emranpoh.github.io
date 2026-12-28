@@ -2,6 +2,6 @@
 layout: pages/publication
 title: "Mixed Reality for Mechanical Design and Assembly Planning"
 permalink: /research/mr-assembly-planning/
-description: "We build mixed reality tooling for design-for-manufacturing-and-assembly so planners can visualise parts and sequencing against real factory context, not only abstract VR scenes. Pilot feedback suggests practitioners find it usable and potentially cost-effective for tightening assembly plans."
+description: "We build mixed reality tooling for design for manufacturing and assembly, so planners can see parts and sequences in real factory context."
 image: "/assets/images/projects/mr-assembly-planning.webp"
 ---

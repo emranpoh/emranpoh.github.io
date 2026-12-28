@@ -13,5 +13,5 @@ bib: |
     address      = {New York, NY, USA},
     note         = {To appear}
   }
-description: "We study how people without diabetes use continuous glucose monitors, through 12,304 Reddit threads, nine consumer platforms, and interviews with five clinical experts. The findings point to interfaces organised around events and context that communicate uncertainty and support self-experimentation."
+description: "We study how people without diabetes use glucose monitors, using 12,304 Reddit threads, nine platforms and five clinical expert interviews."
 ---
