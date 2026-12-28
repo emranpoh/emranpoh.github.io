@@ -1,6 +1,5 @@
 
 
-.research-in-progress-heading,
 .publications-subsection-title {
   // Typography in _headings.scss
 }
@@ -120,8 +119,7 @@
     margin: 0;
   }
 
-  .intro-header-role,
-  .intro-header-affiliation {
+  .intro-header-role {
     @include type-body;
     color: var(--text-secondary);
     margin: 0;
@@ -425,16 +423,7 @@
 
 }
 
-// Main page body text at 13px, matching the agents page.
-// Only body copy: bio, research paragraphs, name, role, affiliation, contact.
-.intro-section .intro-subsection-item,
-.intro-section .intro-subsection-item-content,
-.intro-section .intro-subsection-item p,
-.intro-section .intro-block p,
-.intro-section .intro-header-name,
-.intro-section .intro-header-role,
-.intro-section .intro-header-affiliation,
-.intro-section .intro-header-contact {
+.intro-section .intro-subsection-item, .intro-section .intro-subsection-item-content, .intro-section .intro-subsection-item p, .intro-section .intro-block p, .intro-section .intro-header-name, .intro-section .intro-header-role, .intro-section .intro-header-contact {
   font-size: 0.8125rem;
 }
 

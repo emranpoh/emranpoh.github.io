@@ -1,13 +1,5 @@
 @media print {
-  .skip-link,
-  .scroll-progress,
-  .site-header,
-  .footer,
-  .talks-section-wrapper,
-  .selected-works-wrapper,
-  .work-detail-modal,
-  .pub-copy-bib-btn,
-  .pub-bib-data {
+  .skip-link, .scroll-progress, .site-header, .footer {
     display: none !important;
   }
 

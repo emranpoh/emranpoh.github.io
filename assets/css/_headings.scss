@@ -1,14 +1,4 @@
-// Heading styles — imported last so they win over stray font rules in other modules
-
-// ── Display (Satoshi bold) ───────────────────────────────────────
-h1,
-.type-display,
-.intro-name,
-.intro-header-name,
-.profile-name,
-.project-header h1,
-.publication-header h1,
-.publication-detail .pub-header .pub-title {
+h1, .intro-name, .intro-header-name {
   @include type-display;
 }
 
@@ -18,25 +8,7 @@ h1,
   }
 }
 
-// ── Section (Satoshi bold) ───────────────────────────────────────
-h2,
-.type-section,
-[class$="-section-container"] > .intro-block > h2,
-.selected-works-container > .intro-block > h2,
-.publications-subsection-title,
-.research-in-progress-heading,
-.selected-works-header,
-.work-list-title,
-.section-title,
-.highlights-title,
-.mobile-projects-section h2,
-.mobile-publications-section h2,
-.mobile-experience-section h2,
-.mobile-projects h2,
-.mobile-publications h2,
-.mobile-experience h2,
-.experience-page-content .intro-block > h2,
-.publication-detail .related-work-heading {
+h2, .type-section, [class$="-section-container"] > .intro-block > h2, .publications-subsection-title, .section-title {
   @include type-section;
   margin: 0 0 0.75rem;
 }
@@ -58,14 +30,11 @@ h4, h5, h6 {
   color: var(--text-primary);
 }
 
-.project-content h2,
-.project-overview h2,
 .publication-content h2 {
   @include type-section;
   margin: 2rem 0 1rem;
 }
 
-.project-content h3,
 .publication-content h3 {
   font-family: $font-sans;
   font-size: $text-lg;

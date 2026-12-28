@@ -528,20 +528,6 @@ a.gallery-strip-tile:hover {
   margin: 0 auto;
 }
 
-
-
-
-
-
-
-@media (hover: hover) {
-}
-
-
-
-@media (max-width: $bp-tablet-max) {
-}
-
 .gallery-overlay-image-wrap.no-image {
   background: var(--bg-surface);
 }
@@ -553,10 +539,6 @@ a.gallery-strip-tile:hover {
 .gallery-overlay-image-wrap.no-image .gallery-overlay-placeholder {
   display: block;
 }
-
-
-
-
 
 .gallery-overlay-image-wrap.has-video {
   padding: 0;
@@ -609,7 +591,6 @@ a.gallery-strip-tile:hover {
     height: auto;
     max-height: 45vh;
   }
-
 
   .gallery-overlay-video {
     height: auto;

@@ -137,13 +137,6 @@ section {
     display: none !important;
   }
 
-  /* Make masonry two columns on mobile */
-  .grid-item,
-  .project-card,
-  .pub-item {
-    width: calc(50% - 8px) !important;
-  }
-
 }
 
 /* Desktop wrapper styles */
@@ -207,25 +200,6 @@ section {
     margin-left: auto;
     margin-right: auto;
     padding: 0;
-  }
-
-  .work-item a {
-    color: var(--text-secondary);
-    text-decoration: underline;
-    font-size: 1.25rem;
-    line-height: 1.4;
-    display: block;
-    width: 100%;
-    max-width: none;
-    word-wrap: break-word;
-    overflow-wrap: break-word;
-    transition: color 0.2s ease;
-  }
-  @media (hover: hover) {
-  
-  .work-item a:hover {
-    color: var(--text-primary);
-  }
   }
 
 }

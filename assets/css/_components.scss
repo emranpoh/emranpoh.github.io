@@ -56,42 +56,9 @@
 /* Buttons - Desktop */
 @include tablet-up {
 
-  .pub-item {
-    display: block;
-    width: 240px;
-    margin-bottom: 16px;
-    background: var(--bg-surface);
-    border-radius: 6px;
-    overflow: hidden;
-    box-sizing: border-box;
-  }
-
 }
 
-/* Tags */
-.tag,
-.tag-overlay,
-.tag-container,
-.tag-container *,
-.subject-tag,
-.project-tag,
-.project-type-tag,
-.projtype-tag,
-.work-venue-tag,
-.work-tagline,
-.work-tag-item,
-.work-tags-overlay,
-.work-tags-overlay *,
-.work-tags-legend,
-.work-tags-legend *,
-.pub-tag,
-.pub-venue-tag,
-.tech-tag,
-.article-type-tag,
-.article-cite-tag,
-.article-venue-tag,
-.article-shape-tag,
-.category-tag {
+.tag, .subject-tag, .pub-tag {
   user-select: none;
   -webkit-user-select: none;
   -moz-user-select: none;
